@@ -1,0 +1,241 @@
+date,ref,type,category,party,description,amount
+2026-04-01,TR-1007,Income,Sales,New Anand Bazar,Sales — Apr 2026,25298.88
+2026-04-02,TR-1016,Expense,Purchases,Maa Tara Stores,Purchases — Apr 2026,30268.37
+2026-04-02,TR-1021,Expense,Purchases,Raj Grocery,Purchases — Apr 2026,17534.41
+2026-04-04,TR-1017,Expense,Purchases,Vikash Traders,Purchases — Apr 2026,25819.39
+2026-04-06,TR-1025,Expense,Purchases,Kumkum Mart,Purchases — Apr 2026,24539.89
+2026-04-07,TR-1006,Income,Sales,Gupta Stores,Sales — Apr 2026,51965.91
+2026-04-07,TR-1035,Expense,Transport,Vikash Traders,Transport — Apr 2026,11429.1
+2026-04-08,TR-1009,Income,Sales,Shree Traders,Sales — Apr 2026,59266.11
+2026-04-08,TR-1029,Expense,Salaries,Credit Customer,Salaries — Apr 2026,42462.26
+2026-04-08,TR-1033,Expense,Utilities,Ganga Retail,Utilities — Apr 2026,3192.6
+2026-04-09,TR-1002,Income,Sales,Gupta Stores,Sales — Apr 2026,27419.33
+2026-04-09,TR-1030,Expense,Salaries,Vikash Traders,Salaries — Apr 2026,42640.0
+2026-04-09,TR-1039,Expense,Misc,Credit Customer,Misc — Apr 2026,1609.82
+2026-04-10,TR-1022,Expense,Purchases,UPI / Bank,Purchases — Apr 2026,52042.47
+2026-04-11,TR-1012,Income,Sales,Bihar Retail Hub,Sales — Apr 2026,21526.72
+2026-04-11,TR-1034,Expense,Transport,Patna Daily Needs,Transport — Apr 2026,4677.41
+2026-04-12,TR-1015,Income,Sales,City Fresh Mart,Sales — Apr 2026,31013.32
+2026-04-13,TR-1014,Income,Sales,UPI / Bank,Sales — Apr 2026,39231.21
+2026-04-14,TR-1005,Income,Sales,Cash Sale,Sales — Apr 2026,10592.36
+2026-04-15,TR-1024,Expense,Purchases,Raj Grocery,Purchases — Apr 2026,50876.07
+2026-04-18,TR-1018,Expense,Purchases,Bihar Retail Hub,Purchases — Apr 2026,50617.26
+2026-04-18,TR-1031,Expense,Utilities,Gupta Stores,Utilities — Apr 2026,7107.69
+2026-04-18,TR-1040,Expense,Misc,New Anand Bazar,Misc — Apr 2026,1682.34
+2026-04-19,TR-1020,Expense,Purchases,Gupta Stores,Purchases — Apr 2026,43751.45
+2026-04-20,TR-1019,Expense,Purchases,Vikash Traders,Purchases — Apr 2026,52393.88
+2026-04-21,TR-1001,Income,Sales,UPI / Bank,Sales — Apr 2026,10175.94
+2026-04-21,TR-1008,Income,Sales,Maa Tara Stores,Sales — Apr 2026,55409.91
+2026-04-21,TR-1028,Expense,Rent,Credit Customer,Rent — Apr 2026,18000.0
+2026-04-21,TR-1037,Expense,Transport,Shree Traders,Transport — Apr 2026,5956.32
+2026-04-22,TR-1026,Expense,Purchases,Bihar Retail Hub,Purchases — Apr 2026,43600.12
+2026-04-22,TR-1027,Expense,Purchases,Raj Grocery,Purchases — Apr 2026,8927.14
+2026-04-24,TR-1003,Income,Sales,UPI / Bank,Sales — Apr 2026,66872.86
+2026-04-25,TR-1013,Income,Sales,Kumkum Mart,Sales — Apr 2026,16892.29
+2026-04-26,TR-1010,Income,Sales,Ganga Retail,Sales — Apr 2026,8565.39
+2026-04-26,TR-1011,Income,Sales,Credit Customer,Sales — Apr 2026,68738.13
+2026-04-27,TR-1032,Expense,Utilities,Sunrise Supermarket,Utilities — Apr 2026,7656.0
+2026-04-28,TR-1023,Expense,Purchases,UPI / Bank,Purchases — Apr 2026,25906.94
+2026-04-29,TR-1004,Income,Sales,New Anand Bazar,Sales — Apr 2026,15563.68
+2026-04-29,TR-1036,Expense,Transport,Maa Tara Stores,Transport — Apr 2026,5146.78
+2026-04-30,TR-1038,Expense,Misc,Raj Grocery,Misc — Apr 2026,2564.83
+2026-05-01,TR-1054,Income,Sales,Maa Tara Stores,Sales — May 2026,84199.21
+2026-05-03,TR-1066,Expense,Purchases,UPI / Bank,Purchases — May 2026,45254.92
+2026-05-03,TR-1079,Expense,Misc,Maa Tara Stores,Misc — May 2026,3339.96
+2026-05-04,TR-1076,Expense,Transport,Gupta Stores,Transport — May 2026,4246.97
+2026-05-05,TR-1043,Income,Sales,New Anand Bazar,Sales — May 2026,50935.88
+2026-05-05,TR-1045,Income,Sales,Raj Grocery,Sales — May 2026,21918.43
+2026-05-06,TR-1070,Expense,Salaries,Bihar Retail Hub,Salaries — May 2026,42527.67
+2026-05-08,TR-1065,Expense,Purchases,Vikash Traders,Purchases — May 2026,36204.63
+2026-05-08,TR-1078,Expense,Misc,City Fresh Mart,Misc — May 2026,1490.98
+2026-05-08,TR-1080,Expense,Misc,UPI / Bank,Misc — May 2026,4574.39
+2026-05-09,TR-1055,Income,Sales,New Anand Bazar,Sales — May 2026,74290.71
+2026-05-10,TR-1053,Income,Sales,Patna Daily Needs,Sales — May 2026,21759.72
+2026-05-11,TR-1077,Expense,Transport,Cash Sale,Transport — May 2026,7883.09
+2026-05-12,TR-1059,Expense,Purchases,Sunrise Supermarket,Purchases — May 2026,13885.2
+2026-05-12,TR-1063,Expense,Purchases,Vikash Traders,Purchases — May 2026,59192.68
+2026-05-13,TR-1042,Income,Sales,Kumkum Mart,Sales — May 2026,27080.91
+2026-05-13,TR-1047,Income,Sales,Patna Daily Needs,Sales — May 2026,59842.29
+2026-05-13,TR-1074,Expense,Transport,Raj Grocery,Transport — May 2026,8498.78
+2026-05-15,TR-1048,Income,Sales,New Anand Bazar,Sales — May 2026,29873.03
+2026-05-15,TR-1075,Expense,Transport,Vikash Traders,Transport — May 2026,7175.76
+2026-05-16,TR-1062,Expense,Purchases,Cash Sale,Purchases — May 2026,11152.72
+2026-05-17,TR-1056,Expense,Purchases,Vikash Traders,Purchases — May 2026,10852.6
+2026-05-17,TR-1058,Expense,Purchases,City Fresh Mart,Purchases — May 2026,15940.11
+2026-05-18,TR-1049,Income,Sales,Ganga Retail,Sales — May 2026,89991.48
+2026-05-18,TR-1068,Expense,Rent,Sunrise Supermarket,Rent — May 2026,18000.0
+2026-05-19,TR-1041,Income,Sales,Patna Daily Needs,Sales — May 2026,86110.59
+2026-05-20,TR-1071,Expense,Utilities,Patna Daily Needs,Utilities — May 2026,8786.18
+2026-05-21,TR-1057,Expense,Purchases,Bihar Retail Hub,Purchases — May 2026,51291.81
+2026-05-22,TR-1046,Income,Sales,Patna Daily Needs,Sales — May 2026,59887.59
+2026-05-22,TR-1050,Income,Sales,Maa Tara Stores,Sales — May 2026,17966.0
+2026-05-22,TR-1069,Expense,Salaries,Shree Traders,Salaries — May 2026,42946.85
+2026-05-23,TR-1073,Expense,Utilities,Gupta Stores,Utilities — May 2026,7277.69
+2026-05-25,TR-1044,Income,Sales,Cash Sale,Sales — May 2026,82915.95
+2026-05-25,TR-1052,Income,Sales,Raj Grocery,Sales — May 2026,37595.27
+2026-05-26,TR-1064,Expense,Purchases,Bihar Retail Hub,Purchases — May 2026,18169.88
+2026-05-27,TR-1067,Expense,Purchases,UPI / Bank,Purchases — May 2026,58789.15
+2026-05-29,TR-1051,Income,Sales,New Anand Bazar,Sales — May 2026,73326.37
+2026-05-30,TR-1061,Expense,Purchases,Cash Sale,Purchases — May 2026,37941.95
+2026-05-30,TR-1072,Expense,Utilities,New Anand Bazar,Utilities — May 2026,7531.59
+2026-05-31,TR-1060,Expense,Purchases,Sunrise Supermarket,Purchases — May 2026,55733.87
+2026-06-01,TR-1103,Expense,Purchases,Patna Daily Needs,Purchases — Jun 2026,19586.17
+2026-06-02,TR-1110,Expense,Salaries,Cash Sale,Salaries — Jun 2026,42584.18
+2026-06-03,TR-1099,Expense,Purchases,Vikash Traders,Purchases — Jun 2026,46446.1
+2026-06-03,TR-1113,Expense,Utilities,Ganga Retail,Utilities — Jun 2026,4114.95
+2026-06-04,TR-1087,Income,Sales,Raj Grocery,Sales — Jun 2026,45501.45
+2026-06-04,TR-1092,Income,Sales,Gupta Stores,Sales — Jun 2026,24668.34
+2026-06-04,TR-1097,Expense,Purchases,Cash Sale,Purchases — Jun 2026,40867.97
+2026-06-06,TR-1094,Income,Sales,Bihar Retail Hub,Sales — Jun 2026,48248.64
+2026-06-06,TR-1112,Expense,Utilities,Cash Sale,Utilities — Jun 2026,8764.67
+2026-06-07,TR-1083,Income,Sales,New Anand Bazar,Sales — Jun 2026,19511.13
+2026-06-07,TR-1108,Expense,Rent,Cash Sale,Rent — Jun 2026,18000.0
+2026-06-07,TR-1120,Expense,Misc,Raj Grocery,Misc — Jun 2026,3722.86
+2026-06-08,TR-1082,Income,Sales,Bihar Retail Hub,Sales — Jun 2026,66201.07
+2026-06-08,TR-1100,Expense,Purchases,Credit Customer,Purchases — Jun 2026,27352.77
+2026-06-08,TR-1115,Expense,Transport,Patna Daily Needs,Transport — Jun 2026,3198.87
+2026-06-14,TR-1088,Income,Sales,Patna Daily Needs,Sales — Jun 2026,48631.15
+2026-06-14,TR-1105,Expense,Purchases,Maa Tara Stores,Purchases — Jun 2026,57652.47
+2026-06-14,TR-1118,Expense,Misc,Raj Grocery,Misc — Jun 2026,3126.53
+2026-06-16,TR-1085,Income,Sales,Gupta Stores,Sales — Jun 2026,76261.89
+2026-06-16,TR-1101,Expense,Purchases,Gupta Stores,Purchases — Jun 2026,52555.77
+2026-06-16,TR-1107,Expense,Purchases,Credit Customer,Purchases — Jun 2026,15444.38
+2026-06-17,TR-1111,Expense,Utilities,Vikash Traders,Utilities — Jun 2026,8116.32
+2026-06-17,TR-1119,Expense,Misc,Kumkum Mart,Misc — Jun 2026,4706.18
+2026-06-18,TR-1093,Income,Sales,Shree Traders,Sales — Jun 2026,20195.86
+2026-06-18,TR-1098,Expense,Purchases,Ganga Retail,Purchases — Jun 2026,5811.68
+2026-06-18,TR-1109,Expense,Salaries,Cash Sale,Salaries — Jun 2026,42747.98
+2026-06-20,TR-1114,Expense,Transport,UPI / Bank,Transport — Jun 2026,8752.13
+2026-06-20,TR-1117,Expense,Transport,Cash Sale,Transport — Jun 2026,8193.82
+2026-06-21,TR-1090,Income,Sales,UPI / Bank,Sales — Jun 2026,13273.3
+2026-06-24,TR-1089,Income,Sales,Cash Sale,Sales — Jun 2026,66582.72
+2026-06-24,TR-1091,Income,Sales,Kumkum Mart,Sales — Jun 2026,77651.55
+2026-06-26,TR-1086,Income,Sales,Patna Daily Needs,Sales — Jun 2026,24565.66
+2026-06-26,TR-1096,Expense,Purchases,Ganga Retail,Purchases — Jun 2026,52078.18
+2026-06-26,TR-1104,Expense,Purchases,Sunrise Supermarket,Purchases — Jun 2026,30025.46
+2026-06-26,TR-1106,Expense,Purchases,New Anand Bazar,Purchases — Jun 2026,41402.92
+2026-06-28,TR-1081,Income,Sales,Kumkum Mart,Sales — Jun 2026,14164.59
+2026-06-28,TR-1095,Income,Sales,Vikash Traders,Sales — Jun 2026,14558.49
+2026-06-29,TR-1102,Expense,Purchases,Cash Sale,Purchases — Jun 2026,14055.04
+2026-06-29,TR-1116,Expense,Transport,City Fresh Mart,Transport — Jun 2026,4462.15
+2026-06-30,TR-1084,Income,Sales,Vikash Traders,Sales — Jun 2026,57680.75
+2026-07-02,TR-1142,Expense,Purchases,Cash Sale,Purchases — Jul 2026,23345.61
+2026-07-02,TR-1148,Expense,Rent,Ganga Retail,Rent — Jul 2026,18000.0
+2026-07-02,TR-1150,Expense,Salaries,Bihar Retail Hub,Salaries — Jul 2026,42364.65
+2026-07-02,TR-1152,Expense,Utilities,Vikash Traders,Utilities — Jul 2026,5146.86
+2026-07-03,TR-1124,Income,Sales,Cash Sale,Sales — Jul 2026,47870.84
+2026-07-04,TR-1146,Expense,Purchases,UPI / Bank,Purchases — Jul 2026,56977.8
+2026-07-05,TR-1136,Expense,Purchases,Bihar Retail Hub,Purchases — Jul 2026,20496.59
+2026-07-05,TR-1143,Expense,Purchases,Raj Grocery,Purchases — Jul 2026,58888.89
+2026-07-06,TR-1129,Income,Sales,Shree Traders,Sales — Jul 2026,80535.81
+2026-07-06,TR-1144,Expense,Purchases,Maa Tara Stores,Purchases — Jul 2026,29300.95
+2026-07-07,TR-1126,Income,Sales,New Anand Bazar,Sales — Jul 2026,31072.44
+2026-07-07,TR-1137,Expense,Purchases,Maa Tara Stores,Purchases — Jul 2026,23858.42
+2026-07-08,TR-1121,Income,Sales,Bihar Retail Hub,Sales — Jul 2026,42433.37
+2026-07-08,TR-1157,Expense,Transport,Ganga Retail,Transport — Jul 2026,3625.02
+2026-07-11,TR-1123,Income,Sales,Vikash Traders,Sales — Jul 2026,73412.21
+2026-07-12,TR-1154,Expense,Transport,Sunrise Supermarket,Transport — Jul 2026,7598.84
+2026-07-14,TR-1159,Expense,Misc,Cash Sale,Misc — Jul 2026,1307.12
+2026-07-17,TR-1139,Expense,Purchases,Shree Traders,Purchases — Jul 2026,18811.67
+2026-07-18,TR-1149,Expense,Salaries,Credit Customer,Salaries — Jul 2026,42429.79
+2026-07-19,TR-1125,Income,Sales,UPI / Bank,Sales — Jul 2026,14373.68
+2026-07-21,TR-1141,Expense,Purchases,Patna Daily Needs,Purchases — Jul 2026,50614.14
+2026-07-22,TR-1122,Income,Sales,Raj Grocery,Sales — Jul 2026,34099.75
+2026-07-22,TR-1132,Income,Sales,Ganga Retail,Sales — Jul 2026,56250.4
+2026-07-22,TR-1138,Expense,Purchases,Raj Grocery,Purchases — Jul 2026,51910.2
+2026-07-22,TR-1153,Expense,Utilities,Gupta Stores,Utilities — Jul 2026,7001.6
+2026-07-23,TR-1130,Income,Sales,Bihar Retail Hub,Sales — Jul 2026,61215.97
+2026-07-23,TR-1145,Expense,Purchases,Patna Daily Needs,Purchases — Jul 2026,35849.88
+2026-07-23,TR-1147,Expense,Purchases,Vikash Traders,Purchases — Jul 2026,13197.99
+2026-07-24,TR-1156,Expense,Transport,Credit Customer,Transport — Jul 2026,11257.64
+2026-07-26,TR-1131,Income,Sales,Raj Grocery,Sales — Jul 2026,54017.84
+2026-07-26,TR-1158,Expense,Misc,Sunrise Supermarket,Misc — Jul 2026,1296.74
+2026-07-28,TR-1155,Expense,Transport,Patna Daily Needs,Transport — Jul 2026,11738.37
+2026-07-29,TR-1128,Income,Sales,Gupta Stores,Sales — Jul 2026,40148.86
+2026-07-29,TR-1134,Income,Sales,Credit Customer,Sales — Jul 2026,31008.54
+2026-07-29,TR-1135,Income,Sales,UPI / Bank,Sales — Jul 2026,72590.25
+2026-07-30,TR-1127,Income,Sales,Kumkum Mart,Sales — Jul 2026,84635.18
+2026-07-30,TR-1133,Income,Sales,Raj Grocery,Sales — Jul 2026,17012.03
+2026-07-30,TR-1140,Expense,Purchases,Ganga Retail,Purchases — Jul 2026,7793.94
+2026-07-30,TR-1151,Expense,Utilities,Sunrise Supermarket,Utilities — Jul 2026,8833.18
+2026-07-30,TR-1160,Expense,Misc,Kumkum Mart,Misc — Jul 2026,4020.74
+2026-08-01,TR-1173,Income,Sales,UPI / Bank,Sales — Aug 2026,84302.34
+2026-08-01,TR-1193,Expense,Utilities,Bihar Retail Hub,Utilities — Aug 2026,4721.48
+2026-08-03,TR-1170,Income,Sales,Sunrise Supermarket,Sales — Aug 2026,32283.87
+2026-08-03,TR-1199,Expense,Misc,Bihar Retail Hub,Misc — Aug 2026,2819.53
+2026-08-04,TR-1186,Expense,Purchases,Maa Tara Stores,Purchases — Aug 2026,54502.58
+2026-08-06,TR-1163,Income,Sales,Sunrise Supermarket,Sales — Aug 2026,69011.2
+2026-08-07,TR-1183,Expense,Purchases,Kumkum Mart,Purchases — Aug 2026,28721.36
+2026-08-08,TR-1168,Income,Sales,Cash Sale,Sales — Aug 2026,65422.89
+2026-08-09,TR-1174,Income,Sales,Credit Customer,Sales — Aug 2026,58511.31
+2026-08-09,TR-1175,Income,Sales,Cash Sale,Sales — Aug 2026,17431.02
+2026-08-10,TR-1192,Expense,Utilities,Patna Daily Needs,Utilities — Aug 2026,6287.62
+2026-08-11,TR-1177,Expense,Purchases,Patna Daily Needs,Purchases — Aug 2026,38341.49
+2026-08-11,TR-1188,Expense,Rent,Patna Daily Needs,Rent — Aug 2026,18000.0
+2026-08-13,TR-1164,Income,Sales,Ganga Retail,Sales — Aug 2026,11369.04
+2026-08-13,TR-1169,Income,Sales,Kumkum Mart,Sales — Aug 2026,32238.47
+2026-08-14,TR-1161,Income,Sales,Sunrise Supermarket,Sales — Aug 2026,66281.92
+2026-08-14,TR-1176,Expense,Purchases,Kumkum Mart,Purchases — Aug 2026,45069.98
+2026-08-14,TR-1194,Expense,Transport,Sunrise Supermarket,Transport — Aug 2026,7799.85
+2026-08-15,TR-1196,Expense,Transport,Raj Grocery,Transport — Aug 2026,4137.01
+2026-08-16,TR-1165,Income,Sales,Gupta Stores,Sales — Aug 2026,25362.84
+2026-08-16,TR-1197,Expense,Transport,Sunrise Supermarket,Transport — Aug 2026,11011.81
+2026-08-17,TR-1178,Expense,Purchases,UPI / Bank,Purchases — Aug 2026,26185.75
+2026-08-17,TR-1187,Expense,Purchases,Bihar Retail Hub,Purchases — Aug 2026,41679.11
+2026-08-18,TR-1189,Expense,Salaries,Credit Customer,Salaries — Aug 2026,42191.84
+2026-08-19,TR-1179,Expense,Purchases,Gupta Stores,Purchases — Aug 2026,19009.74
+2026-08-20,TR-1185,Expense,Purchases,Kumkum Mart,Purchases — Aug 2026,41486.31
+2026-08-21,TR-1171,Income,Sales,New Anand Bazar,Sales — Aug 2026,42772.02
+2026-08-21,TR-1195,Expense,Transport,Kumkum Mart,Transport — Aug 2026,6649.88
+2026-08-21,TR-1200,Expense,Misc,City Fresh Mart,Misc — Aug 2026,2008.35
+2026-08-22,TR-1190,Expense,Salaries,Patna Daily Needs,Salaries — Aug 2026,42677.32
+2026-08-23,TR-1180,Expense,Purchases,Patna Daily Needs,Purchases — Aug 2026,5093.02
+2026-08-24,TR-1162,Income,Sales,Sunrise Supermarket,Sales — Aug 2026,29590.55
+2026-08-24,TR-1182,Expense,Purchases,Maa Tara Stores,Purchases — Aug 2026,45537.07
+2026-08-26,TR-1198,Expense,Misc,Maa Tara Stores,Misc — Aug 2026,1263.61
+2026-08-27,TR-1167,Income,Sales,Sunrise Supermarket,Sales — Aug 2026,83805.1
+2026-08-27,TR-1172,Income,Sales,New Anand Bazar,Sales — Aug 2026,36810.04
+2026-08-29,TR-1191,Expense,Utilities,Credit Customer,Utilities — Aug 2026,6693.09
+2026-08-30,TR-1166,Income,Sales,Shree Traders,Sales — Aug 2026,38420.28
+2026-08-30,TR-1181,Expense,Purchases,Sunrise Supermarket,Purchases — Aug 2026,34614.86
+2026-08-31,TR-1184,Expense,Purchases,Raj Grocery,Purchases — Aug 2026,55642.4
+2026-09-01,TR-1209,Income,Sales,Vikash Traders,Sales — Sep 2026,73333.91
+2026-09-01,TR-1234,Expense,Transport,Ganga Retail,Transport — Sep 2026,10806.57
+2026-09-03,TR-1205,Income,Sales,Shree Traders,Sales — Sep 2026,44056.37
+2026-09-04,TR-1214,Income,Sales,Shree Traders,Sales — Sep 2026,19600.5
+2026-09-05,TR-1203,Income,Sales,Cash Sale,Sales — Sep 2026,12020.59
+2026-09-05,TR-1228,Expense,Rent,Gupta Stores,Rent — Sep 2026,18000.0
+2026-09-05,TR-1229,Expense,Salaries,Maa Tara Stores,Salaries — Sep 2026,42213.95
+2026-09-08,TR-1208,Income,Sales,Credit Customer,Sales — Sep 2026,65077.05
+2026-09-08,TR-1226,Expense,Purchases,Bihar Retail Hub,Purchases — Sep 2026,23471.61
+2026-09-08,TR-1240,Expense,Misc,Shree Traders,Misc — Sep 2026,1487.4
+2026-09-09,TR-1223,Expense,Purchases,Sunrise Supermarket,Purchases — Sep 2026,47772.12
+2026-09-10,TR-1202,Income,Sales,Gupta Stores,Sales — Sep 2026,78170.97
+2026-09-12,TR-1236,Expense,Transport,Bihar Retail Hub,Transport — Sep 2026,9534.75
+2026-09-14,TR-1211,Income,Sales,Gupta Stores,Sales — Sep 2026,23302.14
+2026-09-14,TR-1219,Expense,Purchases,Ganga Retail,Purchases — Sep 2026,54877.01
+2026-09-14,TR-1230,Expense,Salaries,Patna Daily Needs,Salaries — Sep 2026,42330.88
+2026-09-14,TR-1238,Expense,Misc,New Anand Bazar,Misc — Sep 2026,3863.82
+2026-09-15,TR-1215,Income,Sales,Raj Grocery,Sales — Sep 2026,54208.47
+2026-09-15,TR-1220,Expense,Purchases,Vikash Traders,Purchases — Sep 2026,13753.68
+2026-09-15,TR-1225,Expense,Purchases,UPI / Bank,Purchases — Sep 2026,44244.97
+2026-09-15,TR-1231,Expense,Utilities,Patna Daily Needs,Utilities — Sep 2026,3373.59
+2026-09-16,TR-1204,Income,Sales,City Fresh Mart,Sales — Sep 2026,81927.18
+2026-09-16,TR-1224,Expense,Purchases,Raj Grocery,Purchases — Sep 2026,18158.52
+2026-09-18,TR-1213,Income,Sales,Gupta Stores,Sales — Sep 2026,87819.89
+2026-09-18,TR-1216,Expense,Purchases,City Fresh Mart,Purchases — Sep 2026,22451.39
+2026-09-18,TR-1239,Expense,Misc,Sunrise Supermarket,Misc — Sep 2026,3214.64
+2026-09-19,TR-1235,Expense,Transport,Patna Daily Needs,Transport — Sep 2026,6769.8
+2026-09-21,TR-1206,Income,Sales,City Fresh Mart,Sales — Sep 2026,24915.87
+2026-09-23,TR-1207,Income,Sales,Patna Daily Needs,Sales — Sep 2026,51010.81
+2026-09-23,TR-1212,Income,Sales,New Anand Bazar,Sales — Sep 2026,48415.84
+2026-09-25,TR-1210,Income,Sales,Vikash Traders,Sales — Sep 2026,17273.09
+2026-09-25,TR-1217,Expense,Purchases,Vikash Traders,Purchases — Sep 2026,29341.54
+2026-09-25,TR-1222,Expense,Purchases,Gupta Stores,Purchases — Sep 2026,51192.46
+2026-09-25,TR-1233,Expense,Utilities,City Fresh Mart,Utilities — Sep 2026,8676.37
+2026-09-27,TR-1201,Income,Sales,Sunrise Supermarket,Sales — Sep 2026,28433.57
+2026-09-27,TR-1218,Expense,Purchases,Maa Tara Stores,Purchases — Sep 2026,54061.12
+2026-09-27,TR-1232,Expense,Utilities,Patna Daily Needs,Utilities — Sep 2026,5336.86
+2026-09-28,TR-1221,Expense,Purchases,Shree Traders,Purchases — Sep 2026,29753.84
+2026-09-28,TR-1237,Expense,Transport,Vikash Traders,Transport — Sep 2026,11534.3
+2026-09-29,TR-1227,Expense,Purchases,New Anand Bazar,Purchases — Sep 2026,9431.77
