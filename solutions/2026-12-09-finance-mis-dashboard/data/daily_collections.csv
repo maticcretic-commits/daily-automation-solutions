@@ -1,0 +1,885 @@
+date,branch,invoice,customer,amount
+2026-04-07,Patna,INV-1006,Mishra Traders,54487.63
+2026-04-08,Patna,INV-1020,Choudhary Stores,80827.19
+2026-04-09,Patna,INV-1014,Kumari Mart,38200.87
+2026-04-09,Patna,INV-1022,Pandey Suppliers,20609.65
+2026-04-11,Gaya,INV-1016,Choudhary Stores,19981.31
+2026-04-11,Muzaffarpur,INV-1018,Pandey Suppliers,31736.51
+2026-04-12,Muzaffarpur,INV-1010,Gupta & Sons,22129.12
+2026-04-12,Patna,INV-1013,Singh General Store,4185.84
+2026-04-12,Patna,INV-1028,Sinha Mart,56524.7
+2026-04-12,Patna,INV-1048,Yadav Retail,18055.12
+2026-04-13,Gaya,INV-1023,Roy Brothers,60274.52
+2026-04-13,Gaya,INV-1051,Gupta & Sons,8435.39
+2026-04-13,Muzaffarpur,INV-1005,Mishra Traders,6033.19
+2026-04-13,Muzaffarpur,INV-1019,Pandey Suppliers,14687.64
+2026-04-13,Patna,INV-1039,Roy Brothers,75186.87
+2026-04-14,Gaya,INV-1002,Kumari Mart,9024.92
+2026-04-14,Gaya,INV-1050,Lal General Store,114244.93
+2026-04-15,Muzaffarpur,INV-1060,Gupta & Sons,109299.36
+2026-04-16,Muzaffarpur,INV-1011,Tiwari Traders,52589.84
+2026-04-16,Muzaffarpur,INV-1073,Mishra Traders,5415.47
+2026-04-16,Patna,INV-1069,Singh General Store,56269.01
+2026-04-17,Gaya,INV-1031,Verma Stores,8731.3
+2026-04-17,Muzaffarpur,INV-1074,Das & Co,39417.49
+2026-04-17,Patna,INV-1029,Yadav Retail,79031.18
+2026-04-18,Gaya,INV-1008,Singh General Store,26908.58
+2026-04-18,Gaya,INV-1057,Sharma Traders,42258.85
+2026-04-18,Muzaffarpur,INV-1044,Kumari Mart,68996.51
+2026-04-19,Muzaffarpur,INV-1004,Das & Co,66512.19
+2026-04-19,Patna,INV-1007,Choudhary Stores,49223.56
+2026-04-19,Patna,INV-1030,Sinha Mart,44019.28
+2026-04-19,Patna,INV-1034,Das & Co,11270.01
+2026-04-19,Patna,INV-1054,Jha Enterprises,19917.02
+2026-04-20,Gaya,INV-1015,Mishra Traders,17358.44
+2026-04-20,Muzaffarpur,INV-1012,Yadav Retail,22122.03
+2026-04-20,Muzaffarpur,INV-1066,Singh General Store,84529.14
+2026-04-20,Patna,INV-1035,Verma Stores,47247.44
+2026-04-21,Gaya,INV-1042,Jha Enterprises,35203.23
+2026-04-21,Gaya,INV-1043,Gupta & Sons,3174.97
+2026-04-21,Gaya,INV-1079,Choudhary Stores,64374.0
+2026-04-21,Patna,INV-1047,Singh General Store,5846.06
+2026-04-22,Gaya,INV-1032,Choudhary Stores,9848.41
+2026-04-22,Muzaffarpur,INV-1053,Singh General Store,11977.29
+2026-04-22,Muzaffarpur,INV-1078,Mishra Traders,28308.92
+2026-04-22,Muzaffarpur,INV-1083,Das & Co,33470.72
+2026-04-23,Gaya,INV-1056,Kumari Mart,5375.96
+2026-04-23,Gaya,INV-1088,Mishra Traders,20590.58
+2026-04-23,Muzaffarpur,INV-1037,Choudhary Stores,10775.57
+2026-04-23,Patna,INV-1085,Sinha Mart,12038.02
+2026-04-23,Patna,INV-1100,Gupta & Sons,54829.58
+2026-04-24,Gaya,INV-1025,Roy Brothers,12430.18
+2026-04-24,Muzaffarpur,INV-1017,Mishra Traders,5275.43
+2026-04-24,Muzaffarpur,INV-1038,Lal General Store,12678.04
+2026-04-24,Muzaffarpur,INV-1098,Lal General Store,8911.27
+2026-04-24,Patna,INV-1041,Mishra Traders,53510.87
+2026-04-24,Patna,INV-1055,Gupta & Sons,14893.97
+2026-04-24,Patna,INV-1086,Mishra Traders,27857.96
+2026-04-24,Patna,INV-1099,Mishra Traders,78169.54
+2026-04-25,Gaya,INV-1071,Jha Enterprises,98407.25
+2026-04-25,Muzaffarpur,INV-1052,Das & Co,14753.51
+2026-04-26,Gaya,INV-1001,Roy Brothers,12201.19
+2026-04-26,Gaya,INV-1036,Lal General Store,4424.83
+2026-04-26,Gaya,INV-1072,Choudhary Stores,28620.56
+2026-04-26,Gaya,INV-1113,Sinha Mart,18840.86
+2026-04-26,Muzaffarpur,INV-1026,Gupta & Sons,10196.97
+2026-04-26,Muzaffarpur,INV-1033,Sharma Traders,13677.7
+2026-04-26,Muzaffarpur,INV-1046,Sharma Traders,17662.49
+2026-04-26,Patna,INV-1021,Yadav Retail,10035.47
+2026-04-26,Patna,INV-1061,Yadav Retail,54230.61
+2026-04-26,Patna,INV-1067,Tiwari Traders,61098.68
+2026-04-26,Patna,INV-1112,Tiwari Traders,38263.81
+2026-04-26,Patna,INV-1135,Yadav Retail,31008.89
+2026-04-27,Gaya,INV-1009,Choudhary Stores,109886.58
+2026-04-27,Gaya,INV-1103,Gupta & Sons,29356.91
+2026-04-27,Gaya,INV-1110,Sinha Mart,8533.69
+2026-04-27,Muzaffarpur,INV-1059,Verma Stores,53743.75
+2026-04-27,Muzaffarpur,INV-1092,Lal General Store,16864.14
+2026-04-27,Muzaffarpur,INV-1093,Sinha Mart,6700.36
+2026-04-27,Patna,INV-1109,Jha Enterprises,27284.97
+2026-04-28,Gaya,INV-1024,Yadav Retail,22702.31
+2026-04-28,Gaya,INV-1081,Sinha Mart,28132.92
+2026-04-28,Gaya,INV-1089,Verma Stores,106870.36
+2026-04-28,Gaya,INV-1124,Lal General Store,50746.76
+2026-04-28,Gaya,INV-1130,Yadav Retail,21765.05
+2026-04-28,Muzaffarpur,INV-1027,Verma Stores,27214.47
+2026-04-28,Muzaffarpur,INV-1065,Pandey Suppliers,107483.01
+2026-04-28,Muzaffarpur,INV-1096,Jha Enterprises,42112.38
+2026-04-28,Muzaffarpur,INV-1104,Choudhary Stores,47482.8
+2026-04-28,Patna,INV-1077,Sharma Traders,13461.67
+2026-04-28,Patna,INV-1129,Jha Enterprises,42011.08
+2026-04-29,Patna,INV-1087,Yadav Retail,26827.73
+2026-04-29,Patna,INV-1094,Das & Co,71007.79
+2026-04-30,Gaya,INV-1049,Sharma Traders,24769.58
+2026-04-30,Gaya,INV-1090,Singh General Store,11311.76
+2026-04-30,Gaya,INV-1149,Choudhary Stores,37450.93
+2026-05-01,Gaya,INV-1101,Roy Brothers,10661.57
+2026-05-01,Gaya,INV-1161,Mishra Traders,16417.98
+2026-05-01,Muzaffarpur,INV-1106,Kumari Mart,65575.82
+2026-05-01,Muzaffarpur,INV-1117,Sharma Traders,46922.18
+2026-05-01,Muzaffarpur,INV-1120,Sinha Mart,38785.13
+2026-05-01,Patna,INV-1140,Singh General Store,48517.74
+2026-05-01,Patna,INV-1163,Choudhary Stores,6905.91
+2026-05-02,Muzaffarpur,INV-1084,Roy Brothers,2629.99
+2026-05-02,Muzaffarpur,INV-1125,Singh General Store,51616.45
+2026-05-03,Gaya,INV-1165,Mishra Traders,50853.87
+2026-05-03,Muzaffarpur,INV-1105,Singh General Store,38248.76
+2026-05-03,Muzaffarpur,INV-1127,Das & Co,66377.88
+2026-05-03,Patna,INV-1062,Gupta & Sons,23720.69
+2026-05-03,Patna,INV-1134,Jha Enterprises,67892.4
+2026-05-03,Patna,INV-1141,Mishra Traders,60892.4
+2026-05-03,Patna,INV-1153,Choudhary Stores,28456.27
+2026-05-04,Gaya,INV-1155,Das & Co,6734.55
+2026-05-04,Muzaffarpur,INV-1118,Gupta & Sons,22586.55
+2026-05-04,Muzaffarpur,INV-1126,Tiwari Traders,33146.96
+2026-05-04,Patna,INV-1068,Yadav Retail,57281.54
+2026-05-04,Patna,INV-1076,Yadav Retail,9620.87
+2026-05-04,Patna,INV-1159,Mishra Traders,28723.76
+2026-05-05,Muzaffarpur,INV-1082,Pandey Suppliers,37994.15
+2026-05-05,Muzaffarpur,INV-1167,Sharma Traders,22720.88
+2026-05-05,Patna,INV-1075,Yadav Retail,73420.88
+2026-05-06,Gaya,INV-1070,Pandey Suppliers,58142.61
+2026-05-06,Gaya,INV-1095,Tiwari Traders,40842.49
+2026-05-06,Gaya,INV-1115,Jha Enterprises,3257.34
+2026-05-06,Gaya,INV-1143,Yadav Retail,4448.68
+2026-05-06,Muzaffarpur,INV-1146,Pandey Suppliers,87337.45
+2026-05-06,Patna,INV-1108,Gupta & Sons,14017.06
+2026-05-06,Patna,INV-1133,Jha Enterprises,13463.4
+2026-05-06,Patna,INV-1188,Verma Stores,83496.99
+2026-05-07,Muzaffarpur,INV-1131,Yadav Retail,9931.08
+2026-05-08,Gaya,INV-1166,Verma Stores,30561.56
+2026-05-08,Muzaffarpur,INV-1121,Yadav Retail,23744.48
+2026-05-08,Muzaffarpur,INV-1152,Verma Stores,78399.55
+2026-05-08,Muzaffarpur,INV-1169,Das & Co,23490.42
+2026-05-09,Gaya,INV-1173,Lal General Store,57282.49
+2026-05-09,Muzaffarpur,INV-1091,Das & Co,13820.77
+2026-05-09,Muzaffarpur,INV-1138,Verma Stores,67769.09
+2026-05-09,Muzaffarpur,INV-1181,Jha Enterprises,48238.99
+2026-05-09,Muzaffarpur,INV-1186,Yadav Retail,19243.93
+2026-05-10,Gaya,INV-1156,Tiwari Traders,51786.76
+2026-05-10,Gaya,INV-1201,Sharma Traders,74091.91
+2026-05-10,Muzaffarpur,INV-1174,Das & Co,12058.13
+2026-05-10,Patna,INV-1154,Das & Co,81299.82
+2026-05-11,Patna,INV-1107,Jha Enterprises,88211.29
+2026-05-11,Patna,INV-1170,Jha Enterprises,18756.63
+2026-05-13,Gaya,INV-1178,Mishra Traders,55077.46
+2026-05-13,Muzaffarpur,INV-1116,Gupta & Sons,92466.93
+2026-05-13,Muzaffarpur,INV-1132,Tiwari Traders,16567.57
+2026-05-13,Muzaffarpur,INV-1194,Lal General Store,13884.18
+2026-05-13,Muzaffarpur,INV-1195,Singh General Store,23471.24
+2026-05-13,Muzaffarpur,INV-1204,Das & Co,18443.0
+2026-05-13,Patna,INV-1176,Lal General Store,50247.78
+2026-05-13,Patna,INV-1177,Mishra Traders,63560.13
+2026-05-14,Gaya,INV-1123,Kumari Mart,9034.96
+2026-05-14,Muzaffarpur,INV-1150,Das & Co,14654.53
+2026-05-14,Muzaffarpur,INV-1168,Singh General Store,31296.12
+2026-05-14,Patna,INV-1147,Mishra Traders,24378.38
+2026-05-14,Patna,INV-1182,Mishra Traders,47716.69
+2026-05-14,Patna,INV-1191,Pandey Suppliers,35090.55
+2026-05-14,Patna,INV-1199,Yadav Retail,47653.9
+2026-05-15,Gaya,INV-1144,Gupta & Sons,18257.75
+2026-05-15,Gaya,INV-1206,Mishra Traders,13635.86
+2026-05-15,Patna,INV-1171,Kumari Mart,8967.89
+2026-05-16,Gaya,INV-1136,Gupta & Sons,43335.95
+2026-05-16,Gaya,INV-1192,Sharma Traders,110948.69
+2026-05-16,Muzaffarpur,INV-1137,Pandey Suppliers,67539.78
+2026-05-16,Muzaffarpur,INV-1184,Pandey Suppliers,20623.71
+2026-05-16,Muzaffarpur,INV-1208,Mishra Traders,9702.01
+2026-05-16,Muzaffarpur,INV-1213,Jha Enterprises,27792.62
+2026-05-16,Patna,INV-1197,Tiwari Traders,47567.25
+2026-05-17,Gaya,INV-1211,Pandey Suppliers,12261.44
+2026-05-18,Gaya,INV-1189,Sharma Traders,40257.18
+2026-05-18,Gaya,INV-1237,Yadav Retail,50785.18
+2026-05-18,Muzaffarpur,INV-1232,Lal General Store,103615.88
+2026-05-18,Patna,INV-1148,Sinha Mart,15224.13
+2026-05-18,Patna,INV-1160,Verma Stores,86677.15
+2026-05-18,Patna,INV-1175,Singh General Store,51447.24
+2026-05-18,Patna,INV-1214,Kumari Mart,21659.62
+2026-05-19,Gaya,INV-1223,Das & Co,44244.49
+2026-05-19,Muzaffarpur,INV-1158,Kumari Mart,50262.53
+2026-05-19,Muzaffarpur,INV-1185,Mishra Traders,18535.14
+2026-05-19,Muzaffarpur,INV-1219,Gupta & Sons,9750.54
+2026-05-19,Patna,INV-1196,Kumari Mart,79648.77
+2026-05-19,Patna,INV-1205,Sinha Mart,29875.75
+2026-05-19,Patna,INV-1225,Tiwari Traders,4344.03
+2026-05-20,Gaya,INV-1172,Singh General Store,15189.98
+2026-05-20,Gaya,INV-1202,Mishra Traders,22052.67
+2026-05-20,Muzaffarpur,INV-1218,Roy Brothers,30474.49
+2026-05-20,Patna,INV-1228,Choudhary Stores,18780.35
+2026-05-21,Gaya,INV-1179,Sinha Mart,11857.98
+2026-05-21,Gaya,INV-1212,Mishra Traders,56027.07
+2026-05-21,Gaya,INV-1226,Kumari Mart,44066.31
+2026-05-21,Gaya,INV-1251,Lal General Store,8975.84
+2026-05-21,Gaya,INV-1256,Pandey Suppliers,18363.95
+2026-05-22,Gaya,INV-1258,Roy Brothers,59663.03
+2026-05-22,Muzaffarpur,INV-1180,Lal General Store,101092.18
+2026-05-22,Muzaffarpur,INV-1230,Roy Brothers,13194.98
+2026-05-22,Patna,INV-1198,Kumari Mart,7833.81
+2026-05-23,Patna,INV-1277,Verma Stores,117068.65
+2026-05-24,Gaya,INV-1183,Yadav Retail,22279.57
+2026-05-24,Gaya,INV-1221,Singh General Store,21266.34
+2026-05-24,Gaya,INV-1244,Pandey Suppliers,9237.35
+2026-05-24,Muzaffarpur,INV-1203,Mishra Traders,18651.21
+2026-05-24,Muzaffarpur,INV-1207,Verma Stores,20442.62
+2026-05-24,Muzaffarpur,INV-1234,Sharma Traders,15985.03
+2026-05-25,Muzaffarpur,INV-1233,Sinha Mart,94880.41
+2026-05-25,Muzaffarpur,INV-1267,Jha Enterprises,17052.72
+2026-05-25,Patna,INV-1215,Das & Co,8302.96
+2026-05-25,Patna,INV-1229,Roy Brothers,8295.2
+2026-05-26,Gaya,INV-1270,Pandey Suppliers,10626.07
+2026-05-26,Muzaffarpur,INV-1190,Gupta & Sons,42246.53
+2026-05-26,Muzaffarpur,INV-1273,Pandey Suppliers,28860.57
+2026-05-26,Patna,INV-1210,Singh General Store,38184.77
+2026-05-26,Patna,INV-1283,Verma Stores,63043.45
+2026-05-27,Muzaffarpur,INV-1193,Sinha Mart,5514.6
+2026-05-27,Muzaffarpur,INV-1224,Pandey Suppliers,33181.13
+2026-05-27,Muzaffarpur,INV-1227,Verma Stores,27912.11
+2026-05-27,Muzaffarpur,INV-1254,Jha Enterprises,115213.12
+2026-05-27,Patna,INV-1209,Lal General Store,54681.69
+2026-05-28,Gaya,INV-1222,Mishra Traders,16633.62
+2026-05-28,Gaya,INV-1265,Yadav Retail,13465.59
+2026-05-28,Muzaffarpur,INV-1262,Sinha Mart,5480.33
+2026-05-28,Patna,INV-1200,Tiwari Traders,40971.42
+2026-05-28,Patna,INV-1242,Jha Enterprises,17211.31
+2026-05-28,Patna,INV-1243,Das & Co,35631.82
+2026-05-28,Patna,INV-1255,Jha Enterprises,20835.07
+2026-05-29,Gaya,INV-1216,Yadav Retail,14341.21
+2026-05-29,Gaya,INV-1294,Yadav Retail,18373.53
+2026-05-29,Patna,INV-1260,Pandey Suppliers,14217.04
+2026-05-30,Gaya,INV-1271,Choudhary Stores,69401.93
+2026-05-30,Muzaffarpur,INV-1246,Choudhary Stores,6900.73
+2026-05-30,Muzaffarpur,INV-1272,Pandey Suppliers,57223.09
+2026-05-30,Patna,INV-1220,Sharma Traders,48533.09
+2026-05-31,Gaya,INV-1239,Tiwari Traders,101999.22
+2026-05-31,Gaya,INV-1266,Pandey Suppliers,63446.42
+2026-05-31,Muzaffarpur,INV-1286,Roy Brothers,9136.24
+2026-05-31,Muzaffarpur,INV-1312,Singh General Store,6247.9
+2026-05-31,Muzaffarpur,INV-1316,Sharma Traders,50310.89
+2026-05-31,Patna,INV-1290,Das & Co,37201.52
+2026-06-01,Gaya,INV-1250,Gupta & Sons,17564.2
+2026-06-01,Gaya,INV-1322,Verma Stores,16754.95
+2026-06-01,Muzaffarpur,INV-1252,Choudhary Stores,28532.62
+2026-06-01,Muzaffarpur,INV-1253,Singh General Store,43986.56
+2026-06-01,Muzaffarpur,INV-1287,Jha Enterprises,95040.75
+2026-06-01,Muzaffarpur,INV-1302,Verma Stores,20408.96
+2026-06-01,Muzaffarpur,INV-1318,Yadav Retail,58804.84
+2026-06-01,Patna,INV-1276,Mishra Traders,10818.03
+2026-06-02,Gaya,INV-1261,Das & Co,4478.41
+2026-06-03,Gaya,INV-1257,Choudhary Stores,20782.53
+2026-06-03,Muzaffarpur,INV-1259,Kumari Mart,22210.09
+2026-06-03,Muzaffarpur,INV-1296,Verma Stores,12610.61
+2026-06-03,Patna,INV-1309,Sharma Traders,31457.67
+2026-06-04,Muzaffarpur,INV-1268,Singh General Store,43680.8
+2026-06-04,Muzaffarpur,INV-1301,Sinha Mart,69276.05
+2026-06-05,Gaya,INV-1278,Yadav Retail,8002.68
+2026-06-05,Gaya,INV-1291,Roy Brothers,46258.29
+2026-06-05,Gaya,INV-1321,Choudhary Stores,112011.13
+2026-06-05,Muzaffarpur,INV-1247,Choudhary Stores,4409.88
+2026-06-05,Muzaffarpur,INV-1274,Verma Stores,37067.95
+2026-06-05,Muzaffarpur,INV-1324,Choudhary Stores,6515.83
+2026-06-06,Gaya,INV-1300,Sinha Mart,21797.19
+2026-06-06,Gaya,INV-1346,Pandey Suppliers,58894.93
+2026-06-06,Muzaffarpur,INV-1307,Kumari Mart,57880.29
+2026-06-06,Muzaffarpur,INV-1345,Gupta & Sons,49022.24
+2026-06-06,Patna,INV-1289,Lal General Store,50146.52
+2026-06-07,Gaya,INV-1279,Das & Co,99716.89
+2026-06-07,Gaya,INV-1295,Jha Enterprises,55895.32
+2026-06-07,Muzaffarpur,INV-1292,Verma Stores,21474.61
+2026-06-08,Gaya,INV-1285,Pandey Suppliers,27383.91
+2026-06-08,Muzaffarpur,INV-1306,Pandey Suppliers,39703.3
+2026-06-08,Patna,INV-1308,Singh General Store,72179.62
+2026-06-09,Gaya,INV-1339,Das & Co,17936.84
+2026-06-09,Gaya,INV-1352,Yadav Retail,14891.09
+2026-06-09,Muzaffarpur,INV-1335,Verma Stores,22888.01
+2026-06-09,Patna,INV-1350,Sharma Traders,24169.23
+2026-06-09,Patna,INV-1356,Choudhary Stores,17536.82
+2026-06-10,Gaya,INV-1315,Mishra Traders,78568.73
+2026-06-10,Muzaffarpur,INV-1281,Jha Enterprises,9850.13
+2026-06-10,Muzaffarpur,INV-1303,Verma Stores,34430.95
+2026-06-10,Patna,INV-1304,Lal General Store,80526.39
+2026-06-10,Patna,INV-1319,Tiwari Traders,13203.59
+2026-06-10,Patna,INV-1343,Lal General Store,37243.81
+2026-06-11,Muzaffarpur,INV-1280,Mishra Traders,39088.59
+2026-06-12,Gaya,INV-1327,Pandey Suppliers,34535.69
+2026-06-12,Muzaffarpur,INV-1328,Gupta & Sons,81821.89
+2026-06-12,Muzaffarpur,INV-1365,Sharma Traders,22482.35
+2026-06-12,Patna,INV-1288,Sinha Mart,81975.26
+2026-06-12,Patna,INV-1313,Pandey Suppliers,36659.86
+2026-06-13,Gaya,INV-1314,Sharma Traders,55220.02
+2026-06-13,Gaya,INV-1334,Sharma Traders,71843.22
+2026-06-13,Muzaffarpur,INV-1348,Verma Stores,20062.5
+2026-06-13,Patna,INV-1325,Choudhary Stores,50357.77
+2026-06-14,Gaya,INV-1333,Mishra Traders,17601.75
+2026-06-14,Gaya,INV-1338,Choudhary Stores,22309.88
+2026-06-14,Patna,INV-1395,Tiwari Traders,10250.18
+2026-06-15,Gaya,INV-1370,Verma Stores,10101.49
+2026-06-15,Patna,INV-1330,Verma Stores,15602.26
+2026-06-15,Patna,INV-1337,Mishra Traders,33020.28
+2026-06-15,Patna,INV-1357,Roy Brothers,41350.04
+2026-06-15,Patna,INV-1375,Sharma Traders,6960.23
+2026-06-15,Patna,INV-1390,Gupta & Sons,10820.19
+2026-06-16,Gaya,INV-1358,Tiwari Traders,9657.86
+2026-06-16,Patna,INV-1344,Mishra Traders,12004.48
+2026-06-17,Gaya,INV-1392,Roy Brothers,77001.9
+2026-06-17,Muzaffarpur,INV-1341,Das & Co,55720.86
+2026-06-17,Patna,INV-1381,Gupta & Sons,28493.47
+2026-06-18,Gaya,INV-1351,Tiwari Traders,68851.75
+2026-06-19,Patna,INV-1342,Pandey Suppliers,19241.78
+2026-06-19,Patna,INV-1349,Das & Co,38129.93
+2026-06-19,Patna,INV-1355,Jha Enterprises,12731.57
+2026-06-20,Gaya,INV-1363,Lal General Store,32792.73
+2026-06-20,Gaya,INV-1398,Choudhary Stores,31107.67
+2026-06-20,Gaya,INV-1416,Sharma Traders,83956.05
+2026-06-20,Muzaffarpur,INV-1387,Jha Enterprises,56198.46
+2026-06-20,Muzaffarpur,INV-1412,Roy Brothers,16849.06
+2026-06-20,Muzaffarpur,INV-1418,Pandey Suppliers,17591.96
+2026-06-20,Patna,INV-1331,Kumari Mart,25838.45
+2026-06-21,Gaya,INV-1410,Sinha Mart,83738.83
+2026-06-21,Muzaffarpur,INV-1423,Verma Stores,16640.82
+2026-06-21,Patna,INV-1376,Choudhary Stores,41263.38
+2026-06-21,Patna,INV-1380,Gupta & Sons,49457.42
+2026-06-21,Patna,INV-1383,Lal General Store,25066.03
+2026-06-21,Patna,INV-1401,Mishra Traders,18485.41
+2026-06-22,Gaya,INV-1340,Das & Co,13052.81
+2026-06-22,Gaya,INV-1391,Kumari Mart,14311.69
+2026-06-22,Gaya,INV-1397,Tiwari Traders,6542.03
+2026-06-22,Gaya,INV-1427,Yadav Retail,50085.62
+2026-06-22,Muzaffarpur,INV-1353,Yadav Retail,4689.47
+2026-06-22,Patna,INV-1409,Das & Co,25364.06
+2026-06-22,Patna,INV-1425,Das & Co,55171.29
+2026-06-23,Muzaffarpur,INV-1379,Sharma Traders,28706.22
+2026-06-23,Patna,INV-1413,Tiwari Traders,44911.59
+2026-06-23,Patna,INV-1448,Choudhary Stores,57533.62
+2026-06-24,Gaya,INV-1377,Lal General Store,21943.19
+2026-06-24,Muzaffarpur,INV-1424,Kumari Mart,35477.16
+2026-06-24,Muzaffarpur,INV-1445,Kumari Mart,44899.61
+2026-06-25,Gaya,INV-1432,Roy Brothers,24317.22
+2026-06-25,Muzaffarpur,INV-1347,Lal General Store,14981.5
+2026-06-25,Muzaffarpur,INV-1372,Tiwari Traders,49942.51
+2026-06-25,Muzaffarpur,INV-1429,Pandey Suppliers,11717.31
+2026-06-25,Patna,INV-1403,Das & Co,3184.49
+2026-06-26,Gaya,INV-1362,Sinha Mart,8085.85
+2026-06-26,Gaya,INV-1371,Pandey Suppliers,12068.11
+2026-06-26,Patna,INV-1426,Kumari Mart,13171.53
+2026-06-27,Gaya,INV-1369,Sinha Mart,35083.26
+2026-06-27,Gaya,INV-1386,Das & Co,17658.97
+2026-06-27,Gaya,INV-1436,Choudhary Stores,30053.56
+2026-06-27,Gaya,INV-1464,Lal General Store,39884.86
+2026-06-27,Muzaffarpur,INV-1393,Das & Co,53103.44
+2026-06-27,Muzaffarpur,INV-1433,Singh General Store,101932.53
+2026-06-27,Muzaffarpur,INV-1446,Sharma Traders,109490.23
+2026-06-27,Patna,INV-1388,Sharma Traders,20265.0
+2026-06-28,Gaya,INV-1417,Pandey Suppliers,58649.6
+2026-06-28,Gaya,INV-1449,Roy Brothers,3793.32
+2026-06-28,Muzaffarpur,INV-1360,Jha Enterprises,23771.39
+2026-06-28,Muzaffarpur,INV-1405,Jha Enterprises,8454.28
+2026-06-28,Patna,INV-1366,Kumari Mart,84595.41
+2026-06-28,Patna,INV-1374,Roy Brothers,49375.43
+2026-06-28,Patna,INV-1414,Gupta & Sons,40372.03
+2026-06-28,Patna,INV-1435,Pandey Suppliers,15607.92
+2026-06-28,Patna,INV-1466,Sinha Mart,28605.65
+2026-06-29,Gaya,INV-1428,Mishra Traders,9921.6
+2026-06-29,Gaya,INV-1478,Verma Stores,20344.62
+2026-06-29,Muzaffarpur,INV-1378,Mishra Traders,8403.76
+2026-06-29,Muzaffarpur,INV-1407,Tiwari Traders,27378.56
+2026-06-29,Muzaffarpur,INV-1479,Kumari Mart,26238.33
+2026-06-30,Gaya,INV-1382,Sinha Mart,46923.8
+2026-06-30,Gaya,INV-1385,Choudhary Stores,9766.12
+2026-06-30,Muzaffarpur,INV-1373,Verma Stores,21523.62
+2026-06-30,Muzaffarpur,INV-1400,Roy Brothers,17079.67
+2026-06-30,Patna,INV-1430,Lal General Store,84374.41
+2026-07-01,Gaya,INV-1404,Kumari Mart,5637.1
+2026-07-01,Muzaffarpur,INV-1419,Singh General Store,80245.46
+2026-07-02,Gaya,INV-1396,Roy Brothers,59422.94
+2026-07-02,Gaya,INV-1415,Roy Brothers,114181.48
+2026-07-02,Gaya,INV-1438,Mishra Traders,36805.72
+2026-07-02,Gaya,INV-1472,Yadav Retail,12206.05
+2026-07-02,Gaya,INV-1494,Das & Co,21731.49
+2026-07-02,Muzaffarpur,INV-1468,Kumari Mart,9366.72
+2026-07-02,Patna,INV-1434,Roy Brothers,12771.26
+2026-07-03,Gaya,INV-1477,Choudhary Stores,98767.67
+2026-07-03,Muzaffarpur,INV-1440,Sharma Traders,6578.43
+2026-07-03,Muzaffarpur,INV-1447,Kumari Mart,19118.88
+2026-07-03,Muzaffarpur,INV-1470,Mishra Traders,20667.49
+2026-07-04,Gaya,INV-1481,Roy Brothers,18646.9
+2026-07-04,Patna,INV-1443,Sinha Mart,15769.55
+2026-07-05,Muzaffarpur,INV-1399,Singh General Store,54554.99
+2026-07-05,Patna,INV-1402,Pandey Suppliers,23506.44
+2026-07-05,Patna,INV-1462,Lal General Store,6475.99
+2026-07-05,Patna,INV-1491,Tiwari Traders,44895.27
+2026-07-06,Gaya,INV-1463,Yadav Retail,23304.9
+2026-07-06,Gaya,INV-1493,Verma Stores,81841.79
+2026-07-07,Gaya,INV-1411,Choudhary Stores,89695.51
+2026-07-07,Gaya,INV-1487,Lal General Store,11849.61
+2026-07-07,Muzaffarpur,INV-1420,Tiwari Traders,65041.0
+2026-07-07,Muzaffarpur,INV-1441,Lal General Store,25004.69
+2026-07-07,Muzaffarpur,INV-1501,Roy Brothers,62074.87
+2026-07-08,Muzaffarpur,INV-1489,Lal General Store,36954.6
+2026-07-08,Patna,INV-1422,Yadav Retail,53732.84
+2026-07-08,Patna,INV-1453,Mishra Traders,112028.94
+2026-07-09,Gaya,INV-1431,Sharma Traders,38574.92
+2026-07-09,Gaya,INV-1517,Roy Brothers,19756.97
+2026-07-09,Muzaffarpur,INV-1451,Choudhary Stores,14592.45
+2026-07-09,Muzaffarpur,INV-1459,Choudhary Stores,4523.72
+2026-07-11,Muzaffarpur,INV-1488,Lal General Store,38434.65
+2026-07-11,Muzaffarpur,INV-1495,Tiwari Traders,23675.28
+2026-07-12,Gaya,INV-1456,Kumari Mart,6665.3
+2026-07-12,Muzaffarpur,INV-1439,Kumari Mart,16931.71
+2026-07-12,Muzaffarpur,INV-1450,Pandey Suppliers,12554.78
+2026-07-12,Patna,INV-1465,Jha Enterprises,37412.89
+2026-07-12,Patna,INV-1476,Das & Co,41043.26
+2026-07-12,Patna,INV-1492,Singh General Store,16214.13
+2026-07-12,Patna,INV-1502,Pandey Suppliers,89861.66
+2026-07-12,Patna,INV-1508,Kumari Mart,31643.69
+2026-07-12,Patna,INV-1515,Das & Co,60408.72
+2026-07-13,Gaya,INV-1457,Das & Co,8844.7
+2026-07-13,Gaya,INV-1458,Sharma Traders,48767.95
+2026-07-13,Gaya,INV-1486,Choudhary Stores,10384.26
+2026-07-13,Gaya,INV-1511,Singh General Store,57366.08
+2026-07-13,Gaya,INV-1525,Sinha Mart,50038.09
+2026-07-13,Muzaffarpur,INV-1452,Kumari Mart,111115.6
+2026-07-13,Muzaffarpur,INV-1549,Jha Enterprises,95305.98
+2026-07-13,Patna,INV-1485,Roy Brothers,19547.79
+2026-07-14,Muzaffarpur,INV-1496,Sinha Mart,57907.1
+2026-07-14,Patna,INV-1503,Gupta & Sons,69096.17
+2026-07-15,Gaya,INV-1523,Jha Enterprises,97540.28
+2026-07-15,Muzaffarpur,INV-1469,Choudhary Stores,99924.8
+2026-07-15,Patna,INV-1460,Das & Co,104711.75
+2026-07-15,Patna,INV-1480,Gupta & Sons,81648.54
+2026-07-16,Gaya,INV-1512,Gupta & Sons,20548.95
+2026-07-16,Muzaffarpur,INV-1482,Choudhary Stores,22250.11
+2026-07-16,Muzaffarpur,INV-1490,Das & Co,40320.94
+2026-07-16,Muzaffarpur,INV-1505,Pandey Suppliers,26425.09
+2026-07-16,Muzaffarpur,INV-1507,Yadav Retail,90981.43
+2026-07-16,Patna,INV-1522,Kumari Mart,12342.45
+2026-07-16,Patna,INV-1567,Pandey Suppliers,17833.51
+2026-07-17,Gaya,INV-1530,Verma Stores,40005.2
+2026-07-17,Gaya,INV-1539,Roy Brothers,15006.11
+2026-07-17,Muzaffarpur,INV-1514,Gupta & Sons,22241.2
+2026-07-17,Muzaffarpur,INV-1531,Singh General Store,10862.18
+2026-07-17,Muzaffarpur,INV-1551,Verma Stores,29346.35
+2026-07-17,Patna,INV-1529,Choudhary Stores,11934.34
+2026-07-17,Patna,INV-1538,Roy Brothers,3387.81
+2026-07-18,Gaya,INV-1518,Mishra Traders,5430.16
+2026-07-18,Gaya,INV-1544,Tiwari Traders,61399.11
+2026-07-18,Gaya,INV-1569,Das & Co,58615.99
+2026-07-18,Muzaffarpur,INV-1497,Yadav Retail,25526.03
+2026-07-18,Muzaffarpur,INV-1545,Yadav Retail,57527.71
+2026-07-18,Muzaffarpur,INV-1572,Sinha Mart,59190.08
+2026-07-18,Muzaffarpur,INV-1579,Lal General Store,5126.42
+2026-07-19,Muzaffarpur,INV-1506,Lal General Store,87422.28
+2026-07-19,Muzaffarpur,INV-1521,Lal General Store,16268.47
+2026-07-19,Muzaffarpur,INV-1556,Lal General Store,17420.12
+2026-07-19,Patna,INV-1562,Gupta & Sons,30408.2
+2026-07-19,Patna,INV-1563,Das & Co,20603.35
+2026-07-20,Gaya,INV-1542,Das & Co,34437.33
+2026-07-20,Gaya,INV-1559,Verma Stores,14174.79
+2026-07-20,Muzaffarpur,INV-1483,Singh General Store,47680.91
+2026-07-20,Patna,INV-1546,Yadav Retail,33856.42
+2026-07-21,Gaya,INV-1500,Sharma Traders,8964.54
+2026-07-21,Gaya,INV-1548,Das & Co,17259.29
+2026-07-21,Gaya,INV-1589,Tiwari Traders,49635.49
+2026-07-21,Patna,INV-1516,Sharma Traders,26540.29
+2026-07-22,Gaya,INV-1499,Jha Enterprises,53411.66
+2026-07-22,Gaya,INV-1524,Yadav Retail,11886.85
+2026-07-22,Muzaffarpur,INV-1550,Das & Co,2387.91
+2026-07-22,Muzaffarpur,INV-1561,Pandey Suppliers,13929.52
+2026-07-22,Patna,INV-1510,Sharma Traders,14195.26
+2026-07-22,Patna,INV-1595,Das & Co,11849.6
+2026-07-23,Gaya,INV-1504,Mishra Traders,4556.85
+2026-07-23,Gaya,INV-1578,Lal General Store,16266.25
+2026-07-23,Gaya,INV-1583,Verma Stores,59648.61
+2026-07-23,Muzaffarpur,INV-1566,Sinha Mart,72657.01
+2026-07-23,Patna,INV-1536,Mishra Traders,61884.64
+2026-07-23,Patna,INV-1541,Sharma Traders,27703.42
+2026-07-23,Patna,INV-1573,Choudhary Stores,23628.72
+2026-07-23,Patna,INV-1613,Yadav Retail,44587.77
+2026-07-24,Muzaffarpur,INV-1532,Choudhary Stores,99786.31
+2026-07-24,Muzaffarpur,INV-1612,Pandey Suppliers,94077.91
+2026-07-24,Patna,INV-1552,Jha Enterprises,97618.89
+2026-07-25,Gaya,INV-1603,Tiwari Traders,5695.66
+2026-07-25,Muzaffarpur,INV-1519,Jha Enterprises,19430.8
+2026-07-25,Patna,INV-1528,Sinha Mart,32735.91
+2026-07-25,Patna,INV-1557,Jha Enterprises,25827.02
+2026-07-26,Gaya,INV-1618,Singh General Store,77641.55
+2026-07-26,Muzaffarpur,INV-1526,Gupta & Sons,17028.78
+2026-07-26,Muzaffarpur,INV-1611,Yadav Retail,57962.37
+2026-07-26,Patna,INV-1527,Yadav Retail,49593.06
+2026-07-26,Patna,INV-1588,Das & Co,22675.16
+2026-07-26,Patna,INV-1601,Tiwari Traders,16742.92
+2026-07-28,Gaya,INV-1543,Pandey Suppliers,30552.81
+2026-07-28,Gaya,INV-1564,Das & Co,21245.63
+2026-07-28,Muzaffarpur,INV-1571,Roy Brothers,19649.83
+2026-07-28,Muzaffarpur,INV-1621,Singh General Store,41123.22
+2026-07-28,Patna,INV-1577,Mishra Traders,20641.54
+2026-07-28,Patna,INV-1615,Singh General Store,55634.32
+2026-07-29,Gaya,INV-1554,Kumari Mart,46371.72
+2026-07-29,Gaya,INV-1560,Tiwari Traders,66880.78
+2026-07-29,Gaya,INV-1597,Das & Co,19788.15
+2026-07-29,Patna,INV-1574,Verma Stores,39921.92
+2026-07-29,Patna,INV-1594,Kumari Mart,49027.86
+2026-07-29,Patna,INV-1622,Sharma Traders,45398.39
+2026-07-30,Gaya,INV-1608,Pandey Suppliers,53639.37
+2026-07-30,Patna,INV-1568,Gupta & Sons,32266.02
+2026-07-30,Patna,INV-1605,Das & Co,50139.18
+2026-07-30,Patna,INV-1616,Roy Brothers,28679.58
+2026-07-31,Gaya,INV-1609,Sharma Traders,12272.0
+2026-07-31,Patna,INV-1581,Sharma Traders,51395.44
+2026-07-31,Patna,INV-1596,Pandey Suppliers,25315.95
+2026-07-31,Patna,INV-1641,Mishra Traders,75640.91
+2026-08-01,Gaya,INV-1582,Jha Enterprises,10454.14
+2026-08-01,Muzaffarpur,INV-1565,Verma Stores,63441.69
+2026-08-01,Muzaffarpur,INV-1570,Gupta & Sons,55701.34
+2026-08-01,Muzaffarpur,INV-1648,Pandey Suppliers,77241.48
+2026-08-01,Patna,INV-1600,Pandey Suppliers,50011.97
+2026-08-01,Patna,INV-1640,Mishra Traders,101299.72
+2026-08-02,Gaya,INV-1654,Kumari Mart,75572.66
+2026-08-02,Muzaffarpur,INV-1633,Sharma Traders,65632.84
+2026-08-02,Muzaffarpur,INV-1649,Choudhary Stores,13646.29
+2026-08-03,Muzaffarpur,INV-1580,Gupta & Sons,42692.27
+2026-08-03,Muzaffarpur,INV-1604,Kumari Mart,15176.35
+2026-08-03,Muzaffarpur,INV-1656,Sinha Mart,33648.35
+2026-08-04,Gaya,INV-1623,Sharma Traders,22245.71
+2026-08-04,Gaya,INV-1668,Gupta & Sons,91411.62
+2026-08-04,Muzaffarpur,INV-1575,Sinha Mart,39171.01
+2026-08-04,Patna,INV-1614,Pandey Suppliers,46426.62
+2026-08-04,Patna,INV-1673,Pandey Suppliers,17406.93
+2026-08-05,Gaya,INV-1660,Verma Stores,58277.33
+2026-08-05,Gaya,INV-1662,Roy Brothers,38809.21
+2026-08-05,Gaya,INV-1678,Mishra Traders,15045.27
+2026-08-05,Muzaffarpur,INV-1650,Sinha Mart,49305.38
+2026-08-05,Muzaffarpur,INV-1657,Yadav Retail,32557.23
+2026-08-05,Patna,INV-1651,Verma Stores,16952.59
+2026-08-06,Gaya,INV-1631,Tiwari Traders,33550.08
+2026-08-06,Gaya,INV-1637,Sinha Mart,57834.44
+2026-08-06,Gaya,INV-1638,Lal General Store,37532.11
+2026-08-06,Muzaffarpur,INV-1664,Singh General Store,23308.59
+2026-08-06,Patna,INV-1628,Gupta & Sons,13763.68
+2026-08-06,Patna,INV-1665,Das & Co,87444.92
+2026-08-07,Gaya,INV-1590,Sharma Traders,62011.16
+2026-08-07,Gaya,INV-1591,Sinha Mart,33308.88
+2026-08-07,Gaya,INV-1632,Yadav Retail,22254.37
+2026-08-07,Muzaffarpur,INV-1626,Jha Enterprises,34329.33
+2026-08-07,Muzaffarpur,INV-1627,Verma Stores,19970.71
+2026-08-07,Patna,INV-1606,Pandey Suppliers,35258.7
+2026-08-08,Gaya,INV-1598,Singh General Store,69986.53
+2026-08-08,Muzaffarpur,INV-1634,Jha Enterprises,37137.27
+2026-08-08,Muzaffarpur,INV-1635,Jha Enterprises,68712.4
+2026-08-08,Patna,INV-1659,Gupta & Sons,62754.06
+2026-08-09,Gaya,INV-1602,Sharma Traders,34299.12
+2026-08-09,Gaya,INV-1661,Tiwari Traders,43400.03
+2026-08-09,Gaya,INV-1692,Lal General Store,4893.74
+2026-08-09,Muzaffarpur,INV-1599,Kumari Mart,17189.68
+2026-08-09,Muzaffarpur,INV-1620,Pandey Suppliers,20767.82
+2026-08-09,Muzaffarpur,INV-1652,Jha Enterprises,108719.38
+2026-08-09,Patna,INV-1607,Pandey Suppliers,12489.73
+2026-08-09,Patna,INV-1629,Das & Co,24768.7
+2026-08-09,Patna,INV-1630,Sinha Mart,76008.69
+2026-08-09,Patna,INV-1689,Gupta & Sons,61240.36
+2026-08-09,Patna,INV-1702,Gupta & Sons,75012.22
+2026-08-10,Muzaffarpur,INV-1619,Verma Stores,15364.42
+2026-08-10,Muzaffarpur,INV-1681,Gupta & Sons,54266.69
+2026-08-10,Patna,INV-1685,Kumari Mart,110315.91
+2026-08-11,Gaya,INV-1655,Singh General Store,22781.09
+2026-08-11,Gaya,INV-1691,Mishra Traders,4664.99
+2026-08-11,Muzaffarpur,INV-1610,Roy Brothers,36765.73
+2026-08-11,Patna,INV-1617,Gupta & Sons,110480.58
+2026-08-11,Patna,INV-1636,Tiwari Traders,11151.61
+2026-08-12,Muzaffarpur,INV-1625,Tiwari Traders,49627.83
+2026-08-12,Muzaffarpur,INV-1639,Singh General Store,5035.94
+2026-08-12,Muzaffarpur,INV-1643,Kumari Mart,26488.35
+2026-08-12,Muzaffarpur,INV-1720,Choudhary Stores,49707.68
+2026-08-12,Patna,INV-1644,Pandey Suppliers,100231.47
+2026-08-12,Patna,INV-1677,Jha Enterprises,4093.22
+2026-08-12,Patna,INV-1714,Lal General Store,8441.46
+2026-08-13,Muzaffarpur,INV-1658,Sinha Mart,46834.61
+2026-08-13,Muzaffarpur,INV-1663,Das & Co,18957.75
+2026-08-13,Muzaffarpur,INV-1688,Kumari Mart,3581.89
+2026-08-13,Muzaffarpur,INV-1713,Yadav Retail,20515.39
+2026-08-14,Patna,INV-1715,Choudhary Stores,53016.68
+2026-08-15,Gaya,INV-1642,Sharma Traders,64300.81
+2026-08-15,Gaya,INV-1686,Tiwari Traders,7229.3
+2026-08-15,Muzaffarpur,INV-1698,Lal General Store,83164.78
+2026-08-15,Patna,INV-1666,Gupta & Sons,20991.82
+2026-08-15,Patna,INV-1706,Pandey Suppliers,25419.04
+2026-08-16,Gaya,INV-1653,Jha Enterprises,2156.95
+2026-08-16,Muzaffarpur,INV-1705,Gupta & Sons,17346.36
+2026-08-17,Gaya,INV-1646,Mishra Traders,38792.27
+2026-08-17,Gaya,INV-1727,Verma Stores,54526.47
+2026-08-17,Muzaffarpur,INV-1671,Choudhary Stores,23937.42
+2026-08-17,Muzaffarpur,INV-1694,Yadav Retail,22393.86
+2026-08-18,Gaya,INV-1647,Choudhary Stores,56522.37
+2026-08-18,Gaya,INV-1716,Sharma Traders,25488.91
+2026-08-18,Gaya,INV-1738,Tiwari Traders,56395.73
+2026-08-18,Patna,INV-1672,Roy Brothers,76172.53
+2026-08-18,Patna,INV-1737,Gupta & Sons,73988.94
+2026-08-18,Patna,INV-1743,Lal General Store,6241.78
+2026-08-19,Gaya,INV-1645,Das & Co,117974.38
+2026-08-19,Gaya,INV-1669,Choudhary Stores,56102.63
+2026-08-19,Gaya,INV-1675,Sharma Traders,23048.25
+2026-08-19,Gaya,INV-1704,Das & Co,37803.43
+2026-08-19,Gaya,INV-1746,Choudhary Stores,11786.4
+2026-08-19,Muzaffarpur,INV-1670,Singh General Store,53618.09
+2026-08-19,Muzaffarpur,INV-1676,Das & Co,14633.31
+2026-08-19,Muzaffarpur,INV-1680,Kumari Mart,7936.39
+2026-08-19,Muzaffarpur,INV-1682,Das & Co,20475.53
+2026-08-19,Patna,INV-1674,Pandey Suppliers,107599.91
+2026-08-19,Patna,INV-1730,Sharma Traders,70303.84
+2026-08-20,Gaya,INV-1709,Mishra Traders,27866.64
+2026-08-20,Muzaffarpur,INV-1734,Verma Stores,39232.93
+2026-08-20,Patna,INV-1695,Sinha Mart,8062.39
+2026-08-20,Patna,INV-1701,Yadav Retail,66507.95
+2026-08-21,Gaya,INV-1687,Tiwari Traders,44497.21
+2026-08-21,Gaya,INV-1708,Jha Enterprises,71433.98
+2026-08-21,Gaya,INV-1755,Choudhary Stores,19412.79
+2026-08-21,Muzaffarpur,INV-1699,Jha Enterprises,14798.56
+2026-08-21,Muzaffarpur,INV-1758,Jha Enterprises,19559.34
+2026-08-21,Patna,INV-1667,Lal General Store,31413.57
+2026-08-21,Patna,INV-1726,Gupta & Sons,8939.2
+2026-08-22,Gaya,INV-1693,Lal General Store,65899.72
+2026-08-22,Muzaffarpur,INV-1728,Yadav Retail,12782.33
+2026-08-22,Patna,INV-1690,Tiwari Traders,42509.93
+2026-08-22,Patna,INV-1744,Jha Enterprises,75414.81
+2026-08-22,Patna,INV-1748,Roy Brothers,40468.3
+2026-08-22,Patna,INV-1766,Tiwari Traders,16383.72
+2026-08-23,Gaya,INV-1696,Pandey Suppliers,79709.52
+2026-08-23,Gaya,INV-1697,Pandey Suppliers,8402.48
+2026-08-23,Muzaffarpur,INV-1711,Pandey Suppliers,85525.2
+2026-08-23,Muzaffarpur,INV-1712,Gupta & Sons,17365.75
+2026-08-23,Muzaffarpur,INV-1719,Mishra Traders,20987.29
+2026-08-23,Muzaffarpur,INV-1764,Lal General Store,7112.71
+2026-08-23,Muzaffarpur,INV-1774,Roy Brothers,12260.65
+2026-08-24,Muzaffarpur,INV-1759,Pandey Suppliers,15129.17
+2026-08-24,Patna,INV-1683,Roy Brothers,6632.02
+2026-08-24,Patna,INV-1745,Verma Stores,19108.41
+2026-08-24,Patna,INV-1768,Lal General Store,52406.94
+2026-08-24,Patna,INV-1775,Sinha Mart,47982.94
+2026-08-25,Gaya,INV-1763,Choudhary Stores,88608.21
+2026-08-25,Muzaffarpur,INV-1735,Gupta & Sons,61348.27
+2026-08-25,Muzaffarpur,INV-1736,Jha Enterprises,6427.27
+2026-08-25,Patna,INV-1707,Roy Brothers,56172.25
+2026-08-26,Gaya,INV-1732,Pandey Suppliers,14124.52
+2026-08-26,Muzaffarpur,INV-1721,Lal General Store,22069.29
+2026-08-26,Patna,INV-1749,Yadav Retail,4075.24
+2026-08-26,Patna,INV-1754,Sinha Mart,19971.78
+2026-08-26,Patna,INV-1761,Mishra Traders,71328.87
+2026-08-27,Gaya,INV-1740,Sharma Traders,7325.15
+2026-08-27,Gaya,INV-1805,Kumari Mart,6934.15
+2026-08-27,Muzaffarpur,INV-1752,Sinha Mart,26139.98
+2026-08-28,Gaya,INV-1717,Jha Enterprises,15596.92
+2026-08-28,Patna,INV-1725,Roy Brothers,51227.69
+2026-08-28,Patna,INV-1777,Jha Enterprises,8525.9
+2026-08-28,Patna,INV-1812,Pandey Suppliers,62374.22
+2026-08-29,Gaya,INV-1703,Gupta & Sons,15320.17
+2026-08-29,Gaya,INV-1767,Kumari Mart,80719.5
+2026-08-29,Muzaffarpur,INV-1729,Pandey Suppliers,58820.32
+2026-08-29,Muzaffarpur,INV-1741,Choudhary Stores,11529.59
+2026-08-29,Muzaffarpur,INV-1779,Kumari Mart,11056.77
+2026-08-29,Patna,INV-1722,Das & Co,53102.77
+2026-08-29,Patna,INV-1731,Choudhary Stores,86896.79
+2026-08-30,Gaya,INV-1733,Verma Stores,29394.58
+2026-08-30,Gaya,INV-1750,Pandey Suppliers,22337.89
+2026-08-30,Muzaffarpur,INV-1742,Gupta & Sons,5891.61
+2026-08-30,Patna,INV-1753,Choudhary Stores,21762.56
+2026-08-30,Patna,INV-1776,Mishra Traders,77797.27
+2026-08-31,Gaya,INV-1790,Mishra Traders,22245.54
+2026-08-31,Gaya,INV-1821,Das & Co,94880.54
+2026-08-31,Muzaffarpur,INV-1747,Kumari Mart,39527.42
+2026-09-01,Gaya,INV-1718,Singh General Store,66315.34
+2026-09-01,Muzaffarpur,INV-1724,Yadav Retail,25462.93
+2026-09-01,Muzaffarpur,INV-1760,Lal General Store,35159.68
+2026-09-01,Muzaffarpur,INV-1784,Jha Enterprises,7110.68
+2026-09-01,Muzaffarpur,INV-1800,Choudhary Stores,8178.26
+2026-09-01,Muzaffarpur,INV-1834,Sharma Traders,19152.96
+2026-09-01,Patna,INV-1835,Roy Brothers,119071.31
+2026-09-02,Gaya,INV-1739,Sharma Traders,19724.49
+2026-09-02,Gaya,INV-1756,Sharma Traders,89305.75
+2026-09-02,Gaya,INV-1789,Verma Stores,46099.17
+2026-09-02,Muzaffarpur,INV-1815,Kumari Mart,24425.06
+2026-09-02,Muzaffarpur,INV-1822,Verma Stores,14343.63
+2026-09-02,Patna,INV-1769,Choudhary Stores,24133.63
+2026-09-02,Patna,INV-1781,Choudhary Stores,28268.75
+2026-09-02,Patna,INV-1824,Lal General Store,98170.38
+2026-09-03,Gaya,INV-1770,Tiwari Traders,59992.87
+2026-09-03,Muzaffarpur,INV-1806,Kumari Mart,5703.22
+2026-09-03,Muzaffarpur,INV-1810,Jha Enterprises,5847.24
+2026-09-03,Patna,INV-1795,Roy Brothers,22702.86
+2026-09-03,Patna,INV-1830,Sharma Traders,21556.23
+2026-09-04,Gaya,INV-1804,Kumari Mart,21846.4
+2026-09-04,Muzaffarpur,INV-1783,Tiwari Traders,20255.01
+2026-09-04,Muzaffarpur,INV-1801,Sharma Traders,113586.1
+2026-09-04,Patna,INV-1818,Verma Stores,11098.9
+2026-09-04,Patna,INV-1831,Das & Co,48097.35
+2026-09-05,Gaya,INV-1782,Choudhary Stores,11438.17
+2026-09-05,Gaya,INV-1788,Tiwari Traders,15412.04
+2026-09-05,Gaya,INV-1849,Sharma Traders,20794.74
+2026-09-06,Muzaffarpur,INV-1785,Mishra Traders,14650.39
+2026-09-06,Muzaffarpur,INV-1857,Mishra Traders,7726.9
+2026-09-06,Patna,INV-1845,Verma Stores,43827.82
+2026-09-07,Gaya,INV-1826,Gupta & Sons,33053.22
+2026-09-07,Muzaffarpur,INV-1780,Das & Co,5676.84
+2026-09-07,Muzaffarpur,INV-1791,Lal General Store,24109.92
+2026-09-07,Patna,INV-1786,Jha Enterprises,20917.35
+2026-09-07,Patna,INV-1807,Sharma Traders,11801.05
+2026-09-07,Patna,INV-1867,Jha Enterprises,59432.0
+2026-09-08,Patna,INV-1762,Lal General Store,29188.49
+2026-09-08,Patna,INV-1860,Sharma Traders,3241.62
+2026-09-09,Gaya,INV-1820,Singh General Store,65330.14
+2026-09-09,Muzaffarpur,INV-1765,Verma Stores,38992.64
+2026-09-09,Muzaffarpur,INV-1793,Sinha Mart,68407.91
+2026-09-09,Muzaffarpur,INV-1814,Pandey Suppliers,9427.49
+2026-09-09,Patna,INV-1868,Gupta & Sons,78563.01
+2026-09-10,Muzaffarpur,INV-1802,Sinha Mart,29982.59
+2026-09-11,Gaya,INV-1772,Tiwari Traders,38960.91
+2026-09-11,Patna,INV-1796,Das & Co,49569.69
+2026-09-11,Patna,INV-1803,Verma Stores,17509.16
+2026-09-11,Patna,INV-1811,Kumari Mart,45671.61
+2026-09-11,Patna,INV-1825,Gupta & Sons,93500.02
+2026-09-12,Gaya,INV-1799,Yadav Retail,24243.42
+2026-09-12,Muzaffarpur,INV-1879,Mishra Traders,21022.5
+2026-09-12,Muzaffarpur,INV-1880,Verma Stores,9821.92
+2026-09-12,Muzaffarpur,INV-1886,Pandey Suppliers,22473.39
+2026-09-12,Patna,INV-1840,Das & Co,4897.99
+2026-09-12,Patna,INV-1853,Jha Enterprises,22680.14
+2026-09-13,Gaya,INV-1872,Das & Co,11893.37
+2026-09-13,Muzaffarpur,INV-1833,Tiwari Traders,108685.22
+2026-09-13,Muzaffarpur,INV-1850,Verma Stores,33513.54
+2026-09-13,Patna,INV-1787,Lal General Store,76577.66
+2026-09-14,Gaya,INV-1836,Sharma Traders,28958.85
+2026-09-14,Gaya,INV-1895,Gupta & Sons,40970.51
+2026-09-14,Gaya,INV-1903,Das & Co,16185.52
+2026-09-14,Patna,INV-1808,Roy Brothers,14044.62
+2026-09-14,Patna,INV-1809,Das & Co,73984.82
+2026-09-14,Patna,INV-1876,Kumari Mart,39940.08
+2026-09-15,Muzaffarpur,INV-1816,Roy Brothers,36392.64
+2026-09-15,Patna,INV-1844,Tiwari Traders,15952.25
+2026-09-15,Patna,INV-1877,Yadav Retail,15118.7
+2026-09-15,Patna,INV-1899,Jha Enterprises,87666.32
+2026-09-15,Patna,INV-1914,Yadav Retail,109953.08
+2026-09-16,Gaya,INV-1841,Roy Brothers,26006.21
+2026-09-16,Gaya,INV-1846,Mishra Traders,15111.6
+2026-09-16,Muzaffarpur,INV-1837,Jha Enterprises,57851.89
+2026-09-16,Patna,INV-1817,Sinha Mart,47828.01
+2026-09-17,Gaya,INV-1813,Yadav Retail,18916.69
+2026-09-17,Gaya,INV-1871,Gupta & Sons,52881.21
+2026-09-17,Muzaffarpur,INV-1891,Gupta & Sons,13477.26
+2026-09-17,Patna,INV-1839,Sinha Mart,17155.65
+2026-09-18,Gaya,INV-1862,Pandey Suppliers,40847.62
+2026-09-18,Muzaffarpur,INV-1838,Roy Brothers,16781.92
+2026-09-18,Muzaffarpur,INV-1856,Tiwari Traders,88380.17
+2026-09-18,Muzaffarpur,INV-1864,Choudhary Stores,8198.99
+2026-09-19,Gaya,INV-1870,Singh General Store,56860.07
+2026-09-19,Gaya,INV-1900,Sinha Mart,22194.63
+2026-09-19,Gaya,INV-1934,Choudhary Stores,11593.27
+2026-09-19,Muzaffarpur,INV-1823,Choudhary Stores,96211.91
+2026-09-19,Muzaffarpur,INV-1828,Pandey Suppliers,78298.36
+2026-09-19,Muzaffarpur,INV-1917,Das & Co,15507.83
+2026-09-19,Patna,INV-1875,Sinha Mart,16763.83
+2026-09-19,Patna,INV-1909,Mishra Traders,49074.27
+2026-09-20,Gaya,INV-1922,Sharma Traders,11373.44
+2026-09-20,Patna,INV-1918,Kumari Mart,32242.77
+2026-09-21,Gaya,INV-1861,Das & Co,16027.01
+2026-09-21,Gaya,INV-1878,Kumari Mart,73949.3
+2026-09-21,Muzaffarpur,INV-1865,Kumari Mart,3791.1
+2026-09-21,Muzaffarpur,INV-1892,Gupta & Sons,45820.21
+2026-09-21,Patna,INV-1843,Lal General Store,5794.68
+2026-09-21,Patna,INV-1854,Mishra Traders,92482.8
+2026-09-21,Patna,INV-1898,Lal General Store,23384.95
+2026-09-21,Patna,INV-1902,Pandey Suppliers,14559.24
+2026-09-21,Patna,INV-1907,Gupta & Sons,111212.3
+2026-09-22,Gaya,INV-1884,Tiwari Traders,14035.99
+2026-09-22,Muzaffarpur,INV-1858,Das & Co,3718.68
+2026-09-22,Muzaffarpur,INV-1948,Verma Stores,33514.4
+2026-09-22,Patna,INV-1919,Mishra Traders,72883.74
+2026-09-23,Gaya,INV-1890,Singh General Store,55383.41
+2026-09-23,Gaya,INV-1904,Singh General Store,60648.68
+2026-09-23,Muzaffarpur,INV-1912,Lal General Store,8971.81
+2026-09-23,Patna,INV-1881,Verma Stores,73724.78
+2026-09-23,Patna,INV-1887,Das & Co,11450.17
+2026-09-24,Muzaffarpur,INV-1936,Das & Co,4463.9
+2026-09-24,Patna,INV-1893,Kumari Mart,64450.76
+2026-09-24,Patna,INV-1930,Tiwari Traders,39174.12
+2026-09-25,Gaya,INV-1889,Yadav Retail,11960.95
+2026-09-25,Gaya,INV-1894,Choudhary Stores,22245.12
+2026-09-25,Patna,INV-1942,Jha Enterprises,3330.5
+2026-09-26,Muzaffarpur,INV-1866,Das & Co,117579.44
+2026-09-26,Patna,INV-1925,Lal General Store,9251.14
+2026-09-26,Patna,INV-1959,Gupta & Sons,8979.98
+2026-09-27,Gaya,INV-1926,Verma Stores,36670.89
+2026-09-27,Muzaffarpur,INV-1896,Lal General Store,12850.85
+2026-09-27,Patna,INV-1920,Mishra Traders,116771.55
+2026-09-27,Patna,INV-1949,Singh General Store,13258.17
+2026-09-28,Gaya,INV-1910,Pandey Suppliers,30596.87
+2026-09-28,Gaya,INV-1927,Yadav Retail,9287.84
+2026-09-28,Gaya,INV-1933,Kumari Mart,8833.0
+2026-09-28,Muzaffarpur,INV-1874,Das & Co,51239.82
+2026-09-28,Muzaffarpur,INV-1906,Verma Stores,42737.31
+2026-09-28,Muzaffarpur,INV-1928,Sharma Traders,22532.54
+2026-09-28,Muzaffarpur,INV-1953,Yadav Retail,9265.72
+2026-09-28,Patna,INV-1974,Das & Co,16487.73
+2026-09-29,Gaya,INV-1961,Mishra Traders,62463.14
+2026-09-29,Muzaffarpur,INV-1901,Pandey Suppliers,23268.3
+2026-09-29,Muzaffarpur,INV-1935,Yadav Retail,10687.58
+2026-09-30,Gaya,INV-1915,Mishra Traders,67358.23
+2026-09-30,Gaya,INV-1932,Das & Co,7884.56
+2026-09-30,Gaya,INV-1939,Mishra Traders,68175.05
+2026-09-30,Gaya,INV-1944,Gupta & Sons,107465.12
+2026-09-30,Gaya,INV-1945,Das & Co,14209.01
+2026-09-30,Gaya,INV-1950,Choudhary Stores,25053.33
+2026-09-30,Gaya,INV-1951,Choudhary Stores,24059.56
+2026-09-30,Gaya,INV-1957,Roy Brothers,5805.91
+2026-09-30,Gaya,INV-1964,Kumari Mart,25614.49
+2026-09-30,Gaya,INV-1965,Sharma Traders,16144.95
+2026-09-30,Gaya,INV-1968,Roy Brothers,57318.76
+2026-09-30,Gaya,INV-1969,Yadav Retail,40089.62
+2026-09-30,Gaya,INV-1975,Das & Co,45587.41
+2026-09-30,Gaya,INV-1976,Tiwari Traders,16735.23
+2026-09-30,Gaya,INV-1983,Verma Stores,6764.52
+2026-09-30,Gaya,INV-1989,Verma Stores,35231.21
+2026-09-30,Gaya,INV-1994,Yadav Retail,16716.33
+2026-09-30,Gaya,INV-1995,Das & Co,14118.9
+2026-09-30,Gaya,INV-2000,Choudhary Stores,41592.63
+2026-09-30,Gaya,INV-2001,Jha Enterprises,60959.69
+2026-09-30,Gaya,INV-2002,Roy Brothers,14886.43
+2026-09-30,Gaya,INV-2011,Choudhary Stores,41554.31
+2026-09-30,Gaya,INV-2017,Pandey Suppliers,56343.25
+2026-09-30,Gaya,INV-2018,Roy Brothers,14061.47
+2026-09-30,Gaya,INV-2023,Choudhary Stores,116162.4
+2026-09-30,Muzaffarpur,INV-1911,Gupta & Sons,12366.18
+2026-09-30,Muzaffarpur,INV-1913,Pandey Suppliers,23037.53
+2026-09-30,Muzaffarpur,INV-1916,Mishra Traders,7101.61
+2026-09-30,Muzaffarpur,INV-1923,Pandey Suppliers,47460.58
+2026-09-30,Muzaffarpur,INV-1929,Choudhary Stores,29737.72
+2026-09-30,Muzaffarpur,INV-1940,Kumari Mart,13865.42
+2026-09-30,Muzaffarpur,INV-1946,Tiwari Traders,17590.02
+2026-09-30,Muzaffarpur,INV-1947,Choudhary Stores,15757.76
+2026-09-30,Muzaffarpur,INV-1952,Pandey Suppliers,24307.51
+2026-09-30,Muzaffarpur,INV-1958,Choudhary Stores,36312.81
+2026-09-30,Muzaffarpur,INV-1962,Choudhary Stores,46400.17
+2026-09-30,Muzaffarpur,INV-1966,Lal General Store,82611.71
+2026-09-30,Muzaffarpur,INV-1967,Roy Brothers,9351.61
+2026-09-30,Muzaffarpur,INV-1970,Singh General Store,28675.49
+2026-09-30,Muzaffarpur,INV-1971,Roy Brothers,101930.6
+2026-09-30,Muzaffarpur,INV-1977,Tiwari Traders,75534.5
+2026-09-30,Muzaffarpur,INV-1978,Mishra Traders,54786.72
+2026-09-30,Muzaffarpur,INV-1979,Choudhary Stores,76333.24
+2026-09-30,Muzaffarpur,INV-1984,Gupta & Sons,99256.74
+2026-09-30,Muzaffarpur,INV-1986,Verma Stores,27818.28
+2026-09-30,Muzaffarpur,INV-1991,Sinha Mart,17694.06
+2026-09-30,Muzaffarpur,INV-1996,Kumari Mart,34283.75
+2026-09-30,Muzaffarpur,INV-2003,Kumari Mart,14713.27
+2026-09-30,Muzaffarpur,INV-2004,Yadav Retail,89776.68
+2026-09-30,Muzaffarpur,INV-2005,Sinha Mart,59943.08
+2026-09-30,Muzaffarpur,INV-2012,Singh General Store,6348.43
+2026-09-30,Muzaffarpur,INV-2013,Roy Brothers,49559.79
+2026-09-30,Muzaffarpur,INV-2024,Das & Co,9175.79
+2026-09-30,Muzaffarpur,INV-2025,Jha Enterprises,26057.48
+2026-09-30,Muzaffarpur,INV-2026,Verma Stores,8679.29
+2026-09-30,Patna,INV-1908,Sinha Mart,42697.85
+2026-09-30,Patna,INV-1931,Tiwari Traders,16828.05
+2026-09-30,Patna,INV-1937,Choudhary Stores,9932.92
+2026-09-30,Patna,INV-1943,Kumari Mart,9855.2
+2026-09-30,Patna,INV-1954,Tiwari Traders,35432.0
+2026-09-30,Patna,INV-1955,Yadav Retail,3153.07
+2026-09-30,Patna,INV-1956,Sharma Traders,59324.93
+2026-09-30,Patna,INV-1960,Mishra Traders,81651.71
+2026-09-30,Patna,INV-1963,Sinha Mart,82648.18
+2026-09-30,Patna,INV-1972,Mishra Traders,82846.68
+2026-09-30,Patna,INV-1973,Pandey Suppliers,60968.11
+2026-09-30,Patna,INV-1981,Jha Enterprises,88525.11
+2026-09-30,Patna,INV-1982,Mishra Traders,119509.62
+2026-09-30,Patna,INV-1987,Lal General Store,4255.06
+2026-09-30,Patna,INV-1988,Verma Stores,7572.85
+2026-09-30,Patna,INV-1998,Pandey Suppliers,16909.96
+2026-09-30,Patna,INV-1999,Lal General Store,17846.17
+2026-09-30,Patna,INV-2006,Sharma Traders,40158.57
+2026-09-30,Patna,INV-2007,Lal General Store,11937.32
+2026-09-30,Patna,INV-2008,Lal General Store,22717.96
+2026-09-30,Patna,INV-2010,Lal General Store,17065.95
+2026-09-30,Patna,INV-2014,Pandey Suppliers,10020.11
+2026-09-30,Patna,INV-2015,Jha Enterprises,85551.89
+2026-09-30,Patna,INV-2020,Das & Co,6011.56
+2026-09-30,Patna,INV-2021,Kumari Mart,14548.69
+2026-09-30,Patna,INV-2022,Das & Co,75725.91
+2026-09-30,Patna,INV-2027,Das & Co,14850.11
+2026-09-30,Patna,INV-2028,Das & Co,29219.58
