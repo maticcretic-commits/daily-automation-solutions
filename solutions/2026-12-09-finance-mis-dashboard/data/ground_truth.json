@@ -1,0 +1,177 @@
+{
+  "rows": {
+    "sales": 1028,
+    "expenses": 156,
+    "collections": 884
+  },
+  "as_of": "2026-09-30",
+  "focus_month": "2026-09",
+  "months": [
+    {
+      "month": "2026-04",
+      "sales": 7576787.53,
+      "cogs": 6023362.81,
+      "gross_profit": 1553424.72,
+      "expenses": 546340.15,
+      "collections": 3342426.49,
+      "net_profit": 1007084.57
+    },
+    {
+      "month": "2026-05",
+      "sales": 6710328.9,
+      "cogs": 5369120.57,
+      "gross_profit": 1341208.33,
+      "expenses": 468339.63,
+      "collections": 5278962.81,
+      "net_profit": 872868.7
+    },
+    {
+      "month": "2026-06",
+      "sales": 6738933.6,
+      "cogs": 5379346.49,
+      "gross_profit": 1359587.11,
+      "expenses": 529670.1,
+      "collections": 4631704.81,
+      "net_profit": 829917.01
+    },
+    {
+      "month": "2026-07",
+      "sales": 7340279.84,
+      "cogs": 5879006.27,
+      "gross_profit": 1461273.57,
+      "expenses": 730077.58,
+      "collections": 5449339.48,
+      "net_profit": 731195.99
+    },
+    {
+      "month": "2026-08",
+      "sales": 7021332.16,
+      "cogs": 5598992.56,
+      "gross_profit": 1422339.6,
+      "expenses": 536348.85,
+      "collections": 6270088.97,
+      "net_profit": 885990.75
+    },
+    {
+      "month": "2026-09",
+      "sales": 7262627.07,
+      "cogs": 5791238.66,
+      "gross_profit": 1471388.41,
+      "expenses": 659044.07,
+      "collections": 8025193.84,
+      "net_profit": 812344.34
+    }
+  ],
+  "branches": [
+    {
+      "branch": "Gaya",
+      "sales": 13423949.82,
+      "cogs": 10703607.38,
+      "gross_profit": 2720342.44,
+      "expenses": 753305.07,
+      "net_profit": 1967037.37,
+      "collections": 10025406.39,
+      "collection_efficiency": 0.7468
+    },
+    {
+      "branch": "Muzaffarpur",
+      "sales": 13757666.24,
+      "cogs": 10945949.13,
+      "gross_profit": 2811717.11,
+      "expenses": 1259107.71,
+      "net_profit": 1552609.4,
+      "collections": 10963531.69,
+      "collection_efficiency": 0.7969
+    },
+    {
+      "branch": "Patna",
+      "sales": 15468673.04,
+      "cogs": 12391510.85,
+      "gross_profit": 3077162.19,
+      "expenses": 1457407.6,
+      "net_profit": 1619754.59,
+      "collections": 12008778.32,
+      "collection_efficiency": 0.7763
+    }
+  ],
+  "ageing": {
+    "outstanding": {
+      "Current": 1933483.01,
+      "1-30": 1458825.24,
+      "31-60": 1257339.9,
+      "61-90": 1503613.44,
+      "90+": 3499311.11,
+      "Settled": 0.0
+    },
+    "counts": {
+      "Current": 61,
+      "1-30": 45,
+      "31-60": 43,
+      "61-90": 50,
+      "90+": 111,
+      "Settled": 718
+    },
+    "overdue_90plus": 3499311.11
+  },
+  "cashflow": [
+    {
+      "month": "2026-04",
+      "cash_in": 3342426.49,
+      "cash_out": 546340.15,
+      "net_cash": 2796086.34,
+      "cumulative": 2796086.34
+    },
+    {
+      "month": "2026-05",
+      "cash_in": 5278962.81,
+      "cash_out": 468339.63,
+      "net_cash": 4810623.18,
+      "cumulative": 7606709.52
+    },
+    {
+      "month": "2026-06",
+      "cash_in": 4631704.81,
+      "cash_out": 529670.1,
+      "net_cash": 4102034.71,
+      "cumulative": 11708744.23
+    },
+    {
+      "month": "2026-07",
+      "cash_in": 5449339.48,
+      "cash_out": 730077.58,
+      "net_cash": 4719261.9,
+      "cumulative": 16428006.13
+    },
+    {
+      "month": "2026-08",
+      "cash_in": 6270088.97,
+      "cash_out": 536348.85,
+      "net_cash": 5733740.12,
+      "cumulative": 22161746.25
+    },
+    {
+      "month": "2026-09",
+      "cash_in": 8025193.84,
+      "cash_out": 659044.07,
+      "net_cash": 7366149.77,
+      "cumulative": 29527896.02
+    }
+  ],
+  "totals": {
+    "sales": 42650289.1,
+    "cogs": 34041067.36,
+    "gross_profit": 8609221.74,
+    "expenses": 3469820.38,
+    "collections": 32997716.4,
+    "net_profit": 5139401.36,
+    "outstanding": 9652572.7,
+    "collection_efficiency": 0.7737
+  },
+  "best_branch": "Gaya",
+  "focus_month_kpis": {
+    "sales": 7262627.07,
+    "gross_profit": 1471388.41,
+    "net_profit": 812344.34,
+    "collection_efficiency": 1.105
+  }
+}
