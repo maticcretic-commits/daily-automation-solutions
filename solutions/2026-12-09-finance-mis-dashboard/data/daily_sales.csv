@@ -1,0 +1,1029 @@
+date,branch,category,invoice,customer,amount,cost,status,due_date
+2026-04-01,Gaya,Stationery,INV-1001,Roy Brothers,12201.19,9201.06,Paid,2026-05-01
+2026-04-01,Gaya,Stationery,INV-1002,Kumari Mart,18049.84,12309.39,Partial,2026-05-01
+2026-04-01,Muzaffarpur,Electronics,INV-1003,Singh General Store,39162.65,31322.61,Unpaid,2026-05-01
+2026-04-01,Muzaffarpur,Hardware,INV-1004,Das & Co,66512.19,50783.3,Paid,2026-05-01
+2026-04-01,Muzaffarpur,Stationery,INV-1005,Mishra Traders,12066.37,9097.59,Partial,2026-05-01
+2026-04-01,Patna,FMCG,INV-1006,Mishra Traders,54487.63,44229.15,Paid,2026-05-01
+2026-04-01,Patna,Electronics,INV-1007,Choudhary Stores,98447.11,80744.04,Partial,2026-05-01
+2026-04-02,Gaya,Electronics,INV-1008,Singh General Store,53817.17,46145.93,Partial,2026-05-02
+2026-04-02,Gaya,Electronics,INV-1009,Choudhary Stores,109886.58,87185.54,Paid,2026-05-02
+2026-04-02,Muzaffarpur,FMCG,INV-1010,Gupta & Sons,44258.23,33689.18,Partial,2026-05-02
+2026-04-02,Muzaffarpur,Electronics,INV-1011,Tiwari Traders,52589.84,42484.69,Paid,2026-05-02
+2026-04-02,Muzaffarpur,Electronics,INV-1012,Yadav Retail,44244.07,37887.59,Partial,2026-05-02
+2026-04-02,Patna,Stationery,INV-1013,Singh General Store,4185.84,2868.6,Paid,2026-05-02
+2026-04-02,Patna,Electronics,INV-1014,Kumari Mart,38200.87,31202.15,Paid,2026-05-02
+2026-04-03,Gaya,FMCG,INV-1015,Mishra Traders,34716.89,26728.57,Partial,2026-05-03
+2026-04-03,Gaya,Electronics,INV-1016,Choudhary Stores,19981.31,17152.82,Paid,2026-05-03
+2026-04-03,Muzaffarpur,Stationery,INV-1017,Mishra Traders,5275.43,3859.63,Paid,2026-05-03
+2026-04-03,Muzaffarpur,Hardware,INV-1018,Pandey Suppliers,31736.51,26105.84,Paid,2026-05-03
+2026-04-03,Muzaffarpur,FMCG,INV-1019,Pandey Suppliers,14687.64,11515.11,Paid,2026-05-03
+2026-04-03,Patna,Electronics,INV-1020,Choudhary Stores,80827.19,66619.71,Paid,2026-05-03
+2026-04-03,Patna,FMCG,INV-1021,Yadav Retail,10035.47,7515.13,Paid,2026-05-03
+2026-04-03,Patna,Stationery,INV-1022,Pandey Suppliers,20609.65,15107.93,Paid,2026-05-03
+2026-04-04,Gaya,Hardware,INV-1023,Roy Brothers,60274.52,48978.6,Paid,2026-05-04
+2026-04-04,Gaya,FMCG,INV-1024,Yadav Retail,22702.31,17165.47,Paid,2026-05-04
+2026-04-04,Gaya,Stationery,INV-1025,Roy Brothers,24860.37,17905.37,Partial,2026-05-04
+2026-04-04,Muzaffarpur,Hardware,INV-1026,Gupta & Sons,10196.97,8418.61,Paid,2026-05-04
+2026-04-04,Muzaffarpur,FMCG,INV-1027,Verma Stores,27214.47,20815.41,Paid,2026-05-04
+2026-04-04,Patna,Electronics,INV-1028,Sinha Mart,56524.7,46147.84,Paid,2026-05-04
+2026-04-04,Patna,Hardware,INV-1029,Yadav Retail,79031.18,61669.49,Paid,2026-05-04
+2026-04-04,Patna,FMCG,INV-1030,Sinha Mart,44019.28,33150.64,Paid,2026-05-04
+2026-04-05,Gaya,Stationery,INV-1031,Verma Stores,8731.3,6439.09,Paid,2026-05-05
+2026-04-05,Gaya,Stationery,INV-1032,Choudhary Stores,19696.81,14641.0,Partial,2026-05-05
+2026-04-05,Muzaffarpur,Stationery,INV-1033,Sharma Traders,13677.7,10342.29,Paid,2026-05-05
+2026-04-05,Patna,Stationery,INV-1034,Das & Co,22540.02,15905.9,Partial,2026-05-05
+2026-04-05,Patna,Electronics,INV-1035,Verma Stores,47247.44,38331.46,Paid,2026-05-05
+2026-04-06,Gaya,Stationery,INV-1036,Lal General Store,4424.83,3203.16,Paid,2026-05-06
+2026-04-06,Muzaffarpur,FMCG,INV-1037,Choudhary Stores,21551.13,16082.07,Partial,2026-05-06
+2026-04-06,Muzaffarpur,Stationery,INV-1038,Lal General Store,12678.04,9492.32,Paid,2026-05-06
+2026-04-06,Patna,Electronics,INV-1039,Roy Brothers,75186.87,58661.67,Paid,2026-05-06
+2026-04-06,Patna,Hardware,INV-1040,Choudhary Stores,60727.33,46996.06,Unpaid,2026-05-06
+2026-04-06,Patna,Hardware,INV-1041,Mishra Traders,53510.87,42508.94,Paid,2026-05-06
+2026-04-07,Gaya,FMCG,INV-1042,Jha Enterprises,35203.23,26619.37,Paid,2026-05-07
+2026-04-07,Gaya,Stationery,INV-1043,Gupta & Sons,3174.97,2390.48,Paid,2026-05-07
+2026-04-07,Muzaffarpur,Electronics,INV-1044,Kumari Mart,68996.51,55304.56,Paid,2026-05-07
+2026-04-07,Muzaffarpur,FMCG,INV-1045,Lal General Store,42775.54,33239.18,Unpaid,2026-05-07
+2026-04-07,Muzaffarpur,FMCG,INV-1046,Sharma Traders,17662.49,13862.53,Paid,2026-05-07
+2026-04-07,Patna,Stationery,INV-1047,Singh General Store,11692.11,8227.45,Partial,2026-05-07
+2026-04-07,Patna,Stationery,INV-1048,Yadav Retail,18055.12,13296.37,Paid,2026-05-07
+2026-04-08,Gaya,Stationery,INV-1049,Sharma Traders,24769.58,18306.35,Paid,2026-05-08
+2026-04-08,Gaya,Electronics,INV-1050,Lal General Store,114244.93,90094.51,Paid,2026-05-08
+2026-04-08,Gaya,Stationery,INV-1051,Gupta & Sons,8435.39,6392.85,Paid,2026-05-08
+2026-04-08,Muzaffarpur,Stationery,INV-1052,Das & Co,14753.51,10734.51,Paid,2026-05-08
+2026-04-08,Muzaffarpur,FMCG,INV-1053,Singh General Store,23954.58,18253.89,Partial,2026-05-08
+2026-04-08,Patna,Stationery,INV-1054,Jha Enterprises,19917.02,14455.72,Paid,2026-05-08
+2026-04-08,Patna,FMCG,INV-1055,Gupta & Sons,14893.97,11783.66,Paid,2026-05-08
+2026-04-09,Gaya,Stationery,INV-1056,Kumari Mart,5375.96,3965.7,Paid,2026-05-09
+2026-04-09,Gaya,FMCG,INV-1057,Sharma Traders,42258.85,33227.83,Paid,2026-05-09
+2026-04-09,Muzaffarpur,Stationery,INV-1058,Jha Enterprises,15352.74,10661.12,Unpaid,2026-05-09
+2026-04-09,Muzaffarpur,Hardware,INV-1059,Verma Stores,53743.75,41120.31,Paid,2026-05-09
+2026-04-09,Muzaffarpur,Electronics,INV-1060,Gupta & Sons,109299.36,89491.62,Paid,2026-05-09
+2026-04-09,Patna,Electronics,INV-1061,Yadav Retail,54230.61,46432.9,Paid,2026-05-09
+2026-04-09,Patna,Stationery,INV-1062,Gupta & Sons,23720.69,17740.83,Paid,2026-05-09
+2026-04-10,Gaya,Hardware,INV-1063,Sharma Traders,88020.71,71609.86,Unpaid,2026-05-10
+2026-04-10,Muzaffarpur,Stationery,INV-1064,Choudhary Stores,10427.7,7822.11,Unpaid,2026-05-10
+2026-04-10,Muzaffarpur,Electronics,INV-1065,Pandey Suppliers,107483.01,90663.48,Paid,2026-05-10
+2026-04-10,Muzaffarpur,Hardware,INV-1066,Singh General Store,84529.14,66445.01,Paid,2026-05-10
+2026-04-10,Patna,Electronics,INV-1067,Tiwari Traders,61098.68,50573.33,Paid,2026-05-10
+2026-04-10,Patna,Hardware,INV-1068,Yadav Retail,57281.54,47566.37,Paid,2026-05-10
+2026-04-10,Patna,Hardware,INV-1069,Singh General Store,56269.01,46028.5,Paid,2026-05-10
+2026-04-11,Gaya,FMCG,INV-1070,Pandey Suppliers,58142.61,44848.43,Paid,2026-05-11
+2026-04-11,Gaya,Electronics,INV-1071,Jha Enterprises,98407.25,80255.79,Paid,2026-05-11
+2026-04-11,Gaya,FMCG,INV-1072,Choudhary Stores,57241.11,44763.78,Partial,2026-05-11
+2026-04-11,Muzaffarpur,Stationery,INV-1073,Mishra Traders,5415.47,3811.3,Paid,2026-05-11
+2026-04-11,Muzaffarpur,Electronics,INV-1074,Das & Co,39417.49,33202.39,Paid,2026-05-11
+2026-04-11,Patna,Hardware,INV-1075,Yadav Retail,73420.88,56475.16,Paid,2026-05-11
+2026-04-11,Patna,Stationery,INV-1076,Yadav Retail,9620.87,7226.68,Paid,2026-05-11
+2026-04-11,Patna,Electronics,INV-1077,Sharma Traders,26923.34,22403.6,Partial,2026-05-11
+2026-04-12,Muzaffarpur,Electronics,INV-1078,Mishra Traders,56617.85,46902.81,Partial,2026-05-12
+2026-04-13,Gaya,Hardware,INV-1079,Choudhary Stores,64374.0,48969.97,Paid,2026-05-13
+2026-04-13,Gaya,FMCG,INV-1080,Mishra Traders,24033.85,18759.88,Unpaid,2026-05-13
+2026-04-13,Gaya,Electronics,INV-1081,Sinha Mart,28132.92,23875.79,Paid,2026-05-13
+2026-04-13,Muzaffarpur,FMCG,INV-1082,Pandey Suppliers,37994.15,30964.34,Paid,2026-05-13
+2026-04-13,Muzaffarpur,FMCG,INV-1083,Das & Co,33470.72,26179.42,Paid,2026-05-13
+2026-04-13,Muzaffarpur,Stationery,INV-1084,Roy Brothers,5259.98,3592.95,Partial,2026-05-13
+2026-04-13,Patna,Hardware,INV-1085,Sinha Mart,12038.02,9947.28,Paid,2026-05-13
+2026-04-13,Patna,FMCG,INV-1086,Mishra Traders,27857.96,22389.04,Paid,2026-05-13
+2026-04-13,Patna,Electronics,INV-1087,Yadav Retail,26827.73,23046.99,Paid,2026-05-13
+2026-04-14,Gaya,Stationery,INV-1088,Mishra Traders,20590.58,15118.23,Paid,2026-05-14
+2026-04-14,Gaya,Electronics,INV-1089,Verma Stores,106870.36,88200.9,Paid,2026-05-14
+2026-04-14,Gaya,FMCG,INV-1090,Singh General Store,11311.76,8890.45,Paid,2026-05-14
+2026-04-14,Muzaffarpur,FMCG,INV-1091,Das & Co,13820.77,11216.79,Paid,2026-05-14
+2026-04-14,Muzaffarpur,Electronics,INV-1092,Lal General Store,33728.28,26522.91,Partial,2026-05-14
+2026-04-14,Muzaffarpur,Stationery,INV-1093,Sinha Mart,6700.36,4829.69,Paid,2026-05-14
+2026-04-14,Patna,Hardware,INV-1094,Das & Co,71007.79,55513.07,Paid,2026-05-14
+2026-04-15,Gaya,FMCG,INV-1095,Tiwari Traders,40842.49,32761.83,Paid,2026-05-15
+2026-04-15,Muzaffarpur,Hardware,INV-1096,Jha Enterprises,42112.38,33178.23,Paid,2026-05-15
+2026-04-15,Muzaffarpur,Stationery,INV-1097,Mishra Traders,3144.25,2197.71,Unpaid,2026-05-15
+2026-04-15,Muzaffarpur,Stationery,INV-1098,Lal General Store,8911.27,6252.67,Paid,2026-05-15
+2026-04-15,Patna,Hardware,INV-1099,Mishra Traders,78169.54,65157.85,Paid,2026-05-15
+2026-04-15,Patna,FMCG,INV-1100,Gupta & Sons,54829.58,44814.86,Paid,2026-05-15
+2026-04-16,Gaya,Stationery,INV-1101,Roy Brothers,21323.13,14762.31,Partial,2026-05-16
+2026-04-16,Gaya,Hardware,INV-1102,Pandey Suppliers,56640.74,46903.7,Unpaid,2026-05-16
+2026-04-16,Gaya,FMCG,INV-1103,Gupta & Sons,29356.91,23819.78,Paid,2026-05-16
+2026-04-16,Muzaffarpur,Electronics,INV-1104,Choudhary Stores,47482.8,38008.51,Paid,2026-05-16
+2026-04-16,Muzaffarpur,FMCG,INV-1105,Singh General Store,38248.76,30073.38,Paid,2026-05-16
+2026-04-16,Muzaffarpur,Hardware,INV-1106,Kumari Mart,65575.82,53483.88,Paid,2026-05-16
+2026-04-16,Patna,Hardware,INV-1107,Jha Enterprises,88211.29,72252.33,Paid,2026-05-16
+2026-04-16,Patna,Stationery,INV-1108,Gupta & Sons,14017.06,9551.98,Paid,2026-05-16
+2026-04-16,Patna,Electronics,INV-1109,Jha Enterprises,54569.93,44188.69,Partial,2026-05-16
+2026-04-17,Gaya,Stationery,INV-1110,Sinha Mart,17067.39,12969.58,Partial,2026-05-17
+2026-04-17,Muzaffarpur,Electronics,INV-1111,Lal General Store,28937.06,24008.17,Unpaid,2026-05-17
+2026-04-17,Patna,FMCG,INV-1112,Tiwari Traders,38263.81,30928.04,Paid,2026-05-17
+2026-04-18,Gaya,Stationery,INV-1113,Sinha Mart,18840.86,13893.7,Paid,2026-05-18
+2026-04-18,Gaya,Stationery,INV-1114,Sharma Traders,5293.88,3915.91,Unpaid,2026-05-18
+2026-04-18,Gaya,Stationery,INV-1115,Jha Enterprises,3257.34,2258.87,Paid,2026-05-18
+2026-04-18,Muzaffarpur,Electronics,INV-1116,Gupta & Sons,92466.93,72708.2,Paid,2026-05-18
+2026-04-18,Muzaffarpur,Electronics,INV-1117,Sharma Traders,46922.18,38573.54,Paid,2026-05-18
+2026-04-18,Muzaffarpur,Stationery,INV-1118,Gupta & Sons,22586.55,16837.28,Paid,2026-05-18
+2026-04-18,Patna,FMCG,INV-1119,Singh General Store,34358.59,25987.78,Unpaid,2026-05-18
+2026-04-19,Muzaffarpur,Hardware,INV-1120,Sinha Mart,38785.13,32373.79,Paid,2026-05-19
+2026-04-19,Muzaffarpur,FMCG,INV-1121,Yadav Retail,47488.96,36463.88,Partial,2026-05-19
+2026-04-20,Gaya,Electronics,INV-1122,Yadav Retail,104409.63,88642.52,Unpaid,2026-05-20
+2026-04-20,Gaya,Stationery,INV-1123,Kumari Mart,9034.96,6203.19,Paid,2026-05-20
+2026-04-20,Gaya,Hardware,INV-1124,Lal General Store,50746.76,42504.88,Paid,2026-05-20
+2026-04-20,Muzaffarpur,FMCG,INV-1125,Singh General Store,51616.45,38424.65,Paid,2026-05-20
+2026-04-20,Muzaffarpur,Hardware,INV-1126,Tiwari Traders,33146.96,25669.65,Paid,2026-05-20
+2026-04-20,Muzaffarpur,Hardware,INV-1127,Das & Co,66377.88,53087.71,Paid,2026-05-20
+2026-04-20,Patna,Stationery,INV-1128,Sinha Mart,10642.15,7897.18,Unpaid,2026-05-20
+2026-04-20,Patna,Hardware,INV-1129,Jha Enterprises,42011.08,34659.64,Paid,2026-05-20
+2026-04-21,Gaya,Stationery,INV-1130,Yadav Retail,21765.05,15264.13,Paid,2026-05-21
+2026-04-21,Muzaffarpur,Stationery,INV-1131,Yadav Retail,9931.08,7381.71,Paid,2026-05-21
+2026-04-21,Muzaffarpur,Electronics,INV-1132,Tiwari Traders,16567.57,14003.9,Paid,2026-05-21
+2026-04-21,Patna,Electronics,INV-1133,Jha Enterprises,26926.79,21867.56,Partial,2026-05-21
+2026-04-21,Patna,Electronics,INV-1134,Jha Enterprises,67892.4,55347.23,Paid,2026-05-21
+2026-04-21,Patna,FMCG,INV-1135,Yadav Retail,31008.89,25258.91,Paid,2026-05-21
+2026-04-22,Gaya,FMCG,INV-1136,Gupta & Sons,43335.95,34986.64,Paid,2026-05-22
+2026-04-22,Muzaffarpur,Hardware,INV-1137,Pandey Suppliers,67539.78,56720.55,Paid,2026-05-22
+2026-04-22,Muzaffarpur,Hardware,INV-1138,Verma Stores,67769.09,53665.59,Paid,2026-05-22
+2026-04-22,Muzaffarpur,Hardware,INV-1139,Sinha Mart,52293.94,41542.63,Unpaid,2026-05-22
+2026-04-22,Patna,Hardware,INV-1140,Singh General Store,48517.74,38502.82,Paid,2026-05-22
+2026-04-22,Patna,Electronics,INV-1141,Mishra Traders,60892.4,50921.82,Paid,2026-05-22
+2026-04-22,Patna,FMCG,INV-1142,Roy Brothers,41030.72,33392.16,Unpaid,2026-05-22
+2026-04-23,Gaya,Stationery,INV-1143,Yadav Retail,8897.36,6658.06,Partial,2026-05-23
+2026-04-23,Gaya,Hardware,INV-1144,Gupta & Sons,18257.75,15305.29,Paid,2026-05-23
+2026-04-23,Gaya,FMCG,INV-1145,Lal General Store,25991.4,21082.8,Unpaid,2026-05-23
+2026-04-23,Muzaffarpur,Hardware,INV-1146,Pandey Suppliers,87337.45,68439.65,Paid,2026-05-23
+2026-04-23,Patna,Stationery,INV-1147,Mishra Traders,24378.38,17813.15,Paid,2026-05-23
+2026-04-23,Patna,Electronics,INV-1148,Sinha Mart,15224.13,12220.56,Paid,2026-05-23
+2026-04-24,Gaya,Hardware,INV-1149,Choudhary Stores,37450.93,30239.77,Paid,2026-05-24
+2026-04-24,Muzaffarpur,Stationery,INV-1150,Das & Co,14654.53,10792.03,Paid,2026-05-24
+2026-04-24,Muzaffarpur,FMCG,INV-1151,Choudhary Stores,42616.0,31567.67,Unpaid,2026-05-24
+2026-04-24,Muzaffarpur,Electronics,INV-1152,Verma Stores,78399.55,62216.59,Paid,2026-05-24
+2026-04-24,Patna,Hardware,INV-1153,Choudhary Stores,28456.27,23590.37,Paid,2026-05-24
+2026-04-24,Patna,Electronics,INV-1154,Das & Co,81299.82,64087.22,Paid,2026-05-24
+2026-04-25,Gaya,Stationery,INV-1155,Das & Co,6734.55,4985.89,Paid,2026-05-25
+2026-04-25,Gaya,FMCG,INV-1156,Tiwari Traders,51786.76,38347.13,Paid,2026-05-25
+2026-04-25,Gaya,Hardware,INV-1157,Lal General Store,51537.48,39341.97,Unpaid,2026-05-25
+2026-04-25,Muzaffarpur,FMCG,INV-1158,Kumari Mart,50262.53,40578.28,Paid,2026-05-25
+2026-04-25,Patna,FMCG,INV-1159,Mishra Traders,28723.76,21632.75,Paid,2026-05-25
+2026-04-25,Patna,Hardware,INV-1160,Verma Stores,86677.15,69580.4,Paid,2026-05-25
+2026-04-26,Gaya,FMCG,INV-1161,Mishra Traders,16417.98,13163.26,Paid,2026-05-26
+2026-04-26,Gaya,FMCG,INV-1162,Das & Co,54738.32,42644.04,Unpaid,2026-05-26
+2026-04-26,Patna,Stationery,INV-1163,Choudhary Stores,6905.91,5145.0,Paid,2026-05-26
+2026-04-27,Gaya,Electronics,INV-1164,Lal General Store,115537.44,90474.59,Unpaid,2026-05-27
+2026-04-27,Gaya,Hardware,INV-1165,Mishra Traders,50853.87,42664.07,Paid,2026-05-27
+2026-04-27,Gaya,FMCG,INV-1166,Verma Stores,30561.56,23724.8,Paid,2026-05-27
+2026-04-27,Muzaffarpur,Stationery,INV-1167,Sharma Traders,22720.88,16389.98,Paid,2026-05-27
+2026-04-27,Muzaffarpur,FMCG,INV-1168,Singh General Store,31296.12,23722.19,Paid,2026-05-27
+2026-04-27,Muzaffarpur,FMCG,INV-1169,Das & Co,46980.83,35520.42,Partial,2026-05-27
+2026-04-27,Patna,Electronics,INV-1170,Jha Enterprises,37513.27,29314.82,Partial,2026-05-27
+2026-04-27,Patna,FMCG,INV-1171,Kumari Mart,17935.77,13970.42,Partial,2026-05-27
+2026-04-28,Gaya,FMCG,INV-1172,Singh General Store,15189.98,11264.96,Paid,2026-05-28
+2026-04-28,Gaya,FMCG,INV-1173,Lal General Store,57282.49,46474.23,Paid,2026-05-28
+2026-04-28,Muzaffarpur,Electronics,INV-1174,Das & Co,24116.26,19112.05,Partial,2026-05-28
+2026-04-28,Patna,Electronics,INV-1175,Singh General Store,51447.24,41416.49,Paid,2026-05-28
+2026-04-28,Patna,Hardware,INV-1176,Lal General Store,50247.78,39217.38,Paid,2026-05-28
+2026-04-28,Patna,Hardware,INV-1177,Mishra Traders,63560.13,52408.74,Paid,2026-05-28
+2026-04-29,Gaya,Hardware,INV-1178,Mishra Traders,55077.46,43126.3,Paid,2026-05-29
+2026-04-29,Gaya,Stationery,INV-1179,Sinha Mart,11857.98,8329.79,Paid,2026-05-29
+2026-04-29,Muzaffarpur,Electronics,INV-1180,Lal General Store,101092.18,80414.99,Paid,2026-05-29
+2026-04-29,Muzaffarpur,Electronics,INV-1181,Jha Enterprises,48238.99,38522.33,Paid,2026-05-29
+2026-04-29,Patna,Electronics,INV-1182,Mishra Traders,95433.39,76415.25,Partial,2026-05-29
+2026-04-30,Gaya,Electronics,INV-1183,Yadav Retail,22279.57,17566.43,Paid,2026-05-30
+2026-04-30,Muzaffarpur,Electronics,INV-1184,Pandey Suppliers,20623.71,16102.23,Paid,2026-05-30
+2026-04-30,Muzaffarpur,Hardware,INV-1185,Mishra Traders,37070.28,30598.2,Partial,2026-05-30
+2026-04-30,Muzaffarpur,Stationery,INV-1186,Yadav Retail,19243.93,13688.91,Paid,2026-05-30
+2026-04-30,Patna,Electronics,INV-1187,Yadav Retail,21596.91,18338.97,Unpaid,2026-05-30
+2026-04-30,Patna,Hardware,INV-1188,Verma Stores,83496.99,66051.88,Paid,2026-05-30
+2026-05-01,Gaya,Hardware,INV-1189,Sharma Traders,80514.37,66064.2,Partial,2026-05-31
+2026-05-01,Muzaffarpur,FMCG,INV-1190,Gupta & Sons,42246.53,32813.11,Paid,2026-05-31
+2026-05-01,Patna,FMCG,INV-1191,Pandey Suppliers,35090.55,26181.49,Paid,2026-05-31
+2026-05-02,Gaya,Electronics,INV-1192,Sharma Traders,110948.69,86925.45,Paid,2026-06-01
+2026-05-02,Muzaffarpur,Stationery,INV-1193,Sinha Mart,5514.6,4130.59,Paid,2026-06-01
+2026-05-02,Muzaffarpur,Stationery,INV-1194,Lal General Store,13884.18,10438.64,Paid,2026-06-01
+2026-05-02,Muzaffarpur,Hardware,INV-1195,Singh General Store,46942.49,36468.84,Partial,2026-06-01
+2026-05-02,Patna,Electronics,INV-1196,Kumari Mart,79648.77,65488.82,Paid,2026-06-01
+2026-05-02,Patna,FMCG,INV-1197,Tiwari Traders,47567.25,36819.72,Paid,2026-06-01
+2026-05-02,Patna,Stationery,INV-1198,Kumari Mart,7833.81,5671.4,Paid,2026-06-01
+2026-05-03,Patna,FMCG,INV-1199,Yadav Retail,47653.9,37356.67,Paid,2026-06-02
+2026-05-03,Patna,FMCG,INV-1200,Tiwari Traders,40971.42,30322.33,Paid,2026-06-02
+2026-05-04,Gaya,Hardware,INV-1201,Sharma Traders,74091.91,56365.65,Paid,2026-06-03
+2026-05-04,Gaya,Stationery,INV-1202,Mishra Traders,22052.67,16429.99,Paid,2026-06-03
+2026-05-04,Muzaffarpur,Electronics,INV-1203,Mishra Traders,37302.41,30687.4,Partial,2026-06-03
+2026-05-04,Muzaffarpur,Stationery,INV-1204,Das & Co,18443.0,13194.14,Paid,2026-06-03
+2026-05-04,Patna,FMCG,INV-1205,Sinha Mart,29875.75,23548.4,Paid,2026-06-03
+2026-05-05,Gaya,Stationery,INV-1206,Mishra Traders,13635.86,10315.15,Paid,2026-06-04
+2026-05-05,Muzaffarpur,Stationery,INV-1207,Verma Stores,20442.62,14486.0,Paid,2026-06-04
+2026-05-05,Muzaffarpur,Stationery,INV-1208,Mishra Traders,9702.01,6637.16,Paid,2026-06-04
+2026-05-05,Patna,FMCG,INV-1209,Lal General Store,54681.69,44818.88,Paid,2026-06-04
+2026-05-05,Patna,Hardware,INV-1210,Singh General Store,38184.77,29363.55,Paid,2026-06-04
+2026-05-06,Gaya,Stationery,INV-1211,Pandey Suppliers,12261.44,9179.33,Paid,2026-06-05
+2026-05-06,Gaya,FMCG,INV-1212,Mishra Traders,56027.07,43389.06,Paid,2026-06-05
+2026-05-06,Muzaffarpur,Hardware,INV-1213,Jha Enterprises,55585.25,43726.2,Partial,2026-06-05
+2026-05-06,Patna,Hardware,INV-1214,Kumari Mart,21659.62,16537.65,Paid,2026-06-05
+2026-05-06,Patna,Stationery,INV-1215,Das & Co,8302.96,5821.04,Paid,2026-06-05
+2026-05-07,Gaya,Hardware,INV-1216,Yadav Retail,14341.21,12036.49,Paid,2026-06-06
+2026-05-07,Muzaffarpur,Electronics,INV-1217,Sinha Mart,109684.23,93201.33,Unpaid,2026-06-06
+2026-05-07,Muzaffarpur,Electronics,INV-1218,Roy Brothers,60948.98,47965.84,Partial,2026-06-06
+2026-05-07,Muzaffarpur,Stationery,INV-1219,Gupta & Sons,19501.08,14002.0,Partial,2026-06-06
+2026-05-07,Patna,FMCG,INV-1220,Sharma Traders,48533.09,38893.77,Paid,2026-06-06
+2026-05-08,Gaya,Stationery,INV-1221,Singh General Store,21266.34,15495.18,Paid,2026-06-07
+2026-05-08,Gaya,FMCG,INV-1222,Mishra Traders,33267.23,26000.51,Partial,2026-06-07
+2026-05-08,Gaya,FMCG,INV-1223,Das & Co,44244.49,34542.69,Paid,2026-06-07
+2026-05-08,Muzaffarpur,FMCG,INV-1224,Pandey Suppliers,33181.13,26756.52,Paid,2026-06-07
+2026-05-08,Patna,FMCG,INV-1225,Tiwari Traders,8688.06,6978.71,Partial,2026-06-07
+2026-05-09,Gaya,Electronics,INV-1226,Kumari Mart,88132.62,72960.99,Partial,2026-06-08
+2026-05-09,Muzaffarpur,FMCG,INV-1227,Verma Stores,27912.11,22811.25,Paid,2026-06-08
+2026-05-09,Patna,Hardware,INV-1228,Choudhary Stores,18780.35,15352.24,Paid,2026-06-08
+2026-05-09,Patna,Electronics,INV-1229,Roy Brothers,16590.41,13957.16,Partial,2026-06-08
+2026-05-10,Muzaffarpur,Stationery,INV-1230,Roy Brothers,13194.98,9859.1,Paid,2026-06-09
+2026-05-11,Gaya,FMCG,INV-1231,Singh General Store,21572.07,17558.26,Unpaid,2026-06-10
+2026-05-11,Muzaffarpur,Electronics,INV-1232,Lal General Store,103615.88,87795.39,Paid,2026-06-10
+2026-05-11,Muzaffarpur,Electronics,INV-1233,Sinha Mart,94880.41,76861.37,Paid,2026-06-10
+2026-05-11,Muzaffarpur,Electronics,INV-1234,Sharma Traders,31970.06,25366.54,Partial,2026-06-10
+2026-05-11,Patna,FMCG,INV-1235,Kumari Mart,8086.04,6164.89,Unpaid,2026-06-10
+2026-05-11,Patna,Hardware,INV-1236,Tiwari Traders,12080.46,10090.04,Unpaid,2026-06-10
+2026-05-12,Gaya,Electronics,INV-1237,Yadav Retail,50785.18,41770.44,Paid,2026-06-11
+2026-05-12,Gaya,Stationery,INV-1238,Pandey Suppliers,14789.81,10131.82,Unpaid,2026-06-11
+2026-05-12,Gaya,Electronics,INV-1239,Tiwari Traders,101999.22,86888.08,Paid,2026-06-11
+2026-05-12,Muzaffarpur,Electronics,INV-1240,Jha Enterprises,113851.53,96457.01,Unpaid,2026-06-11
+2026-05-12,Patna,Electronics,INV-1241,Roy Brothers,100284.15,83522.45,Unpaid,2026-06-11
+2026-05-12,Patna,Hardware,INV-1242,Jha Enterprises,17211.31,14066.89,Paid,2026-06-11
+2026-05-12,Patna,Electronics,INV-1243,Das & Co,35631.82,28259.24,Paid,2026-06-11
+2026-05-13,Gaya,Stationery,INV-1244,Pandey Suppliers,9237.35,6393.87,Paid,2026-06-12
+2026-05-13,Gaya,Electronics,INV-1245,Das & Co,18755.25,14654.49,Unpaid,2026-06-12
+2026-05-13,Muzaffarpur,Stationery,INV-1246,Choudhary Stores,13801.45,10024.22,Partial,2026-06-12
+2026-05-13,Muzaffarpur,Stationery,INV-1247,Choudhary Stores,4409.88,3120.49,Paid,2026-06-12
+2026-05-13,Patna,Hardware,INV-1248,Pandey Suppliers,73267.65,61112.2,Unpaid,2026-06-12
+2026-05-14,Gaya,Stationery,INV-1249,Das & Co,21826.73,16222.48,Unpaid,2026-06-13
+2026-05-14,Gaya,Stationery,INV-1250,Gupta & Sons,17564.2,12743.7,Paid,2026-06-13
+2026-05-14,Gaya,FMCG,INV-1251,Lal General Store,8975.84,7359.07,Paid,2026-06-13
+2026-05-14,Muzaffarpur,FMCG,INV-1252,Choudhary Stores,57065.25,43936.56,Partial,2026-06-13
+2026-05-14,Muzaffarpur,Electronics,INV-1253,Singh General Store,43986.56,35207.59,Paid,2026-06-13
+2026-05-14,Muzaffarpur,Electronics,INV-1254,Jha Enterprises,115213.12,98766.75,Paid,2026-06-13
+2026-05-14,Patna,Stationery,INV-1255,Jha Enterprises,20835.07,14281.79,Paid,2026-06-13
+2026-05-15,Gaya,FMCG,INV-1256,Pandey Suppliers,18363.95,14632.0,Paid,2026-06-14
+2026-05-15,Gaya,Stationery,INV-1257,Choudhary Stores,20782.53,14574.16,Paid,2026-06-14
+2026-05-15,Gaya,FMCG,INV-1258,Roy Brothers,59663.03,48325.71,Paid,2026-06-14
+2026-05-15,Muzaffarpur,Electronics,INV-1259,Kumari Mart,22210.09,18028.42,Paid,2026-06-14
+2026-05-15,Patna,Stationery,INV-1260,Pandey Suppliers,14217.04,10082.38,Paid,2026-06-14
+2026-05-16,Gaya,Stationery,INV-1261,Das & Co,4478.41,3140.18,Paid,2026-06-15
+2026-05-16,Muzaffarpur,FMCG,INV-1262,Sinha Mart,10960.66,8575.62,Partial,2026-06-15
+2026-05-16,Patna,Electronics,INV-1263,Choudhary Stores,79834.96,62983.15,Unpaid,2026-06-15
+2026-05-16,Patna,Electronics,INV-1264,Pandey Suppliers,108391.87,90960.15,Unpaid,2026-06-15
+2026-05-17,Gaya,Electronics,INV-1265,Yadav Retail,26931.19,22818.65,Partial,2026-06-16
+2026-05-17,Gaya,Hardware,INV-1266,Pandey Suppliers,63446.42,52782.24,Paid,2026-06-16
+2026-05-17,Muzaffarpur,Stationery,INV-1267,Jha Enterprises,17052.72,11649.52,Paid,2026-06-16
+2026-05-17,Muzaffarpur,Hardware,INV-1268,Singh General Store,87361.6,67716.3,Partial,2026-06-16
+2026-05-18,Gaya,Electronics,INV-1269,Jha Enterprises,59233.5,46779.05,Unpaid,2026-06-17
+2026-05-18,Gaya,FMCG,INV-1270,Pandey Suppliers,10626.07,8262.29,Paid,2026-06-17
+2026-05-18,Gaya,Hardware,INV-1271,Choudhary Stores,69401.93,55319.92,Paid,2026-06-17
+2026-05-18,Muzaffarpur,Hardware,INV-1272,Pandey Suppliers,57223.09,44024.85,Paid,2026-06-17
+2026-05-18,Muzaffarpur,Hardware,INV-1273,Pandey Suppliers,28860.57,23226.07,Paid,2026-06-17
+2026-05-18,Muzaffarpur,Electronics,INV-1274,Verma Stores,37067.95,29130.7,Paid,2026-06-17
+2026-05-18,Patna,Stationery,INV-1275,Singh General Store,3628.54,2523.89,Unpaid,2026-06-17
+2026-05-18,Patna,FMCG,INV-1276,Mishra Traders,10818.03,8304.09,Paid,2026-06-17
+2026-05-18,Patna,Electronics,INV-1277,Verma Stores,117068.65,96222.92,Paid,2026-06-17
+2026-05-19,Gaya,Stationery,INV-1278,Yadav Retail,8002.68,5737.83,Paid,2026-06-18
+2026-05-19,Gaya,Electronics,INV-1279,Das & Co,99716.89,77928.41,Paid,2026-06-18
+2026-05-19,Muzaffarpur,FMCG,INV-1280,Mishra Traders,39088.59,30504.08,Paid,2026-06-18
+2026-05-19,Muzaffarpur,Stationery,INV-1281,Jha Enterprises,9850.13,7122.65,Paid,2026-06-18
+2026-05-19,Patna,Stationery,INV-1282,Pandey Suppliers,5116.79,3848.66,Unpaid,2026-06-18
+2026-05-19,Patna,Hardware,INV-1283,Verma Stores,63043.45,49356.06,Paid,2026-06-18
+2026-05-19,Patna,Stationery,INV-1284,Sinha Mart,8416.74,6352.8,Unpaid,2026-06-18
+2026-05-20,Gaya,Hardware,INV-1285,Pandey Suppliers,54767.82,45877.13,Partial,2026-06-19
+2026-05-20,Muzaffarpur,Stationery,INV-1286,Roy Brothers,9136.24,6533.27,Paid,2026-06-19
+2026-05-20,Muzaffarpur,Electronics,INV-1287,Jha Enterprises,95040.75,74644.36,Paid,2026-06-19
+2026-05-20,Patna,Electronics,INV-1288,Sinha Mart,81975.26,68540.91,Paid,2026-06-19
+2026-05-20,Patna,Electronics,INV-1289,Lal General Store,100293.04,85215.6,Partial,2026-06-19
+2026-05-20,Patna,FMCG,INV-1290,Das & Co,37201.52,29152.24,Paid,2026-06-19
+2026-05-21,Gaya,Electronics,INV-1291,Roy Brothers,92516.58,76942.45,Partial,2026-06-20
+2026-05-21,Muzaffarpur,Hardware,INV-1292,Verma Stores,21474.61,16576.88,Paid,2026-06-20
+2026-05-21,Patna,Stationery,INV-1293,Sharma Traders,18021.0,13531.91,Unpaid,2026-06-20
+2026-05-22,Gaya,FMCG,INV-1294,Yadav Retail,18373.53,13620.31,Paid,2026-06-21
+2026-05-22,Gaya,Electronics,INV-1295,Jha Enterprises,55895.32,46555.8,Paid,2026-06-21
+2026-05-22,Muzaffarpur,Electronics,INV-1296,Verma Stores,25221.23,19740.0,Partial,2026-06-21
+2026-05-22,Patna,Electronics,INV-1297,Sinha Mart,41586.44,32624.1,Unpaid,2026-06-21
+2026-05-23,Gaya,Electronics,INV-1298,Gupta & Sons,107097.77,91060.45,Unpaid,2026-06-22
+2026-05-23,Gaya,Electronics,INV-1299,Pandey Suppliers,76265.48,65108.9,Unpaid,2026-06-22
+2026-05-23,Gaya,Stationery,INV-1300,Sinha Mart,21797.19,15874.83,Paid,2026-06-22
+2026-05-23,Muzaffarpur,Hardware,INV-1301,Sinha Mart,69276.05,52712.88,Paid,2026-06-22
+2026-05-23,Muzaffarpur,Hardware,INV-1302,Verma Stores,20408.96,16975.84,Paid,2026-06-22
+2026-05-23,Muzaffarpur,Hardware,INV-1303,Verma Stores,34430.95,27970.09,Paid,2026-06-22
+2026-05-23,Patna,Electronics,INV-1304,Lal General Store,80526.39,63976.13,Paid,2026-06-22
+2026-05-24,Gaya,Stationery,INV-1305,Yadav Retail,13384.35,10065.89,Unpaid,2026-06-23
+2026-05-24,Muzaffarpur,Hardware,INV-1306,Pandey Suppliers,39703.3,32855.32,Paid,2026-06-23
+2026-05-24,Muzaffarpur,Electronics,INV-1307,Kumari Mart,115760.59,98996.47,Partial,2026-06-23
+2026-05-24,Patna,Hardware,INV-1308,Singh General Store,72179.62,60578.38,Paid,2026-06-23
+2026-05-24,Patna,Hardware,INV-1309,Sharma Traders,62915.35,48880.76,Partial,2026-06-23
+2026-05-25,Gaya,Stationery,INV-1310,Lal General Store,24264.64,16627.46,Unpaid,2026-06-24
+2026-05-25,Muzaffarpur,Hardware,INV-1311,Sinha Mart,74536.81,57654.03,Unpaid,2026-06-24
+2026-05-25,Muzaffarpur,Stationery,INV-1312,Singh General Store,6247.9,4313.54,Paid,2026-06-24
+2026-05-25,Patna,Electronics,INV-1313,Pandey Suppliers,73319.71,60254.27,Partial,2026-06-24
+2026-05-26,Gaya,Electronics,INV-1314,Sharma Traders,55220.02,43217.02,Paid,2026-06-25
+2026-05-26,Gaya,Electronics,INV-1315,Mishra Traders,78568.73,63712.69,Paid,2026-06-25
+2026-05-26,Muzaffarpur,FMCG,INV-1316,Sharma Traders,50310.89,39708.55,Paid,2026-06-25
+2026-05-26,Muzaffarpur,Stationery,INV-1317,Singh General Store,12177.51,9157.2,Unpaid,2026-06-25
+2026-05-26,Muzaffarpur,Hardware,INV-1318,Yadav Retail,58804.84,47651.95,Paid,2026-06-25
+2026-05-26,Patna,FMCG,INV-1319,Tiwari Traders,26407.18,19873.28,Partial,2026-06-25
+2026-05-26,Patna,Hardware,INV-1320,Lal General Store,23190.1,18475.52,Unpaid,2026-06-25
+2026-05-27,Gaya,Electronics,INV-1321,Choudhary Stores,112011.13,91021.06,Paid,2026-06-26
+2026-05-27,Gaya,Stationery,INV-1322,Verma Stores,16754.95,11489.06,Paid,2026-06-26
+2026-05-27,Gaya,FMCG,INV-1323,Jha Enterprises,53061.93,41808.76,Unpaid,2026-06-26
+2026-05-27,Muzaffarpur,Stationery,INV-1324,Choudhary Stores,6515.83,4606.09,Paid,2026-06-26
+2026-05-27,Patna,FMCG,INV-1325,Choudhary Stores,50357.77,38076.87,Paid,2026-06-26
+2026-05-28,Gaya,FMCG,INV-1326,Singh General Store,48624.49,36525.36,Unpaid,2026-06-27
+2026-05-28,Gaya,FMCG,INV-1327,Pandey Suppliers,34535.69,25610.03,Paid,2026-06-27
+2026-05-28,Muzaffarpur,Hardware,INV-1328,Gupta & Sons,81821.89,67863.97,Paid,2026-06-27
+2026-05-28,Patna,Hardware,INV-1329,Lal General Store,10374.18,8347.1,Unpaid,2026-06-27
+2026-05-28,Patna,Stationery,INV-1330,Verma Stores,15602.26,11443.85,Paid,2026-06-27
+2026-05-28,Patna,Hardware,INV-1331,Kumari Mart,25838.45,19649.05,Paid,2026-06-27
+2026-05-29,Gaya,FMCG,INV-1332,Singh General Store,52028.45,42662.03,Unpaid,2026-06-28
+2026-05-29,Gaya,FMCG,INV-1333,Mishra Traders,35203.5,28393.79,Partial,2026-06-28
+2026-05-29,Gaya,Hardware,INV-1334,Sharma Traders,71843.22,58817.13,Paid,2026-06-28
+2026-05-29,Muzaffarpur,Hardware,INV-1335,Verma Stores,22888.01,18861.2,Paid,2026-06-28
+2026-05-29,Muzaffarpur,Stationery,INV-1336,Pandey Suppliers,16553.84,11478.9,Unpaid,2026-06-28
+2026-05-29,Patna,Hardware,INV-1337,Mishra Traders,66040.56,52614.03,Partial,2026-06-28
+2026-05-30,Gaya,Hardware,INV-1338,Choudhary Stores,44619.75,35913.73,Partial,2026-06-29
+2026-05-30,Gaya,Hardware,INV-1339,Das & Co,17936.84,14065.21,Paid,2026-06-29
+2026-05-30,Gaya,Stationery,INV-1340,Das & Co,13052.81,9484.64,Paid,2026-06-29
+2026-05-30,Muzaffarpur,Hardware,INV-1341,Das & Co,55720.86,43655.05,Paid,2026-06-29
+2026-05-30,Patna,FMCG,INV-1342,Pandey Suppliers,38483.55,30406.94,Partial,2026-06-29
+2026-05-30,Patna,Electronics,INV-1343,Lal General Store,37243.81,31990.4,Paid,2026-06-29
+2026-05-30,Patna,Stationery,INV-1344,Mishra Traders,24008.96,17385.99,Partial,2026-06-29
+2026-05-31,Muzaffarpur,FMCG,INV-1345,Gupta & Sons,49022.24,38030.9,Paid,2026-06-30
+2026-06-01,Gaya,FMCG,INV-1346,Pandey Suppliers,58894.93,47100.37,Paid,2026-07-01
+2026-06-01,Muzaffarpur,Hardware,INV-1347,Lal General Store,14981.5,12276.37,Paid,2026-07-01
+2026-06-01,Muzaffarpur,Hardware,INV-1348,Verma Stores,20062.5,16008.92,Paid,2026-07-01
+2026-06-01,Patna,Hardware,INV-1349,Das & Co,38129.93,31381.42,Paid,2026-07-01
+2026-06-01,Patna,Hardware,INV-1350,Sharma Traders,24169.23,19849.18,Paid,2026-07-01
+2026-06-02,Gaya,Hardware,INV-1351,Tiwari Traders,68851.75,54673.76,Paid,2026-07-02
+2026-06-02,Gaya,FMCG,INV-1352,Yadav Retail,14891.09,11544.63,Paid,2026-07-02
+2026-06-02,Muzaffarpur,Stationery,INV-1353,Yadav Retail,4689.47,3474.57,Paid,2026-07-02
+2026-06-02,Muzaffarpur,Electronics,INV-1354,Gupta & Sons,43557.93,36607.28,Unpaid,2026-07-02
+2026-06-02,Patna,Electronics,INV-1355,Jha Enterprises,25463.14,20922.16,Partial,2026-07-02
+2026-06-02,Patna,FMCG,INV-1356,Choudhary Stores,17536.82,13307.54,Paid,2026-07-02
+2026-06-02,Patna,Electronics,INV-1357,Roy Brothers,82700.09,68624.6,Partial,2026-07-02
+2026-06-03,Gaya,Stationery,INV-1358,Tiwari Traders,19315.72,13952.1,Partial,2026-07-03
+2026-06-03,Muzaffarpur,Stationery,INV-1359,Pandey Suppliers,6149.15,4460.19,Unpaid,2026-07-03
+2026-06-03,Muzaffarpur,Stationery,INV-1360,Jha Enterprises,23771.39,16833.74,Paid,2026-07-03
+2026-06-03,Patna,FMCG,INV-1361,Singh General Store,41043.05,30838.96,Unpaid,2026-07-03
+2026-06-04,Gaya,FMCG,INV-1362,Sinha Mart,8085.85,6383.55,Paid,2026-07-04
+2026-06-04,Gaya,Electronics,INV-1363,Lal General Store,32792.73,26722.43,Paid,2026-07-04
+2026-06-04,Gaya,FMCG,INV-1364,Tiwari Traders,10793.4,8819.41,Unpaid,2026-07-04
+2026-06-04,Muzaffarpur,Stationery,INV-1365,Sharma Traders,22482.35,16437.8,Paid,2026-07-04
+2026-06-04,Patna,Electronics,INV-1366,Kumari Mart,84595.41,72481.74,Paid,2026-07-04
+2026-06-04,Patna,Stationery,INV-1367,Singh General Store,5105.49,3642.8,Unpaid,2026-07-04
+2026-06-04,Patna,FMCG,INV-1368,Pandey Suppliers,53533.99,41595.47,Unpaid,2026-07-04
+2026-06-05,Gaya,FMCG,INV-1369,Sinha Mart,35083.26,28523.1,Paid,2026-07-05
+2026-06-05,Gaya,Hardware,INV-1370,Verma Stores,20202.97,16560.16,Partial,2026-07-05
+2026-06-05,Gaya,Stationery,INV-1371,Pandey Suppliers,12068.11,9134.13,Paid,2026-07-05
+2026-06-05,Muzaffarpur,Electronics,INV-1372,Tiwari Traders,49942.51,40437.4,Paid,2026-07-05
+2026-06-05,Muzaffarpur,Stationery,INV-1373,Verma Stores,21523.62,15159.84,Paid,2026-07-05
+2026-06-05,Patna,Hardware,INV-1374,Roy Brothers,49375.43,39061.04,Paid,2026-07-05
+2026-06-05,Patna,Stationery,INV-1375,Sharma Traders,13920.45,9662.78,Partial,2026-07-05
+2026-06-05,Patna,FMCG,INV-1376,Choudhary Stores,41263.38,31973.87,Paid,2026-07-05
+2026-06-06,Gaya,Hardware,INV-1377,Lal General Store,21943.19,17099.2,Paid,2026-07-06
+2026-06-06,Muzaffarpur,Stationery,INV-1378,Mishra Traders,8403.76,6184.01,Paid,2026-07-06
+2026-06-06,Muzaffarpur,Electronics,INV-1379,Sharma Traders,28706.22,23269.22,Paid,2026-07-06
+2026-06-06,Patna,Hardware,INV-1380,Gupta & Sons,49457.42,39827.13,Paid,2026-07-06
+2026-06-06,Patna,Hardware,INV-1381,Gupta & Sons,56986.94,45858.95,Partial,2026-07-06
+2026-06-07,Gaya,FMCG,INV-1382,Sinha Mart,46923.8,36683.84,Paid,2026-07-07
+2026-06-07,Patna,Hardware,INV-1383,Lal General Store,50132.05,40226.48,Partial,2026-07-07
+2026-06-07,Patna,Hardware,INV-1384,Pandey Suppliers,26889.38,21573.26,Unpaid,2026-07-07
+2026-06-08,Gaya,Stationery,INV-1385,Choudhary Stores,9766.12,7192.77,Paid,2026-07-08
+2026-06-08,Gaya,Electronics,INV-1386,Das & Co,35317.95,28215.65,Partial,2026-07-08
+2026-06-08,Muzaffarpur,FMCG,INV-1387,Jha Enterprises,56198.46,45980.92,Paid,2026-07-08
+2026-06-08,Patna,FMCG,INV-1388,Sharma Traders,20265.0,15449.58,Paid,2026-07-08
+2026-06-08,Patna,Electronics,INV-1389,Tiwari Traders,77469.04,62280.0,Unpaid,2026-07-08
+2026-06-08,Patna,Hardware,INV-1390,Gupta & Sons,10820.19,8796.52,Paid,2026-07-08
+2026-06-09,Gaya,Hardware,INV-1391,Kumari Mart,28623.39,22102.62,Partial,2026-07-09
+2026-06-09,Gaya,Hardware,INV-1392,Roy Brothers,77001.9,62099.75,Paid,2026-07-09
+2026-06-09,Muzaffarpur,FMCG,INV-1393,Das & Co,53103.44,42430.69,Paid,2026-07-09
+2026-06-09,Patna,Hardware,INV-1394,Mishra Traders,11194.95,9041.5,Unpaid,2026-07-09
+2026-06-09,Patna,Stationery,INV-1395,Tiwari Traders,10250.18,7277.29,Paid,2026-07-09
+2026-06-10,Gaya,FMCG,INV-1396,Roy Brothers,59422.94,48169.55,Paid,2026-07-10
+2026-06-10,Gaya,Stationery,INV-1397,Tiwari Traders,6542.03,4812.16,Paid,2026-07-10
+2026-06-10,Gaya,Hardware,INV-1398,Choudhary Stores,31107.67,25741.28,Paid,2026-07-10
+2026-06-10,Muzaffarpur,FMCG,INV-1399,Singh General Store,54554.99,41072.29,Paid,2026-07-10
+2026-06-10,Muzaffarpur,Stationery,INV-1400,Roy Brothers,17079.67,12188.45,Paid,2026-07-10
+2026-06-10,Patna,Stationery,INV-1401,Mishra Traders,18485.41,12822.42,Paid,2026-07-10
+2026-06-10,Patna,Stationery,INV-1402,Pandey Suppliers,23506.44,16372.77,Paid,2026-07-10
+2026-06-10,Patna,Stationery,INV-1403,Das & Co,3184.49,2300.62,Paid,2026-07-10
+2026-06-11,Gaya,Stationery,INV-1404,Kumari Mart,11274.19,7798.91,Partial,2026-07-11
+2026-06-11,Muzaffarpur,Stationery,INV-1405,Jha Enterprises,8454.28,5854.15,Paid,2026-07-11
+2026-06-11,Muzaffarpur,FMCG,INV-1406,Roy Brothers,41076.13,30803.15,Unpaid,2026-07-11
+2026-06-11,Muzaffarpur,FMCG,INV-1407,Tiwari Traders,27378.56,21093.39,Paid,2026-07-11
+2026-06-11,Patna,FMCG,INV-1408,Sinha Mart,40055.03,30514.05,Unpaid,2026-07-11
+2026-06-11,Patna,Electronics,INV-1409,Das & Co,50728.12,42324.57,Partial,2026-07-11
+2026-06-12,Gaya,Electronics,INV-1410,Sinha Mart,83738.83,70337.89,Paid,2026-07-12
+2026-06-12,Gaya,Hardware,INV-1411,Choudhary Stores,89695.51,74361.88,Paid,2026-07-12
+2026-06-12,Muzaffarpur,FMCG,INV-1412,Roy Brothers,16849.06,12999.3,Paid,2026-07-12
+2026-06-12,Patna,Electronics,INV-1413,Tiwari Traders,44911.59,38590.04,Paid,2026-07-12
+2026-06-12,Patna,FMCG,INV-1414,Gupta & Sons,40372.03,31172.65,Paid,2026-07-12
+2026-06-13,Gaya,Electronics,INV-1415,Roy Brothers,114181.48,92553.06,Paid,2026-07-13
+2026-06-13,Gaya,Hardware,INV-1416,Sharma Traders,83956.05,70379.32,Paid,2026-07-13
+2026-06-13,Gaya,FMCG,INV-1417,Pandey Suppliers,58649.6,44744.72,Paid,2026-07-13
+2026-06-13,Muzaffarpur,Stationery,INV-1418,Pandey Suppliers,17591.96,13244.07,Paid,2026-07-13
+2026-06-13,Muzaffarpur,Electronics,INV-1419,Singh General Store,80245.46,65363.34,Paid,2026-07-13
+2026-06-13,Muzaffarpur,Hardware,INV-1420,Tiwari Traders,65041.0,53413.68,Paid,2026-07-13
+2026-06-13,Patna,Electronics,INV-1421,Das & Co,78458.76,62940.63,Unpaid,2026-07-13
+2026-06-13,Patna,Electronics,INV-1422,Yadav Retail,53732.84,42091.22,Paid,2026-07-13
+2026-06-14,Muzaffarpur,FMCG,INV-1423,Verma Stores,16640.82,13314.14,Paid,2026-07-14
+2026-06-14,Muzaffarpur,Electronics,INV-1424,Kumari Mart,35477.16,29130.06,Paid,2026-07-14
+2026-06-14,Patna,FMCG,INV-1425,Das & Co,55171.29,41840.0,Paid,2026-07-14
+2026-06-14,Patna,Hardware,INV-1426,Kumari Mart,13171.53,10158.84,Paid,2026-07-14
+2026-06-15,Gaya,FMCG,INV-1427,Yadav Retail,50085.62,39624.33,Paid,2026-07-15
+2026-06-15,Gaya,FMCG,INV-1428,Mishra Traders,9921.6,7453.84,Paid,2026-07-15
+2026-06-15,Muzaffarpur,Stationery,INV-1429,Pandey Suppliers,11717.31,8494.56,Paid,2026-07-15
+2026-06-15,Patna,Electronics,INV-1430,Lal General Store,84374.41,71891.51,Paid,2026-07-15
+2026-06-16,Gaya,Electronics,INV-1431,Sharma Traders,38574.92,31790.0,Paid,2026-07-16
+2026-06-16,Gaya,FMCG,INV-1432,Roy Brothers,24317.22,18338.09,Paid,2026-07-16
+2026-06-16,Muzaffarpur,Electronics,INV-1433,Singh General Store,101932.53,86167.43,Paid,2026-07-16
+2026-06-16,Patna,Stationery,INV-1434,Roy Brothers,12771.26,9003.2,Paid,2026-07-16
+2026-06-16,Patna,FMCG,INV-1435,Pandey Suppliers,15607.92,11753.68,Paid,2026-07-16
+2026-06-17,Gaya,Hardware,INV-1436,Choudhary Stores,30053.56,23502.69,Paid,2026-07-17
+2026-06-17,Gaya,Hardware,INV-1437,Yadav Retail,30222.87,24749.5,Unpaid,2026-07-17
+2026-06-17,Gaya,Electronics,INV-1438,Mishra Traders,36805.72,30857.33,Paid,2026-07-17
+2026-06-17,Muzaffarpur,Stationery,INV-1439,Kumari Mart,16931.71,11728.64,Paid,2026-07-17
+2026-06-17,Muzaffarpur,Stationery,INV-1440,Sharma Traders,6578.43,4782.98,Paid,2026-07-17
+2026-06-17,Muzaffarpur,Electronics,INV-1441,Lal General Store,25004.69,20407.07,Paid,2026-07-17
+2026-06-17,Patna,Stationery,INV-1442,Lal General Store,16316.54,11120.21,Unpaid,2026-07-17
+2026-06-17,Patna,Stationery,INV-1443,Sinha Mart,15769.55,11503.76,Paid,2026-07-17
+2026-06-18,Gaya,Hardware,INV-1444,Singh General Store,27787.63,21778.38,Unpaid,2026-07-18
+2026-06-18,Muzaffarpur,Hardware,INV-1445,Kumari Mart,44899.61,34455.26,Paid,2026-07-18
+2026-06-18,Muzaffarpur,Electronics,INV-1446,Sharma Traders,109490.23,85866.7,Paid,2026-07-18
+2026-06-18,Muzaffarpur,Electronics,INV-1447,Kumari Mart,19118.88,14967.72,Paid,2026-07-18
+2026-06-18,Patna,Hardware,INV-1448,Choudhary Stores,57533.62,48152.57,Paid,2026-07-18
+2026-06-19,Gaya,Stationery,INV-1449,Roy Brothers,3793.32,2719.92,Paid,2026-07-19
+2026-06-19,Muzaffarpur,FMCG,INV-1450,Pandey Suppliers,12554.78,9647.53,Paid,2026-07-19
+2026-06-19,Muzaffarpur,Electronics,INV-1451,Choudhary Stores,29184.9,22924.88,Partial,2026-07-19
+2026-06-19,Muzaffarpur,Electronics,INV-1452,Kumari Mart,111115.6,94845.35,Paid,2026-07-19
+2026-06-19,Patna,Electronics,INV-1453,Mishra Traders,112028.94,91237.86,Paid,2026-07-19
+2026-06-19,Patna,Hardware,INV-1454,Verma Stores,43574.13,35858.84,Unpaid,2026-07-19
+2026-06-19,Patna,FMCG,INV-1455,Singh General Store,46643.45,37047.14,Unpaid,2026-07-19
+2026-06-20,Gaya,Stationery,INV-1456,Kumari Mart,6665.3,5026.22,Paid,2026-07-20
+2026-06-20,Gaya,FMCG,INV-1457,Das & Co,8844.7,6816.99,Paid,2026-07-20
+2026-06-20,Gaya,Electronics,INV-1458,Sharma Traders,48767.95,41594.94,Paid,2026-07-20
+2026-06-20,Muzaffarpur,Stationery,INV-1459,Choudhary Stores,9047.44,6645.35,Partial,2026-07-20
+2026-06-20,Patna,Electronics,INV-1460,Das & Co,104711.75,89278.4,Paid,2026-07-20
+2026-06-20,Patna,Hardware,INV-1461,Gupta & Sons,59166.66,47301.77,Unpaid,2026-07-20
+2026-06-20,Patna,Stationery,INV-1462,Lal General Store,12951.99,9022.92,Partial,2026-07-20
+2026-06-21,Gaya,Stationery,INV-1463,Yadav Retail,23304.9,16946.27,Paid,2026-07-21
+2026-06-21,Gaya,FMCG,INV-1464,Lal General Store,39884.86,30178.83,Paid,2026-07-21
+2026-06-21,Patna,Electronics,INV-1465,Jha Enterprises,37412.89,30627.35,Paid,2026-07-21
+2026-06-21,Patna,FMCG,INV-1466,Sinha Mart,28605.65,22884.1,Paid,2026-07-21
+2026-06-22,Gaya,FMCG,INV-1467,Choudhary Stores,12015.3,9155.04,Unpaid,2026-07-22
+2026-06-22,Muzaffarpur,Hardware,INV-1468,Kumari Mart,18733.44,15586.34,Partial,2026-07-22
+2026-06-22,Muzaffarpur,Electronics,INV-1469,Choudhary Stores,99924.8,82401.85,Paid,2026-07-22
+2026-06-22,Muzaffarpur,FMCG,INV-1470,Mishra Traders,20667.49,15495.58,Paid,2026-07-22
+2026-06-22,Patna,Electronics,INV-1471,Pandey Suppliers,15774.71,12968.32,Unpaid,2026-07-22
+2026-06-23,Gaya,Stationery,INV-1472,Yadav Retail,12206.05,8639.42,Paid,2026-07-23
+2026-06-23,Muzaffarpur,Electronics,INV-1473,Choudhary Stores,107729.17,86248.88,Unpaid,2026-07-23
+2026-06-23,Muzaffarpur,Stationery,INV-1474,Tiwari Traders,20318.27,14468.11,Unpaid,2026-07-23
+2026-06-23,Muzaffarpur,Electronics,INV-1475,Lal General Store,93723.38,76669.11,Unpaid,2026-07-23
+2026-06-23,Patna,Hardware,INV-1476,Das & Co,82086.52,65190.93,Partial,2026-07-23
+2026-06-24,Gaya,Electronics,INV-1477,Choudhary Stores,98767.67,81411.66,Paid,2026-07-24
+2026-06-24,Gaya,Stationery,INV-1478,Verma Stores,20344.62,14236.98,Paid,2026-07-24
+2026-06-24,Muzaffarpur,Electronics,INV-1479,Kumari Mart,26238.33,22509.04,Paid,2026-07-24
+2026-06-24,Patna,Electronics,INV-1480,Gupta & Sons,81648.54,64269.98,Paid,2026-07-24
+2026-06-25,Gaya,Electronics,INV-1481,Roy Brothers,18646.9,16023.65,Paid,2026-07-25
+2026-06-25,Muzaffarpur,Stationery,INV-1482,Choudhary Stores,22250.11,16259.28,Paid,2026-07-25
+2026-06-25,Muzaffarpur,FMCG,INV-1483,Singh General Store,47680.91,36747.25,Paid,2026-07-25
+2026-06-25,Patna,Stationery,INV-1484,Verma Stores,22041.64,16256.88,Unpaid,2026-07-25
+2026-06-25,Patna,Stationery,INV-1485,Roy Brothers,19547.79,14742.93,Paid,2026-07-25
+2026-06-26,Gaya,Stationery,INV-1486,Choudhary Stores,20768.52,15095.84,Partial,2026-07-26
+2026-06-26,Gaya,Hardware,INV-1487,Lal General Store,11849.61,9581.17,Paid,2026-07-26
+2026-06-26,Muzaffarpur,Hardware,INV-1488,Lal General Store,76869.3,61806.31,Partial,2026-07-26
+2026-06-26,Muzaffarpur,FMCG,INV-1489,Lal General Store,36954.6,28657.47,Paid,2026-07-26
+2026-06-26,Muzaffarpur,Electronics,INV-1490,Das & Co,80641.88,64479.12,Partial,2026-07-26
+2026-06-26,Patna,FMCG,INV-1491,Tiwari Traders,44895.27,34085.86,Paid,2026-07-26
+2026-06-26,Patna,Stationery,INV-1492,Singh General Store,16214.13,12005.18,Paid,2026-07-26
+2026-06-27,Gaya,Electronics,INV-1493,Verma Stores,81841.79,67165.9,Paid,2026-07-27
+2026-06-27,Gaya,Hardware,INV-1494,Das & Co,21731.49,16669.61,Paid,2026-07-27
+2026-06-27,Muzaffarpur,Stationery,INV-1495,Tiwari Traders,23675.28,16363.08,Paid,2026-07-27
+2026-06-27,Muzaffarpur,FMCG,INV-1496,Sinha Mart,57907.1,45374.33,Paid,2026-07-27
+2026-06-27,Muzaffarpur,FMCG,INV-1497,Yadav Retail,25526.03,18954.31,Paid,2026-07-27
+2026-06-27,Patna,Hardware,INV-1498,Choudhary Stores,73062.91,60013.23,Unpaid,2026-07-27
+2026-06-28,Gaya,FMCG,INV-1499,Jha Enterprises,53411.66,43060.91,Paid,2026-07-28
+2026-06-28,Gaya,Stationery,INV-1500,Sharma Traders,8964.54,6430.39,Paid,2026-07-28
+2026-06-28,Muzaffarpur,Hardware,INV-1501,Roy Brothers,62074.87,50102.65,Paid,2026-07-28
+2026-06-28,Patna,Electronics,INV-1502,Pandey Suppliers,89861.66,70191.22,Paid,2026-07-28
+2026-06-28,Patna,Hardware,INV-1503,Gupta & Sons,69096.17,56834.26,Paid,2026-07-28
+2026-06-29,Gaya,Stationery,INV-1504,Mishra Traders,4556.85,3194.83,Paid,2026-07-29
+2026-06-29,Muzaffarpur,FMCG,INV-1505,Pandey Suppliers,26425.09,20731.81,Paid,2026-07-29
+2026-06-29,Muzaffarpur,Hardware,INV-1506,Lal General Store,87422.28,71031.72,Paid,2026-07-29
+2026-06-29,Muzaffarpur,Electronics,INV-1507,Yadav Retail,90981.43,72246.36,Paid,2026-07-29
+2026-06-29,Patna,Electronics,INV-1508,Kumari Mart,31643.69,24917.89,Paid,2026-07-29
+2026-06-29,Patna,Hardware,INV-1509,Kumari Mart,45917.21,37955.28,Unpaid,2026-07-29
+2026-06-29,Patna,Stationery,INV-1510,Sharma Traders,14195.26,9758.36,Paid,2026-07-29
+2026-06-30,Gaya,FMCG,INV-1511,Singh General Store,57366.08,46063.47,Paid,2026-07-30
+2026-06-30,Gaya,FMCG,INV-1512,Gupta & Sons,20548.95,16008.5,Paid,2026-07-30
+2026-06-30,Gaya,FMCG,INV-1513,Gupta & Sons,23512.92,17727.48,Unpaid,2026-07-30
+2026-06-30,Muzaffarpur,Hardware,INV-1514,Gupta & Sons,44482.4,34196.02,Partial,2026-07-30
+2026-06-30,Patna,Hardware,INV-1515,Das & Co,60408.72,49910.05,Paid,2026-07-30
+2026-06-30,Patna,Hardware,INV-1516,Sharma Traders,26540.29,21915.25,Paid,2026-07-30
+2026-07-01,Gaya,Stationery,INV-1517,Roy Brothers,19756.97,14081.61,Paid,2026-07-31
+2026-07-01,Gaya,Stationery,INV-1518,Mishra Traders,10860.33,7531.23,Partial,2026-07-31
+2026-07-01,Muzaffarpur,Electronics,INV-1519,Jha Enterprises,19430.8,16190.42,Paid,2026-07-31
+2026-07-01,Muzaffarpur,Stationery,INV-1520,Jha Enterprises,24066.02,17332.64,Unpaid,2026-07-31
+2026-07-01,Muzaffarpur,FMCG,INV-1521,Lal General Store,32536.93,24093.48,Partial,2026-07-31
+2026-07-01,Patna,Stationery,INV-1522,Kumari Mart,12342.45,8742.9,Paid,2026-07-31
+2026-07-02,Gaya,Electronics,INV-1523,Jha Enterprises,97540.28,82073.22,Paid,2026-08-01
+2026-07-02,Gaya,Stationery,INV-1524,Yadav Retail,23773.71,16990.46,Partial,2026-08-01
+2026-07-02,Gaya,Electronics,INV-1525,Sinha Mart,100076.18,83239.45,Partial,2026-08-01
+2026-07-02,Muzaffarpur,Stationery,INV-1526,Gupta & Sons,17028.78,12025.89,Paid,2026-08-01
+2026-07-02,Patna,FMCG,INV-1527,Yadav Retail,49593.06,36848.78,Paid,2026-08-01
+2026-07-02,Patna,Electronics,INV-1528,Sinha Mart,32735.91,27084.86,Paid,2026-08-01
+2026-07-02,Patna,FMCG,INV-1529,Choudhary Stores,23868.68,17691.85,Partial,2026-08-01
+2026-07-03,Gaya,Hardware,INV-1530,Verma Stores,40005.2,31114.82,Paid,2026-08-02
+2026-07-03,Muzaffarpur,Stationery,INV-1531,Singh General Store,10862.18,7715.95,Paid,2026-08-02
+2026-07-03,Muzaffarpur,Electronics,INV-1532,Choudhary Stores,99786.31,82386.23,Paid,2026-08-02
+2026-07-03,Patna,Electronics,INV-1533,Jha Enterprises,105254.04,90216.35,Unpaid,2026-08-02
+2026-07-04,Gaya,Electronics,INV-1534,Jha Enterprises,71594.96,55995.11,Unpaid,2026-08-03
+2026-07-04,Muzaffarpur,Stationery,INV-1535,Yadav Retail,17753.51,13113.35,Unpaid,2026-08-03
+2026-07-04,Patna,Hardware,INV-1536,Mishra Traders,61884.64,51269.69,Paid,2026-08-03
+2026-07-04,Patna,Stationery,INV-1537,Yadav Retail,8780.51,6445.58,Unpaid,2026-08-03
+2026-07-04,Patna,Stationery,INV-1538,Roy Brothers,3387.81,2537.96,Paid,2026-08-03
+2026-07-05,Gaya,Hardware,INV-1539,Roy Brothers,30012.23,23655.34,Partial,2026-08-04
+2026-07-05,Muzaffarpur,Electronics,INV-1540,Kumari Mart,40583.7,34889.11,Unpaid,2026-08-04
+2026-07-05,Patna,Electronics,INV-1541,Sharma Traders,55406.85,45780.8,Partial,2026-08-04
+2026-07-06,Gaya,Electronics,INV-1542,Das & Co,68874.67,58931.12,Partial,2026-08-05
+2026-07-06,Gaya,Electronics,INV-1543,Pandey Suppliers,30552.81,24598.99,Paid,2026-08-05
+2026-07-06,Gaya,Hardware,INV-1544,Tiwari Traders,61399.11,47340.24,Paid,2026-08-05
+2026-07-06,Muzaffarpur,Electronics,INV-1545,Yadav Retail,57527.71,46524.28,Paid,2026-08-05
+2026-07-06,Patna,Electronics,INV-1546,Yadav Retail,67712.84,52935.27,Partial,2026-08-05
+2026-07-06,Patna,Stationery,INV-1547,Choudhary Stores,17326.51,13026.51,Unpaid,2026-08-05
+2026-07-07,Gaya,Hardware,INV-1548,Das & Co,17259.29,13532.99,Paid,2026-08-06
+2026-07-07,Muzaffarpur,Electronics,INV-1549,Jha Enterprises,95305.98,74599.88,Paid,2026-08-06
+2026-07-07,Muzaffarpur,Stationery,INV-1550,Das & Co,4775.81,3355.58,Partial,2026-08-06
+2026-07-07,Muzaffarpur,FMCG,INV-1551,Verma Stores,29346.35,24039.82,Paid,2026-08-06
+2026-07-07,Patna,Electronics,INV-1552,Jha Enterprises,97618.89,81400.75,Paid,2026-08-06
+2026-07-07,Patna,Hardware,INV-1553,Sinha Mart,13890.98,11098.79,Unpaid,2026-08-06
+2026-07-08,Gaya,FMCG,INV-1554,Kumari Mart,46371.72,34957.27,Paid,2026-08-07
+2026-07-08,Muzaffarpur,Stationery,INV-1555,Roy Brothers,8536.36,5830.39,Unpaid,2026-08-07
+2026-07-08,Muzaffarpur,Stationery,INV-1556,Lal General Store,17420.12,12699.76,Paid,2026-08-07
+2026-07-08,Patna,FMCG,INV-1557,Jha Enterprises,25827.02,20563.18,Paid,2026-08-07
+2026-07-09,Gaya,Stationery,INV-1558,Sinha Mart,7587.94,5525.03,Unpaid,2026-08-08
+2026-07-09,Gaya,Stationery,INV-1559,Verma Stores,14174.79,10044.59,Paid,2026-08-08
+2026-07-09,Gaya,Hardware,INV-1560,Tiwari Traders,66880.78,52063.0,Paid,2026-08-08
+2026-07-09,Muzaffarpur,Hardware,INV-1561,Pandey Suppliers,13929.52,10887.96,Paid,2026-08-08
+2026-07-09,Patna,FMCG,INV-1562,Gupta & Sons,30408.2,23292.91,Paid,2026-08-08
+2026-07-09,Patna,FMCG,INV-1563,Das & Co,41206.7,32593.47,Partial,2026-08-08
+2026-07-10,Gaya,Stationery,INV-1564,Das & Co,21245.63,15494.7,Paid,2026-08-09
+2026-07-10,Muzaffarpur,Electronics,INV-1565,Verma Stores,63441.69,51858.95,Paid,2026-08-09
+2026-07-10,Muzaffarpur,Electronics,INV-1566,Sinha Mart,72657.01,58135.07,Paid,2026-08-09
+2026-07-10,Patna,FMCG,INV-1567,Pandey Suppliers,17833.51,13228.91,Paid,2026-08-09
+2026-07-10,Patna,Hardware,INV-1568,Gupta & Sons,32266.02,25821.08,Paid,2026-08-09
+2026-07-11,Gaya,Hardware,INV-1569,Das & Co,58615.99,48474.29,Paid,2026-08-10
+2026-07-11,Muzaffarpur,Electronics,INV-1570,Gupta & Sons,55701.34,43851.26,Paid,2026-08-10
+2026-07-11,Muzaffarpur,FMCG,INV-1571,Roy Brothers,19649.83,15416.42,Paid,2026-08-10
+2026-07-11,Muzaffarpur,FMCG,INV-1572,Sinha Mart,59190.08,48378.66,Paid,2026-08-10
+2026-07-11,Patna,Hardware,INV-1573,Choudhary Stores,23628.72,18804.1,Paid,2026-08-10
+2026-07-11,Patna,Electronics,INV-1574,Verma Stores,79843.83,64121.31,Partial,2026-08-10
+2026-07-12,Muzaffarpur,FMCG,INV-1575,Sinha Mart,39171.01,30148.79,Paid,2026-08-11
+2026-07-12,Muzaffarpur,FMCG,INV-1576,Mishra Traders,18495.11,13969.76,Unpaid,2026-08-11
+2026-07-12,Patna,Electronics,INV-1577,Mishra Traders,20641.54,16952.23,Paid,2026-08-11
+2026-07-13,Gaya,FMCG,INV-1578,Lal General Store,32532.5,26270.24,Partial,2026-08-12
+2026-07-13,Muzaffarpur,Stationery,INV-1579,Lal General Store,5126.42,3735.26,Paid,2026-08-12
+2026-07-13,Muzaffarpur,Hardware,INV-1580,Gupta & Sons,42692.27,34728.89,Paid,2026-08-12
+2026-07-13,Patna,Hardware,INV-1581,Sharma Traders,51395.44,42209.38,Paid,2026-08-12
+2026-07-14,Gaya,Hardware,INV-1582,Jha Enterprises,10454.14,8339.33,Paid,2026-08-13
+2026-07-14,Gaya,Hardware,INV-1583,Verma Stores,59648.61,46454.83,Paid,2026-08-13
+2026-07-14,Gaya,Hardware,INV-1584,Pandey Suppliers,84324.44,65106.95,Unpaid,2026-08-13
+2026-07-14,Muzaffarpur,FMCG,INV-1585,Sinha Mart,26286.44,21552.69,Unpaid,2026-08-13
+2026-07-14,Patna,Hardware,INV-1586,Yadav Retail,85594.49,71048.33,Unpaid,2026-08-13
+2026-07-14,Patna,Hardware,INV-1587,Singh General Store,15880.73,13015.25,Unpaid,2026-08-13
+2026-07-14,Patna,Electronics,INV-1588,Das & Co,22675.16,17756.58,Paid,2026-08-13
+2026-07-15,Gaya,FMCG,INV-1589,Tiwari Traders,49635.49,38515.71,Paid,2026-08-14
+2026-07-15,Gaya,Hardware,INV-1590,Sharma Traders,62011.16,48255.83,Paid,2026-08-14
+2026-07-15,Gaya,Electronics,INV-1591,Sinha Mart,33308.88,28391.08,Paid,2026-08-14
+2026-07-15,Muzaffarpur,Electronics,INV-1592,Lal General Store,17589.29,14675.65,Unpaid,2026-08-14
+2026-07-15,Muzaffarpur,Hardware,INV-1593,Kumari Mart,23412.97,18748.62,Unpaid,2026-08-14
+2026-07-15,Patna,Hardware,INV-1594,Kumari Mart,49027.86,39876.12,Paid,2026-08-14
+2026-07-15,Patna,Stationery,INV-1595,Das & Co,11849.6,8288.74,Paid,2026-08-14
+2026-07-15,Patna,Electronics,INV-1596,Pandey Suppliers,25315.95,21031.0,Paid,2026-08-14
+2026-07-16,Gaya,FMCG,INV-1597,Das & Co,19788.15,14695.94,Paid,2026-08-15
+2026-07-16,Gaya,Electronics,INV-1598,Singh General Store,69986.53,56597.47,Paid,2026-08-15
+2026-07-16,Muzaffarpur,Electronics,INV-1599,Kumari Mart,17189.68,14466.34,Paid,2026-08-15
+2026-07-16,Patna,Electronics,INV-1600,Pandey Suppliers,100023.95,83101.32,Partial,2026-08-15
+2026-07-16,Patna,FMCG,INV-1601,Tiwari Traders,33485.83,26478.04,Partial,2026-08-15
+2026-07-17,Gaya,Electronics,INV-1602,Sharma Traders,34299.12,27444.37,Paid,2026-08-16
+2026-07-17,Gaya,Stationery,INV-1603,Tiwari Traders,5695.66,3920.39,Paid,2026-08-16
+2026-07-17,Muzaffarpur,FMCG,INV-1604,Kumari Mart,15176.35,11777.29,Paid,2026-08-16
+2026-07-17,Patna,FMCG,INV-1605,Das & Co,50139.18,38878.35,Paid,2026-08-16
+2026-07-17,Patna,Electronics,INV-1606,Pandey Suppliers,35258.7,28720.13,Paid,2026-08-16
+2026-07-17,Patna,Stationery,INV-1607,Pandey Suppliers,12489.73,8650.06,Paid,2026-08-16
+2026-07-18,Gaya,FMCG,INV-1608,Pandey Suppliers,53639.37,41742.49,Paid,2026-08-17
+2026-07-18,Gaya,Hardware,INV-1609,Sharma Traders,12272.0,10011.72,Paid,2026-08-17
+2026-07-18,Muzaffarpur,Hardware,INV-1610,Roy Brothers,36765.73,27945.4,Paid,2026-08-17
+2026-07-18,Muzaffarpur,FMCG,INV-1611,Yadav Retail,57962.37,43978.03,Paid,2026-08-17
+2026-07-18,Muzaffarpur,Electronics,INV-1612,Pandey Suppliers,94077.91,77621.86,Paid,2026-08-17
+2026-07-18,Patna,FMCG,INV-1613,Yadav Retail,44587.77,33810.22,Paid,2026-08-17
+2026-07-18,Patna,FMCG,INV-1614,Pandey Suppliers,46426.62,35509.88,Paid,2026-08-17
+2026-07-18,Patna,Hardware,INV-1615,Singh General Store,55634.32,44105.5,Paid,2026-08-17
+2026-07-19,Patna,FMCG,INV-1616,Roy Brothers,57359.16,44739.31,Partial,2026-08-18
+2026-07-19,Patna,Electronics,INV-1617,Gupta & Sons,110480.58,94952.52,Paid,2026-08-18
+2026-07-20,Gaya,Electronics,INV-1618,Singh General Store,77641.55,65858.52,Paid,2026-08-19
+2026-07-20,Muzaffarpur,Stationery,INV-1619,Verma Stores,15364.42,11524.11,Paid,2026-08-19
+2026-07-20,Muzaffarpur,Hardware,INV-1620,Pandey Suppliers,20767.82,15833.67,Paid,2026-08-19
+2026-07-20,Muzaffarpur,FMCG,INV-1621,Singh General Store,41123.22,31932.14,Paid,2026-08-19
+2026-07-20,Patna,Hardware,INV-1622,Sharma Traders,45398.39,37751.1,Paid,2026-08-19
+2026-07-21,Gaya,FMCG,INV-1623,Sharma Traders,44491.42,33426.51,Partial,2026-08-20
+2026-07-21,Gaya,Electronics,INV-1624,Gupta & Sons,116143.05,95824.7,Unpaid,2026-08-20
+2026-07-21,Muzaffarpur,Electronics,INV-1625,Tiwari Traders,49627.83,39568.21,Paid,2026-08-20
+2026-07-21,Muzaffarpur,FMCG,INV-1626,Jha Enterprises,34329.33,27267.64,Paid,2026-08-20
+2026-07-21,Muzaffarpur,Hardware,INV-1627,Verma Stores,39941.41,32524.18,Partial,2026-08-20
+2026-07-21,Patna,FMCG,INV-1628,Gupta & Sons,13763.68,11112.69,Paid,2026-08-20
+2026-07-21,Patna,FMCG,INV-1629,Das & Co,24768.7,19573.41,Paid,2026-08-20
+2026-07-21,Patna,Hardware,INV-1630,Sinha Mart,76008.69,62735.67,Paid,2026-08-20
+2026-07-22,Gaya,Hardware,INV-1631,Tiwari Traders,33550.08,26229.7,Paid,2026-08-21
+2026-07-22,Gaya,FMCG,INV-1632,Yadav Retail,44508.74,35710.21,Partial,2026-08-21
+2026-07-22,Muzaffarpur,Hardware,INV-1633,Sharma Traders,65632.84,52738.84,Paid,2026-08-21
+2026-07-22,Muzaffarpur,Hardware,INV-1634,Jha Enterprises,37137.27,30170.88,Paid,2026-08-21
+2026-07-22,Muzaffarpur,Hardware,INV-1635,Jha Enterprises,68712.4,56993.29,Paid,2026-08-21
+2026-07-22,Patna,Stationery,INV-1636,Tiwari Traders,22303.22,15652.5,Partial,2026-08-21
+2026-07-23,Gaya,Hardware,INV-1637,Sinha Mart,57834.44,48555.35,Paid,2026-08-22
+2026-07-23,Gaya,Electronics,INV-1638,Lal General Store,37532.11,29534.76,Paid,2026-08-22
+2026-07-23,Muzaffarpur,Stationery,INV-1639,Singh General Store,10071.89,6915.68,Partial,2026-08-22
+2026-07-23,Patna,Electronics,INV-1640,Mishra Traders,101299.72,79198.64,Paid,2026-08-22
+2026-07-23,Patna,Hardware,INV-1641,Mishra Traders,75640.91,61830.15,Paid,2026-08-22
+2026-07-24,Gaya,Electronics,INV-1642,Sharma Traders,64300.81,51135.26,Paid,2026-08-23
+2026-07-24,Muzaffarpur,FMCG,INV-1643,Kumari Mart,52976.69,40001.68,Partial,2026-08-23
+2026-07-24,Patna,Electronics,INV-1644,Pandey Suppliers,100231.47,82613.08,Paid,2026-08-23
+2026-07-25,Gaya,Electronics,INV-1645,Das & Co,117974.38,101082.3,Paid,2026-08-24
+2026-07-25,Gaya,Electronics,INV-1646,Mishra Traders,38792.27,30385.23,Paid,2026-08-24
+2026-07-25,Gaya,FMCG,INV-1647,Choudhary Stores,56522.37,42418.03,Paid,2026-08-24
+2026-07-25,Muzaffarpur,Hardware,INV-1648,Pandey Suppliers,77241.48,60694.9,Paid,2026-08-24
+2026-07-25,Muzaffarpur,FMCG,INV-1649,Choudhary Stores,13646.29,10569.93,Paid,2026-08-24
+2026-07-25,Muzaffarpur,Hardware,INV-1650,Sinha Mart,49305.38,40262.08,Paid,2026-08-24
+2026-07-25,Patna,FMCG,INV-1651,Verma Stores,16952.59,13160.8,Paid,2026-08-24
+2026-07-26,Muzaffarpur,Electronics,INV-1652,Jha Enterprises,108719.38,87295.84,Paid,2026-08-25
+2026-07-27,Gaya,Stationery,INV-1653,Jha Enterprises,4313.9,3244.31,Partial,2026-08-26
+2026-07-27,Gaya,Hardware,INV-1654,Kumari Mart,75572.66,58184.14,Paid,2026-08-26
+2026-07-27,Gaya,Stationery,INV-1655,Singh General Store,22781.09,15940.87,Paid,2026-08-26
+2026-07-27,Muzaffarpur,Electronics,INV-1656,Sinha Mart,33648.35,27410.58,Paid,2026-08-26
+2026-07-27,Muzaffarpur,Electronics,INV-1657,Yadav Retail,32557.23,26898.42,Paid,2026-08-26
+2026-07-27,Muzaffarpur,Hardware,INV-1658,Sinha Mart,46834.61,39146.89,Paid,2026-08-26
+2026-07-27,Patna,Electronics,INV-1659,Gupta & Sons,62754.06,51199.93,Paid,2026-08-26
+2026-07-28,Gaya,Hardware,INV-1660,Verma Stores,58277.33,46072.4,Paid,2026-08-27
+2026-07-28,Gaya,Hardware,INV-1661,Tiwari Traders,43400.03,35181.16,Paid,2026-08-27
+2026-07-28,Gaya,FMCG,INV-1662,Roy Brothers,38809.21,29565.51,Paid,2026-08-27
+2026-07-28,Muzaffarpur,Stationery,INV-1663,Das & Co,18957.75,14108.13,Paid,2026-08-27
+2026-07-28,Muzaffarpur,Stationery,INV-1664,Singh General Store,23308.59,16610.24,Paid,2026-08-27
+2026-07-28,Patna,Hardware,INV-1665,Das & Co,87444.92,69345.6,Paid,2026-08-27
+2026-07-28,Patna,Hardware,INV-1666,Gupta & Sons,20991.82,16846.03,Paid,2026-08-27
+2026-07-28,Patna,Hardware,INV-1667,Lal General Store,31413.57,23999.0,Paid,2026-08-27
+2026-07-29,Gaya,Electronics,INV-1668,Gupta & Sons,91411.62,78019.4,Paid,2026-08-28
+2026-07-29,Gaya,Electronics,INV-1669,Choudhary Stores,56102.63,47225.73,Paid,2026-08-28
+2026-07-29,Muzaffarpur,Electronics,INV-1670,Singh General Store,53618.09,42125.25,Paid,2026-08-28
+2026-07-29,Muzaffarpur,Electronics,INV-1671,Choudhary Stores,23937.42,19207.04,Paid,2026-08-28
+2026-07-29,Patna,Hardware,INV-1672,Roy Brothers,76172.53,62880.07,Paid,2026-08-28
+2026-07-29,Patna,FMCG,INV-1673,Pandey Suppliers,17406.93,13273.24,Paid,2026-08-28
+2026-07-29,Patna,Electronics,INV-1674,Pandey Suppliers,107599.91,86675.95,Paid,2026-08-28
+2026-07-30,Gaya,Stationery,INV-1675,Sharma Traders,23048.25,15895.1,Paid,2026-08-29
+2026-07-30,Muzaffarpur,Hardware,INV-1676,Das & Co,14633.31,11813.1,Paid,2026-08-29
+2026-07-30,Patna,FMCG,INV-1677,Jha Enterprises,8186.43,6384.54,Partial,2026-08-29
+2026-07-31,Gaya,FMCG,INV-1678,Mishra Traders,15045.27,11708.74,Paid,2026-08-30
+2026-07-31,Gaya,FMCG,INV-1679,Sinha Mart,39089.68,31814.71,Unpaid,2026-08-30
+2026-07-31,Muzaffarpur,Stationery,INV-1680,Kumari Mart,15872.77,11679.03,Partial,2026-08-30
+2026-07-31,Muzaffarpur,Electronics,INV-1681,Gupta & Sons,108533.39,93166.7,Partial,2026-08-30
+2026-07-31,Muzaffarpur,Stationery,INV-1682,Das & Co,20475.53,14136.79,Paid,2026-08-30
+2026-07-31,Patna,Stationery,INV-1683,Roy Brothers,6632.02,4793.32,Paid,2026-08-30
+2026-07-31,Patna,Stationery,INV-1684,Yadav Retail,4138.79,2902.72,Unpaid,2026-08-30
+2026-07-31,Patna,Electronics,INV-1685,Kumari Mart,110315.91,92778.45,Paid,2026-08-30
+2026-08-01,Gaya,Stationery,INV-1686,Tiwari Traders,7229.3,5182.85,Paid,2026-08-31
+2026-08-01,Gaya,FMCG,INV-1687,Tiwari Traders,44497.21,33258.09,Paid,2026-08-31
+2026-08-01,Muzaffarpur,Stationery,INV-1688,Kumari Mart,3581.89,2708.46,Paid,2026-08-31
+2026-08-01,Patna,Hardware,INV-1689,Gupta & Sons,61240.36,49150.67,Paid,2026-08-31
+2026-08-01,Patna,Hardware,INV-1690,Tiwari Traders,42509.93,32841.48,Paid,2026-08-31
+2026-08-02,Gaya,Stationery,INV-1691,Mishra Traders,4664.99,3419.41,Paid,2026-09-01
+2026-08-03,Gaya,Stationery,INV-1692,Lal General Store,4893.74,3690.61,Paid,2026-09-02
+2026-08-03,Gaya,Electronics,INV-1693,Lal General Store,65899.72,55764.35,Paid,2026-09-02
+2026-08-03,Muzaffarpur,Stationery,INV-1694,Yadav Retail,22393.86,16909.2,Paid,2026-09-02
+2026-08-03,Patna,Stationery,INV-1695,Sinha Mart,16124.77,11284.93,Partial,2026-09-02
+2026-08-04,Gaya,Electronics,INV-1696,Pandey Suppliers,79709.52,65897.01,Paid,2026-09-03
+2026-08-04,Gaya,Stationery,INV-1697,Pandey Suppliers,16804.96,12220.67,Partial,2026-09-03
+2026-08-04,Muzaffarpur,Electronics,INV-1698,Lal General Store,83164.78,66553.97,Paid,2026-09-03
+2026-08-04,Muzaffarpur,Electronics,INV-1699,Jha Enterprises,29597.12,23564.83,Partial,2026-09-03
+2026-08-04,Patna,Electronics,INV-1700,Jha Enterprises,100683.54,79419.99,Unpaid,2026-09-03
+2026-08-04,Patna,Electronics,INV-1701,Yadav Retail,66507.95,53601.09,Paid,2026-09-03
+2026-08-04,Patna,Hardware,INV-1702,Gupta & Sons,75012.22,57080.42,Paid,2026-09-03
+2026-08-05,Gaya,Stationery,INV-1703,Gupta & Sons,15320.17,11472.57,Paid,2026-09-04
+2026-08-05,Gaya,Hardware,INV-1704,Das & Co,37803.43,29314.9,Paid,2026-09-04
+2026-08-05,Muzaffarpur,FMCG,INV-1705,Gupta & Sons,17346.36,13763.19,Paid,2026-09-04
+2026-08-05,Patna,FMCG,INV-1706,Pandey Suppliers,25419.04,20793.63,Paid,2026-09-04
+2026-08-05,Patna,Electronics,INV-1707,Roy Brothers,112344.49,91016.16,Partial,2026-09-04
+2026-08-06,Gaya,Hardware,INV-1708,Jha Enterprises,71433.98,55471.23,Paid,2026-09-05
+2026-08-06,Gaya,Electronics,INV-1709,Mishra Traders,27866.64,23677.62,Paid,2026-09-05
+2026-08-06,Gaya,Stationery,INV-1710,Roy Brothers,16086.47,11773.44,Unpaid,2026-09-05
+2026-08-06,Muzaffarpur,Hardware,INV-1711,Pandey Suppliers,85525.2,70193.55,Paid,2026-09-05
+2026-08-06,Muzaffarpur,Electronics,INV-1712,Gupta & Sons,17365.75,13834.2,Paid,2026-09-05
+2026-08-06,Muzaffarpur,Stationery,INV-1713,Yadav Retail,20515.39,15232.24,Paid,2026-09-05
+2026-08-06,Patna,FMCG,INV-1714,Lal General Store,8441.46,6539.02,Paid,2026-09-05
+2026-08-06,Patna,FMCG,INV-1715,Choudhary Stores,53016.68,42883.12,Paid,2026-09-05
+2026-08-07,Gaya,FMCG,INV-1716,Sharma Traders,50977.82,41046.02,Partial,2026-09-06
+2026-08-07,Gaya,Electronics,INV-1717,Jha Enterprises,15596.92,12393.18,Paid,2026-09-06
+2026-08-07,Gaya,Electronics,INV-1718,Singh General Store,66315.34,56436.82,Paid,2026-09-06
+2026-08-07,Muzaffarpur,FMCG,INV-1719,Mishra Traders,20987.29,16463.44,Paid,2026-09-06
+2026-08-07,Muzaffarpur,Electronics,INV-1720,Choudhary Stores,49707.68,39098.15,Paid,2026-09-06
+2026-08-07,Muzaffarpur,Stationery,INV-1721,Lal General Store,22069.29,15035.53,Paid,2026-09-06
+2026-08-07,Patna,Electronics,INV-1722,Das & Co,53102.77,43208.19,Paid,2026-09-06
+2026-08-08,Gaya,FMCG,INV-1723,Yadav Retail,26988.57,21595.29,Unpaid,2026-09-07
+2026-08-08,Muzaffarpur,FMCG,INV-1724,Yadav Retail,25462.93,20289.12,Paid,2026-09-07
+2026-08-08,Patna,FMCG,INV-1725,Roy Brothers,51227.69,39996.04,Paid,2026-09-07
+2026-08-08,Patna,Hardware,INV-1726,Gupta & Sons,17878.41,14249.12,Partial,2026-09-07
+2026-08-09,Gaya,FMCG,INV-1727,Verma Stores,54526.47,41362.63,Paid,2026-09-08
+2026-08-09,Muzaffarpur,Stationery,INV-1728,Yadav Retail,12782.33,9505.37,Paid,2026-09-08
+2026-08-09,Muzaffarpur,FMCG,INV-1729,Pandey Suppliers,58820.32,45145.8,Paid,2026-09-08
+2026-08-09,Patna,Hardware,INV-1730,Sharma Traders,70303.84,56415.68,Paid,2026-09-08
+2026-08-09,Patna,Electronics,INV-1731,Choudhary Stores,86896.79,71563.7,Paid,2026-09-08
+2026-08-10,Gaya,Stationery,INV-1732,Pandey Suppliers,14124.52,10171.0,Paid,2026-09-09
+2026-08-10,Gaya,FMCG,INV-1733,Verma Stores,58789.17,46342.61,Partial,2026-09-09
+2026-08-10,Muzaffarpur,Electronics,INV-1734,Verma Stores,39232.93,33303.54,Paid,2026-09-09
+2026-08-10,Muzaffarpur,Hardware,INV-1735,Gupta & Sons,61348.27,50763.38,Paid,2026-09-09
+2026-08-10,Muzaffarpur,Stationery,INV-1736,Jha Enterprises,6427.27,4729.44,Paid,2026-09-09
+2026-08-10,Patna,Electronics,INV-1737,Gupta & Sons,73988.94,61722.26,Paid,2026-09-09
+2026-08-11,Gaya,Electronics,INV-1738,Tiwari Traders,56395.73,47433.22,Paid,2026-09-10
+2026-08-11,Gaya,Stationery,INV-1739,Sharma Traders,19724.49,14342.38,Paid,2026-09-10
+2026-08-11,Gaya,Stationery,INV-1740,Sharma Traders,7325.15,5302.9,Paid,2026-09-10
+2026-08-11,Muzaffarpur,Stationery,INV-1741,Choudhary Stores,23059.19,17052.62,Partial,2026-09-10
+2026-08-11,Muzaffarpur,FMCG,INV-1742,Gupta & Sons,11783.22,8808.11,Partial,2026-09-10
+2026-08-11,Patna,Stationery,INV-1743,Lal General Store,6241.78,4513.65,Paid,2026-09-10
+2026-08-11,Patna,Hardware,INV-1744,Jha Enterprises,75414.81,60252.07,Paid,2026-09-10
+2026-08-11,Patna,Stationery,INV-1745,Verma Stores,19108.41,14222.57,Paid,2026-09-10
+2026-08-12,Gaya,Stationery,INV-1746,Choudhary Stores,11786.4,8499.2,Paid,2026-09-11
+2026-08-12,Muzaffarpur,Hardware,INV-1747,Kumari Mart,39527.42,31710.33,Paid,2026-09-11
+2026-08-12,Patna,FMCG,INV-1748,Roy Brothers,40468.3,32853.92,Paid,2026-09-11
+2026-08-12,Patna,Stationery,INV-1749,Yadav Retail,4075.24,2887.5,Paid,2026-09-11
+2026-08-13,Gaya,Electronics,INV-1750,Pandey Suppliers,22337.89,18513.56,Paid,2026-09-12
+2026-08-13,Muzaffarpur,Stationery,INV-1751,Roy Brothers,15820.72,11606.46,Unpaid,2026-09-12
+2026-08-13,Muzaffarpur,Electronics,INV-1752,Sinha Mart,52279.96,42624.08,Partial,2026-09-12
+2026-08-13,Patna,Stationery,INV-1753,Choudhary Stores,21762.56,15328.93,Paid,2026-09-12
+2026-08-13,Patna,Stationery,INV-1754,Sinha Mart,19971.78,14088.75,Paid,2026-09-12
+2026-08-14,Gaya,Electronics,INV-1755,Choudhary Stores,19412.79,15407.81,Paid,2026-09-13
+2026-08-14,Gaya,Hardware,INV-1756,Sharma Traders,89305.75,69980.23,Paid,2026-09-13
+2026-08-14,Gaya,Electronics,INV-1757,Tiwari Traders,31327.97,25239.21,Unpaid,2026-09-13
+2026-08-14,Muzaffarpur,Stationery,INV-1758,Jha Enterprises,19559.34,13614.6,Paid,2026-09-13
+2026-08-14,Muzaffarpur,FMCG,INV-1759,Pandey Suppliers,30258.35,23387.81,Partial,2026-09-13
+2026-08-14,Muzaffarpur,Hardware,INV-1760,Lal General Store,35159.68,26824.32,Paid,2026-09-13
+2026-08-14,Patna,Hardware,INV-1761,Mishra Traders,71328.87,56541.21,Paid,2026-09-13
+2026-08-14,Patna,FMCG,INV-1762,Lal General Store,29188.49,23553.64,Paid,2026-09-13
+2026-08-15,Gaya,Electronics,INV-1763,Choudhary Stores,88608.21,74663.82,Paid,2026-09-14
+2026-08-15,Muzaffarpur,Stationery,INV-1764,Lal General Store,7112.71,5212.96,Paid,2026-09-14
+2026-08-15,Muzaffarpur,FMCG,INV-1765,Verma Stores,38992.64,31622.39,Paid,2026-09-14
+2026-08-15,Patna,FMCG,INV-1766,Tiwari Traders,16383.72,13215.16,Paid,2026-09-14
+2026-08-16,Gaya,Hardware,INV-1767,Kumari Mart,80719.5,65030.02,Paid,2026-09-15
+2026-08-16,Patna,FMCG,INV-1768,Lal General Store,52406.94,42279.8,Paid,2026-09-15
+2026-08-16,Patna,Stationery,INV-1769,Choudhary Stores,24133.63,18191.26,Paid,2026-09-15
+2026-08-17,Gaya,FMCG,INV-1770,Tiwari Traders,59992.87,45839.0,Paid,2026-09-16
+2026-08-17,Gaya,Electronics,INV-1771,Sharma Traders,94119.16,79457.97,Unpaid,2026-09-16
+2026-08-17,Gaya,FMCG,INV-1772,Tiwari Traders,38960.91,28868.53,Paid,2026-09-16
+2026-08-17,Muzaffarpur,Hardware,INV-1773,Singh General Store,76743.69,61130.49,Unpaid,2026-09-16
+2026-08-17,Muzaffarpur,FMCG,INV-1774,Roy Brothers,12260.65,9269.43,Paid,2026-09-16
+2026-08-17,Patna,Electronics,INV-1775,Sinha Mart,47982.94,40284.09,Paid,2026-09-16
+2026-08-17,Patna,Hardware,INV-1776,Mishra Traders,77797.27,63114.17,Paid,2026-09-16
+2026-08-17,Patna,Electronics,INV-1777,Jha Enterprises,17051.8,13930.74,Partial,2026-09-16
+2026-08-18,Gaya,Electronics,INV-1778,Das & Co,62830.65,53320.0,Unpaid,2026-09-17
+2026-08-18,Muzaffarpur,FMCG,INV-1779,Kumari Mart,22113.55,17081.92,Partial,2026-09-17
+2026-08-18,Muzaffarpur,FMCG,INV-1780,Das & Co,11353.68,8713.25,Partial,2026-09-17
+2026-08-18,Patna,FMCG,INV-1781,Choudhary Stores,28268.75,21499.0,Paid,2026-09-17
+2026-08-19,Gaya,Stationery,INV-1782,Choudhary Stores,22876.34,17357.35,Partial,2026-09-18
+2026-08-19,Muzaffarpur,Stationery,INV-1783,Tiwari Traders,20255.01,15052.26,Paid,2026-09-18
+2026-08-19,Muzaffarpur,Stationery,INV-1784,Jha Enterprises,14221.36,10509.21,Partial,2026-09-18
+2026-08-19,Muzaffarpur,Stationery,INV-1785,Mishra Traders,14650.39,10613.93,Paid,2026-09-18
+2026-08-19,Patna,Hardware,INV-1786,Jha Enterprises,20917.35,17058.19,Paid,2026-09-18
+2026-08-19,Patna,Hardware,INV-1787,Lal General Store,76577.66,61380.34,Paid,2026-09-18
+2026-08-20,Gaya,Electronics,INV-1788,Tiwari Traders,15412.04,12972.74,Paid,2026-09-19
+2026-08-20,Gaya,FMCG,INV-1789,Verma Stores,46099.17,36376.89,Paid,2026-09-19
+2026-08-20,Gaya,FMCG,INV-1790,Mishra Traders,44491.09,35402.19,Partial,2026-09-19
+2026-08-20,Muzaffarpur,FMCG,INV-1791,Lal General Store,48219.83,38633.68,Partial,2026-09-19
+2026-08-20,Muzaffarpur,FMCG,INV-1792,Singh General Store,20977.86,16725.68,Unpaid,2026-09-19
+2026-08-20,Muzaffarpur,Electronics,INV-1793,Sinha Mart,68407.91,56935.8,Paid,2026-09-19
+2026-08-20,Patna,Electronics,INV-1794,Pandey Suppliers,109709.72,93864.98,Unpaid,2026-09-19
+2026-08-20,Patna,Hardware,INV-1795,Roy Brothers,45405.72,38014.67,Partial,2026-09-19
+2026-08-20,Patna,FMCG,INV-1796,Das & Co,49569.69,37809.96,Paid,2026-09-19
+2026-08-21,Gaya,Electronics,INV-1797,Mishra Traders,118877.98,94817.6,Unpaid,2026-09-20
+2026-08-21,Gaya,Hardware,INV-1798,Sinha Mart,72958.83,55734.27,Unpaid,2026-09-20
+2026-08-21,Gaya,Stationery,INV-1799,Yadav Retail,24243.42,17263.58,Paid,2026-09-20
+2026-08-21,Muzaffarpur,FMCG,INV-1800,Choudhary Stores,8178.26,6462.91,Paid,2026-09-20
+2026-08-21,Muzaffarpur,Electronics,INV-1801,Sharma Traders,113586.1,95447.74,Paid,2026-09-20
+2026-08-21,Muzaffarpur,Hardware,INV-1802,Sinha Mart,59965.18,49848.01,Partial,2026-09-20
+2026-08-21,Patna,Stationery,INV-1803,Verma Stores,17509.16,12664.42,Paid,2026-09-20
+2026-08-22,Gaya,Stationery,INV-1804,Kumari Mart,21846.4,16510.14,Paid,2026-09-21
+2026-08-22,Gaya,Stationery,INV-1805,Kumari Mart,6934.15,4817.09,Paid,2026-09-21
+2026-08-22,Muzaffarpur,Stationery,INV-1806,Kumari Mart,5703.22,4008.9,Paid,2026-09-21
+2026-08-22,Patna,Stationery,INV-1807,Sharma Traders,23602.09,16426.68,Partial,2026-09-21
+2026-08-22,Patna,Stationery,INV-1808,Roy Brothers,14044.62,9703.46,Paid,2026-09-21
+2026-08-22,Patna,Hardware,INV-1809,Das & Co,73984.82,58196.63,Paid,2026-09-21
+2026-08-23,Muzaffarpur,Stationery,INV-1810,Jha Enterprises,11694.49,8375.96,Partial,2026-09-22
+2026-08-23,Patna,Electronics,INV-1811,Kumari Mart,45671.61,35995.08,Paid,2026-09-22
+2026-08-23,Patna,Hardware,INV-1812,Pandey Suppliers,62374.22,47752.9,Paid,2026-09-22
+2026-08-24,Gaya,Electronics,INV-1813,Yadav Retail,18916.69,15477.15,Paid,2026-09-23
+2026-08-24,Muzaffarpur,Stationery,INV-1814,Pandey Suppliers,18854.97,14233.27,Partial,2026-09-23
+2026-08-24,Muzaffarpur,Stationery,INV-1815,Kumari Mart,24425.06,17743.37,Paid,2026-09-23
+2026-08-24,Muzaffarpur,Hardware,INV-1816,Roy Brothers,36392.64,28171.93,Paid,2026-09-23
+2026-08-24,Patna,Electronics,INV-1817,Sinha Mart,47828.01,38569.87,Paid,2026-09-23
+2026-08-24,Patna,FMCG,INV-1818,Verma Stores,22197.79,16445.39,Partial,2026-09-23
+2026-08-24,Patna,FMCG,INV-1819,Sharma Traders,56151.93,42726.09,Unpaid,2026-09-23
+2026-08-25,Gaya,Hardware,INV-1820,Singh General Store,65330.14,51204.51,Paid,2026-09-24
+2026-08-25,Gaya,Electronics,INV-1821,Das & Co,94880.54,81159.49,Paid,2026-09-24
+2026-08-25,Muzaffarpur,FMCG,INV-1822,Verma Stores,14343.63,11620.4,Paid,2026-09-24
+2026-08-25,Muzaffarpur,Electronics,INV-1823,Choudhary Stores,96211.91,79950.39,Paid,2026-09-24
+2026-08-25,Patna,Electronics,INV-1824,Lal General Store,98170.38,84058.17,Paid,2026-09-24
+2026-08-25,Patna,Electronics,INV-1825,Gupta & Sons,93500.02,75649.13,Paid,2026-09-24
+2026-08-26,Gaya,Hardware,INV-1826,Gupta & Sons,33053.22,26471.64,Paid,2026-09-25
+2026-08-26,Muzaffarpur,Hardware,INV-1827,Roy Brothers,43183.78,34672.56,Unpaid,2026-09-25
+2026-08-26,Muzaffarpur,Electronics,INV-1828,Pandey Suppliers,78298.36,67277.31,Paid,2026-09-25
+2026-08-26,Muzaffarpur,Electronics,INV-1829,Verma Stores,33803.34,26601.17,Unpaid,2026-09-25
+2026-08-26,Patna,FMCG,INV-1830,Sharma Traders,21556.23,16805.96,Paid,2026-09-25
+2026-08-26,Patna,FMCG,INV-1831,Das & Co,48097.35,38193.16,Paid,2026-09-25
+2026-08-27,Gaya,FMCG,INV-1832,Sinha Mart,55519.67,44864.36,Unpaid,2026-09-26
+2026-08-27,Muzaffarpur,Electronics,INV-1833,Tiwari Traders,108685.22,89614.63,Paid,2026-09-26
+2026-08-27,Muzaffarpur,Stationery,INV-1834,Sharma Traders,19152.96,13656.21,Paid,2026-09-26
+2026-08-27,Patna,Electronics,INV-1835,Roy Brothers,119071.31,100760.16,Paid,2026-09-26
+2026-08-28,Gaya,FMCG,INV-1836,Sharma Traders,57917.7,43094.54,Partial,2026-09-27
+2026-08-28,Muzaffarpur,Electronics,INV-1837,Jha Enterprises,57851.89,47972.61,Paid,2026-09-27
+2026-08-28,Muzaffarpur,Stationery,INV-1838,Roy Brothers,16781.92,11770.2,Paid,2026-09-27
+2026-08-28,Patna,Stationery,INV-1839,Sinha Mart,17155.65,11735.64,Paid,2026-09-27
+2026-08-28,Patna,Stationery,INV-1840,Das & Co,9795.99,7254.11,Partial,2026-09-27
+2026-08-29,Gaya,Hardware,INV-1841,Roy Brothers,52012.42,39583.41,Partial,2026-09-28
+2026-08-29,Muzaffarpur,Electronics,INV-1842,Kumari Mart,64206.76,50850.27,Unpaid,2026-09-28
+2026-08-29,Patna,Stationery,INV-1843,Lal General Store,5794.68,4212.76,Paid,2026-09-28
+2026-08-29,Patna,Stationery,INV-1844,Tiwari Traders,15952.25,11376.46,Paid,2026-09-28
+2026-08-29,Patna,Hardware,INV-1845,Verma Stores,43827.82,33803.48,Paid,2026-09-28
+2026-08-30,Gaya,Stationery,INV-1846,Mishra Traders,15111.6,10832.34,Paid,2026-09-29
+2026-08-30,Gaya,Stationery,INV-1847,Sinha Mart,7998.86,5777.8,Unpaid,2026-09-29
+2026-08-31,Gaya,Electronics,INV-1848,Mishra Traders,37880.46,29580.06,Unpaid,2026-09-30
+2026-08-31,Gaya,Electronics,INV-1849,Sharma Traders,20794.74,16730.48,Paid,2026-09-30
+2026-08-31,Muzaffarpur,Hardware,INV-1850,Verma Stores,67027.09,54880.31,Partial,2026-09-30
+2026-08-31,Muzaffarpur,FMCG,INV-1851,Sharma Traders,16899.23,12725.48,Unpaid,2026-09-30
+2026-08-31,Patna,FMCG,INV-1852,Das & Co,28875.14,21709.94,Unpaid,2026-09-30
+2026-08-31,Patna,FMCG,INV-1853,Jha Enterprises,45360.28,33923.27,Partial,2026-09-30
+2026-08-31,Patna,Electronics,INV-1854,Mishra Traders,92482.8,75857.55,Paid,2026-09-30
+2026-09-01,Gaya,Hardware,INV-1855,Choudhary Stores,23325.25,19303.96,Unpaid,2026-10-01
+2026-09-01,Muzaffarpur,Electronics,INV-1856,Tiwari Traders,88380.17,71852.05,Paid,2026-10-01
+2026-09-01,Muzaffarpur,Stationery,INV-1857,Mishra Traders,7726.9,5266.86,Paid,2026-10-01
+2026-09-01,Muzaffarpur,Stationery,INV-1858,Das & Co,3718.68,2616.86,Paid,2026-10-01
+2026-09-01,Patna,Hardware,INV-1859,Gupta & Sons,55624.93,46515.17,Unpaid,2026-10-01
+2026-09-01,Patna,Stationery,INV-1860,Sharma Traders,3241.62,2380.92,Paid,2026-10-01
+2026-09-02,Gaya,Hardware,INV-1861,Das & Co,32054.03,25320.59,Partial,2026-10-02
+2026-09-02,Gaya,Electronics,INV-1862,Pandey Suppliers,81695.24,68589.06,Partial,2026-10-02
+2026-09-02,Gaya,FMCG,INV-1863,Yadav Retail,28319.43,22832.69,Unpaid,2026-10-02
+2026-09-02,Muzaffarpur,FMCG,INV-1864,Choudhary Stores,16397.98,12156.5,Partial,2026-10-02
+2026-09-02,Muzaffarpur,Stationery,INV-1865,Kumari Mart,3791.1,2696.55,Paid,2026-10-02
+2026-09-02,Muzaffarpur,Electronics,INV-1866,Das & Co,117579.44,92002.91,Paid,2026-10-02
+2026-09-02,Patna,Electronics,INV-1867,Jha Enterprises,59432.0,46841.7,Paid,2026-10-02
+2026-09-02,Patna,Hardware,INV-1868,Gupta & Sons,78563.01,62794.34,Paid,2026-10-02
+2026-09-02,Patna,FMCG,INV-1869,Mishra Traders,49156.24,38052.1,Unpaid,2026-10-02
+2026-09-03,Gaya,Electronics,INV-1870,Singh General Store,56860.07,47429.14,Paid,2026-10-03
+2026-09-03,Gaya,Hardware,INV-1871,Gupta & Sons,52881.21,43104.49,Paid,2026-10-03
+2026-09-03,Gaya,FMCG,INV-1872,Das & Co,11893.37,9530.12,Paid,2026-10-03
+2026-09-03,Muzaffarpur,Hardware,INV-1873,Sinha Mart,64705.85,53203.44,Unpaid,2026-10-03
+2026-09-03,Muzaffarpur,Hardware,INV-1874,Das & Co,51239.82,41317.09,Paid,2026-10-03
+2026-09-03,Patna,FMCG,INV-1875,Sinha Mart,16763.83,13737.25,Paid,2026-10-03
+2026-09-03,Patna,Hardware,INV-1876,Kumari Mart,79880.16,62657.24,Partial,2026-10-03
+2026-09-03,Patna,Stationery,INV-1877,Yadav Retail,15118.7,11238.2,Paid,2026-10-03
+2026-09-04,Gaya,Electronics,INV-1878,Kumari Mart,73949.3,59028.35,Paid,2026-10-04
+2026-09-04,Muzaffarpur,Stationery,INV-1879,Mishra Traders,21022.5,14353.5,Paid,2026-10-04
+2026-09-04,Muzaffarpur,Stationery,INV-1880,Verma Stores,9821.92,7395.7,Paid,2026-10-04
+2026-09-04,Patna,Electronics,INV-1881,Verma Stores,73724.78,59425.2,Paid,2026-10-04
+2026-09-05,Gaya,FMCG,INV-1882,Pandey Suppliers,37583.99,29825.08,Unpaid,2026-10-05
+2026-09-05,Gaya,FMCG,INV-1883,Sinha Mart,33782.59,25488.55,Unpaid,2026-10-05
+2026-09-05,Gaya,Stationery,INV-1884,Tiwari Traders,14035.99,9777.92,Paid,2026-10-05
+2026-09-05,Muzaffarpur,FMCG,INV-1885,Yadav Retail,50697.58,39333.62,Unpaid,2026-10-05
+2026-09-05,Muzaffarpur,Stationery,INV-1886,Pandey Suppliers,22473.39,16572.18,Paid,2026-10-05
+2026-09-05,Patna,Stationery,INV-1887,Das & Co,11450.17,8618.79,Paid,2026-10-05
+2026-09-05,Patna,Electronics,INV-1888,Singh General Store,92871.17,74097.27,Unpaid,2026-10-05
+2026-09-06,Gaya,Electronics,INV-1889,Yadav Retail,23921.91,19720.98,Partial,2026-10-06
+2026-09-06,Gaya,FMCG,INV-1890,Singh General Store,55383.41,43454.0,Paid,2026-10-06
+2026-09-06,Muzaffarpur,Hardware,INV-1891,Gupta & Sons,13477.26,11180.15,Paid,2026-10-06
+2026-09-06,Muzaffarpur,Hardware,INV-1892,Gupta & Sons,45820.21,37056.85,Paid,2026-10-06
+2026-09-06,Patna,Hardware,INV-1893,Kumari Mart,64450.76,50797.89,Paid,2026-10-06
+2026-09-07,Gaya,Hardware,INV-1894,Choudhary Stores,44490.25,34918.56,Partial,2026-10-07
+2026-09-07,Gaya,FMCG,INV-1895,Gupta & Sons,40970.51,31534.71,Paid,2026-10-07
+2026-09-07,Muzaffarpur,Stationery,INV-1896,Lal General Store,12850.85,8795.56,Paid,2026-10-07
+2026-09-07,Muzaffarpur,Hardware,INV-1897,Singh General Store,47993.44,40127.82,Unpaid,2026-10-07
+2026-09-07,Patna,FMCG,INV-1898,Lal General Store,23384.95,17923.1,Paid,2026-10-07
+2026-09-07,Patna,Electronics,INV-1899,Jha Enterprises,87666.32,74234.55,Paid,2026-10-07
+2026-09-08,Gaya,FMCG,INV-1900,Sinha Mart,44389.26,34648.58,Partial,2026-10-08
+2026-09-08,Muzaffarpur,Stationery,INV-1901,Pandey Suppliers,23268.3,17451.85,Paid,2026-10-08
+2026-09-08,Patna,Electronics,INV-1902,Pandey Suppliers,29118.47,23577.48,Partial,2026-10-08
+2026-09-09,Gaya,Electronics,INV-1903,Das & Co,16185.52,13615.45,Paid,2026-10-09
+2026-09-09,Gaya,Hardware,INV-1904,Singh General Store,60648.68,49064.03,Paid,2026-10-09
+2026-09-09,Gaya,Electronics,INV-1905,Mishra Traders,38499.66,30270.92,Unpaid,2026-10-09
+2026-09-09,Muzaffarpur,FMCG,INV-1906,Verma Stores,42737.31,33911.13,Paid,2026-10-09
+2026-09-09,Patna,Electronics,INV-1907,Gupta & Sons,111212.3,94181.78,Paid,2026-10-09
+2026-09-09,Patna,Hardware,INV-1908,Sinha Mart,42697.85,35005.58,Paid,2026-10-09
+2026-09-09,Patna,FMCG,INV-1909,Mishra Traders,49074.27,39297.48,Paid,2026-10-09
+2026-09-10,Gaya,FMCG,INV-1910,Pandey Suppliers,30596.87,24037.17,Paid,2026-10-10
+2026-09-10,Muzaffarpur,Stationery,INV-1911,Gupta & Sons,12366.18,8702.84,Paid,2026-10-10
+2026-09-10,Muzaffarpur,FMCG,INV-1912,Lal General Store,17943.61,14345.16,Partial,2026-10-10
+2026-09-10,Muzaffarpur,Hardware,INV-1913,Pandey Suppliers,23037.53,17828.7,Paid,2026-10-10
+2026-09-10,Patna,Electronics,INV-1914,Yadav Retail,109953.08,88243.63,Paid,2026-10-10
+2026-09-11,Gaya,Hardware,INV-1915,Mishra Traders,67358.23,52982.57,Paid,2026-10-11
+2026-09-11,Muzaffarpur,Stationery,INV-1916,Mishra Traders,7101.61,5017.94,Paid,2026-10-11
+2026-09-11,Muzaffarpur,FMCG,INV-1917,Das & Co,15507.83,12135.32,Paid,2026-10-11
+2026-09-11,Patna,Hardware,INV-1918,Kumari Mart,32242.77,26297.41,Paid,2026-10-11
+2026-09-11,Patna,Hardware,INV-1919,Mishra Traders,72883.74,60502.19,Paid,2026-10-11
+2026-09-11,Patna,Electronics,INV-1920,Mishra Traders,116771.55,91137.48,Paid,2026-10-11
+2026-09-12,Gaya,Stationery,INV-1921,Gupta & Sons,5262.04,3779.04,Unpaid,2026-10-12
+2026-09-12,Gaya,Stationery,INV-1922,Sharma Traders,11373.44,8377.17,Paid,2026-10-12
+2026-09-12,Muzaffarpur,Electronics,INV-1923,Pandey Suppliers,47460.58,37231.37,Paid,2026-10-12
+2026-09-12,Patna,Stationery,INV-1924,Sharma Traders,23099.1,16997.48,Unpaid,2026-10-12
+2026-09-12,Patna,Stationery,INV-1925,Lal General Store,9251.14,6434.84,Paid,2026-10-12
+2026-09-13,Gaya,Electronics,INV-1926,Verma Stores,73341.77,57739.75,Partial,2026-10-13
+2026-09-13,Gaya,Stationery,INV-1927,Yadav Retail,18575.69,13524.32,Partial,2026-10-13
+2026-09-13,Muzaffarpur,Stationery,INV-1928,Sharma Traders,22532.54,15330.53,Paid,2026-10-13
+2026-09-13,Muzaffarpur,FMCG,INV-1929,Choudhary Stores,29737.72,22857.08,Paid,2026-10-13
+2026-09-13,Patna,Hardware,INV-1930,Tiwari Traders,39174.12,32264.82,Paid,2026-10-13
+2026-09-13,Patna,Stationery,INV-1931,Tiwari Traders,16828.05,12658.3,Paid,2026-10-13
+2026-09-14,Gaya,Stationery,INV-1932,Das & Co,7884.56,5475.86,Paid,2026-10-14
+2026-09-14,Gaya,Hardware,INV-1933,Kumari Mart,17666.01,13582.13,Partial,2026-10-14
+2026-09-14,Gaya,Stationery,INV-1934,Choudhary Stores,11593.27,8274.6,Paid,2026-10-14
+2026-09-14,Muzaffarpur,FMCG,INV-1935,Yadav Retail,21375.15,17370.41,Partial,2026-10-14
+2026-09-14,Muzaffarpur,Stationery,INV-1936,Das & Co,4463.9,3305.08,Paid,2026-10-14
+2026-09-14,Patna,FMCG,INV-1937,Choudhary Stores,9932.92,7919.35,Paid,2026-10-14
+2026-09-14,Patna,FMCG,INV-1938,Roy Brothers,39590.98,31166.13,Unpaid,2026-10-14
+2026-09-15,Gaya,Electronics,INV-1939,Mishra Traders,68175.05,58574.93,Paid,2026-10-15
+2026-09-15,Muzaffarpur,Stationery,INV-1940,Kumari Mart,13865.42,10073.13,Paid,2026-10-15
+2026-09-15,Muzaffarpur,Electronics,INV-1941,Singh General Store,88406.48,75694.76,Unpaid,2026-10-15
+2026-09-15,Patna,Stationery,INV-1942,Jha Enterprises,3330.5,2494.76,Paid,2026-10-15
+2026-09-15,Patna,Hardware,INV-1943,Kumari Mart,19710.41,15668.11,Partial,2026-10-15
+2026-09-16,Gaya,Electronics,INV-1944,Gupta & Sons,107465.12,86752.6,Paid,2026-10-16
+2026-09-16,Gaya,FMCG,INV-1945,Das & Co,28418.03,22625.71,Partial,2026-10-16
+2026-09-16,Muzaffarpur,Hardware,INV-1946,Tiwari Traders,17590.02,14299.32,Paid,2026-10-16
+2026-09-16,Muzaffarpur,Stationery,INV-1947,Choudhary Stores,15757.76,10736.32,Paid,2026-10-16
+2026-09-16,Muzaffarpur,FMCG,INV-1948,Verma Stores,33514.4,27232.33,Paid,2026-10-16
+2026-09-16,Patna,FMCG,INV-1949,Singh General Store,13258.17,10571.25,Paid,2026-10-16
+2026-09-17,Gaya,FMCG,INV-1950,Choudhary Stores,25053.33,20024.53,Paid,2026-10-17
+2026-09-17,Gaya,Hardware,INV-1951,Choudhary Stores,48119.13,39056.68,Partial,2026-10-17
+2026-09-17,Muzaffarpur,Stationery,INV-1952,Pandey Suppliers,24307.51,18331.77,Paid,2026-10-17
+2026-09-17,Muzaffarpur,FMCG,INV-1953,Yadav Retail,9265.72,7328.23,Paid,2026-10-17
+2026-09-17,Patna,Hardware,INV-1954,Tiwari Traders,70864.01,58678.0,Partial,2026-10-17
+2026-09-17,Patna,Stationery,INV-1955,Yadav Retail,3153.07,2164.47,Paid,2026-10-17
+2026-09-17,Patna,FMCG,INV-1956,Sharma Traders,59324.93,47589.43,Paid,2026-10-17
+2026-09-18,Gaya,Stationery,INV-1957,Roy Brothers,11611.83,8077.24,Partial,2026-10-18
+2026-09-18,Muzaffarpur,Hardware,INV-1958,Choudhary Stores,36312.81,29173.15,Paid,2026-10-18
+2026-09-18,Patna,Stationery,INV-1959,Gupta & Sons,8979.98,6784.96,Paid,2026-10-18
+2026-09-18,Patna,Electronics,INV-1960,Mishra Traders,81651.71,65221.0,Paid,2026-10-18
+2026-09-19,Gaya,Electronics,INV-1961,Mishra Traders,62463.14,50831.13,Paid,2026-10-19
+2026-09-19,Muzaffarpur,FMCG,INV-1962,Choudhary Stores,46400.17,35751.5,Paid,2026-10-19
+2026-09-19,Patna,Electronics,INV-1963,Sinha Mart,82648.18,67959.43,Paid,2026-10-19
+2026-09-20,Gaya,FMCG,INV-1964,Kumari Mart,51228.99,39058.24,Partial,2026-10-20
+2026-09-20,Gaya,Stationery,INV-1965,Sharma Traders,16144.95,11328.57,Paid,2026-10-20
+2026-09-20,Muzaffarpur,Electronics,INV-1966,Lal General Store,82611.71,68149.33,Paid,2026-10-20
+2026-09-20,Muzaffarpur,Stationery,INV-1967,Roy Brothers,9351.61,6492.72,Paid,2026-10-20
+2026-09-21,Gaya,Electronics,INV-1968,Roy Brothers,114637.53,90697.68,Partial,2026-10-21
+2026-09-21,Gaya,Hardware,INV-1969,Yadav Retail,40089.62,31328.44,Paid,2026-10-21
+2026-09-21,Muzaffarpur,Hardware,INV-1970,Singh General Store,57350.97,45942.74,Partial,2026-10-21
+2026-09-21,Muzaffarpur,Electronics,INV-1971,Roy Brothers,101930.6,83473.33,Paid,2026-10-21
+2026-09-21,Patna,Hardware,INV-1972,Mishra Traders,82846.68,68908.9,Paid,2026-10-21
+2026-09-21,Patna,Hardware,INV-1973,Pandey Suppliers,60968.11,48489.57,Paid,2026-10-21
+2026-09-21,Patna,Electronics,INV-1974,Das & Co,16487.73,13954.21,Paid,2026-10-21
+2026-09-22,Gaya,Hardware,INV-1975,Das & Co,45587.41,36599.57,Paid,2026-10-22
+2026-09-22,Gaya,Stationery,INV-1976,Tiwari Traders,16735.23,11980.48,Paid,2026-10-22
+2026-09-22,Muzaffarpur,Electronics,INV-1977,Tiwari Traders,75534.5,60298.4,Paid,2026-10-22
+2026-09-22,Muzaffarpur,Hardware,INV-1978,Mishra Traders,54786.72,42556.34,Paid,2026-10-22
+2026-09-22,Muzaffarpur,Hardware,INV-1979,Choudhary Stores,76333.24,58688.52,Paid,2026-10-22
+2026-09-22,Patna,FMCG,INV-1980,Tiwari Traders,57521.31,46965.72,Unpaid,2026-10-22
+2026-09-22,Patna,Electronics,INV-1981,Jha Enterprises,88525.11,75304.91,Paid,2026-10-22
+2026-09-22,Patna,Electronics,INV-1982,Mishra Traders,119509.62,94157.99,Paid,2026-10-22
+2026-09-23,Gaya,Stationery,INV-1983,Verma Stores,6764.52,5022.2,Paid,2026-10-23
+2026-09-23,Muzaffarpur,Electronics,INV-1984,Gupta & Sons,99256.74,78960.7,Paid,2026-10-23
+2026-09-23,Muzaffarpur,Hardware,INV-1985,Yadav Retail,82088.32,67548.52,Unpaid,2026-10-23
+2026-09-23,Muzaffarpur,FMCG,INV-1986,Verma Stores,27818.28,21211.95,Paid,2026-10-23
+2026-09-23,Patna,Stationery,INV-1987,Lal General Store,8510.12,5882.91,Partial,2026-10-23
+2026-09-23,Patna,Electronics,INV-1988,Verma Stores,15145.69,12512.54,Partial,2026-10-23
+2026-09-24,Gaya,Hardware,INV-1989,Verma Stores,70462.42,55056.24,Partial,2026-10-24
+2026-09-24,Muzaffarpur,Hardware,INV-1990,Verma Stores,77933.05,59846.09,Unpaid,2026-10-24
+2026-09-24,Muzaffarpur,Stationery,INV-1991,Sinha Mart,17694.06,12469.04,Paid,2026-10-24
+2026-09-24,Patna,Electronics,INV-1992,Sharma Traders,55500.54,45331.3,Unpaid,2026-10-24
+2026-09-25,Gaya,Electronics,INV-1993,Sinha Mart,90973.89,72903.21,Unpaid,2026-10-25
+2026-09-25,Gaya,Stationery,INV-1994,Yadav Retail,16716.33,11496.54,Paid,2026-10-25
+2026-09-25,Gaya,Stationery,INV-1995,Das & Co,14118.9,9878.31,Paid,2026-10-25
+2026-09-25,Muzaffarpur,Hardware,INV-1996,Kumari Mart,34283.75,27749.55,Paid,2026-10-25
+2026-09-25,Patna,FMCG,INV-1997,Yadav Retail,19108.22,14802.88,Unpaid,2026-10-25
+2026-09-25,Patna,Stationery,INV-1998,Pandey Suppliers,16909.96,11747.76,Paid,2026-10-25
+2026-09-25,Patna,Stationery,INV-1999,Lal General Store,17846.17,12753.71,Paid,2026-10-25
+2026-09-26,Gaya,Electronics,INV-2000,Choudhary Stores,41592.63,35270.55,Paid,2026-10-26
+2026-09-26,Gaya,Hardware,INV-2001,Jha Enterprises,60959.69,47757.53,Paid,2026-10-26
+2026-09-26,Gaya,Hardware,INV-2002,Roy Brothers,29772.86,24740.92,Partial,2026-10-26
+2026-09-26,Muzaffarpur,FMCG,INV-2003,Kumari Mart,14713.27,11695.72,Paid,2026-10-26
+2026-09-26,Muzaffarpur,Hardware,INV-2004,Yadav Retail,89776.68,74139.75,Paid,2026-10-26
+2026-09-26,Muzaffarpur,Electronics,INV-2005,Sinha Mart,59943.08,50447.07,Paid,2026-10-26
+2026-09-26,Patna,Electronics,INV-2006,Sharma Traders,40158.57,32080.19,Paid,2026-10-26
+2026-09-26,Patna,Hardware,INV-2007,Lal General Store,23874.63,18997.59,Partial,2026-10-26
+2026-09-26,Patna,FMCG,INV-2008,Lal General Store,45435.92,35036.12,Partial,2026-10-26
+2026-09-27,Muzaffarpur,FMCG,INV-2009,Sharma Traders,37774.83,30873.77,Unpaid,2026-10-27
+2026-09-27,Patna,FMCG,INV-2010,Lal General Store,17065.95,13691.46,Paid,2026-10-27
+2026-09-28,Gaya,Hardware,INV-2011,Choudhary Stores,83108.62,69061.25,Partial,2026-10-28
+2026-09-28,Muzaffarpur,Hardware,INV-2012,Singh General Store,12696.85,10240.01,Partial,2026-10-28
+2026-09-28,Muzaffarpur,FMCG,INV-2013,Roy Brothers,49559.79,39771.12,Paid,2026-10-28
+2026-09-28,Patna,FMCG,INV-2014,Pandey Suppliers,10020.11,7545.48,Paid,2026-10-28
+2026-09-28,Patna,Hardware,INV-2015,Jha Enterprises,85551.89,65733.09,Paid,2026-10-28
+2026-09-28,Patna,Hardware,INV-2016,Kumari Mart,60544.72,48797.15,Unpaid,2026-10-28
+2026-09-29,Gaya,FMCG,INV-2017,Pandey Suppliers,56343.25,43450.77,Paid,2026-10-29
+2026-09-29,Gaya,Electronics,INV-2018,Roy Brothers,28122.93,22445.99,Partial,2026-10-29
+2026-09-29,Muzaffarpur,Stationery,INV-2019,Pandey Suppliers,8619.78,5880.41,Unpaid,2026-10-29
+2026-09-29,Patna,FMCG,INV-2020,Das & Co,12023.12,9286.95,Partial,2026-10-29
+2026-09-29,Patna,FMCG,INV-2021,Kumari Mart,14548.69,11302.54,Paid,2026-10-29
+2026-09-29,Patna,Hardware,INV-2022,Das & Co,75725.91,59041.57,Paid,2026-10-29
+2026-09-30,Gaya,Electronics,INV-2023,Choudhary Stores,116162.4,98183.97,Paid,2026-10-30
+2026-09-30,Muzaffarpur,Stationery,INV-2024,Das & Co,9175.79,6942.24,Paid,2026-10-30
+2026-09-30,Muzaffarpur,FMCG,INV-2025,Jha Enterprises,26057.48,20049.47,Paid,2026-10-30
+2026-09-30,Muzaffarpur,Stationery,INV-2026,Verma Stores,17358.58,12095.38,Partial,2026-10-30
+2026-09-30,Patna,Stationery,INV-2027,Das & Co,14850.11,10870.18,Paid,2026-10-30
+2026-09-30,Patna,FMCG,INV-2028,Das & Co,29219.58,22924.06,Paid,2026-10-30
