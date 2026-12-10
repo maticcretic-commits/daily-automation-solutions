@@ -1,0 +1,419 @@
+{
+  "rows": 879,
+  "total_gross": 64772117,
+  "total_discount": 3030997.18,
+  "total_net": 61741119.82,
+  "total_orders": 879,
+  "total_qty": 2805,
+  "aov": 70240.18,
+  "discount_rate": 0.0468,
+  "monthly": {
+    "2026-04": {
+      "orders": 145,
+      "qty": 472,
+      "gross": 9719950,
+      "discount": 425898.8,
+      "net": 9294051.2,
+      "aov": 64096.9
+    },
+    "2026-05": {
+      "orders": 153,
+      "qty": 438,
+      "gross": 9806556,
+      "discount": 375175.53,
+      "net": 9431380.47,
+      "aov": 61643.01
+    },
+    "2026-06": {
+      "orders": 141,
+      "qty": 557,
+      "gross": 18453517,
+      "discount": 878601.91,
+      "net": 17574915.09,
+      "aov": 124644.79
+    },
+    "2026-07": {
+      "orders": 145,
+      "qty": 459,
+      "gross": 8703743,
+      "discount": 336625.02,
+      "net": 8367117.98,
+      "aov": 57704.26
+    },
+    "2026-08": {
+      "orders": 147,
+      "qty": 476,
+      "gross": 8700356,
+      "discount": 443832.23,
+      "net": 8256523.77,
+      "aov": 56166.83
+    },
+    "2026-09": {
+      "orders": 148,
+      "qty": 403,
+      "gross": 9387995,
+      "discount": 570863.69,
+      "net": 8817131.31,
+      "aov": 59575.21
+    }
+  },
+  "category": {
+    "Mobiles": {
+      "orders": 185,
+      "qty": 430,
+      "gross": 15627805,
+      "discount": 597685.39,
+      "net": 15030119.61
+    },
+    "Laptops": {
+      "orders": 186,
+      "qty": 482,
+      "gross": 31330603,
+      "discount": 1505583.84,
+      "net": 29825019.16
+    },
+    "Accessories": {
+      "orders": 166,
+      "qty": 1043,
+      "gross": 1669240,
+      "discount": 40346.47,
+      "net": 1628893.53
+    },
+    "Home Appliances": {
+      "orders": 174,
+      "qty": 338,
+      "gross": 9528979,
+      "discount": 427416.91,
+      "net": 9101562.09
+    },
+    "Audio": {
+      "orders": 168,
+      "qty": 512,
+      "gross": 6615490,
+      "discount": 459964.57,
+      "net": 6155525.43
+    }
+  },
+  "region": {
+    "Patna": {
+      "orders": 222,
+      "net": 22310892.96
+    },
+    "Gaya": {
+      "orders": 225,
+      "net": 12857933.56
+    },
+    "Muzaffarpur": {
+      "orders": 230,
+      "net": 14027363.75
+    },
+    "Bhagalpur": {
+      "orders": 202,
+      "net": 12544929.55
+    }
+  },
+  "weekday": {
+    "Mon": {
+      "orders": 111,
+      "net": 6698290.56
+    },
+    "Tue": {
+      "orders": 109,
+      "net": 6693684.64
+    },
+    "Wed": {
+      "orders": 113,
+      "net": 7013979.38
+    },
+    "Thu": {
+      "orders": 113,
+      "net": 17299732.52
+    },
+    "Fri": {
+      "orders": 110,
+      "net": 6858539.73
+    },
+    "Sat": {
+      "orders": 162,
+      "net": 9046373.71
+    },
+    "Sun": {
+      "orders": 161,
+      "net": 8130519.28
+    }
+  },
+  "discount": {
+    "No discount": {
+      "orders": 63,
+      "gross": 3660905,
+      "discount": 0.0,
+      "net": 3660905.0
+    },
+    "1-5%": {
+      "orders": 534,
+      "gross": 41674581,
+      "discount": 1440045.68,
+      "net": 40234535.32
+    },
+    "6-10%": {
+      "orders": 252,
+      "gross": 18307660,
+      "discount": 1393099.79,
+      "net": 16914560.21
+    },
+    ">10%": {
+      "orders": 30,
+      "gross": 1128971,
+      "discount": 197851.71,
+      "net": 931119.29
+    }
+  },
+  "products": {
+    "LED TV 43in": {
+      "category": "Home Appliances",
+      "orders": 34,
+      "net": 1538892.58
+    },
+    "Vivo V40": {
+      "category": "Mobiles",
+      "orders": 25,
+      "net": 1692820.08
+    },
+    "Party Speaker": {
+      "category": "Audio",
+      "orders": 29,
+      "net": 1191105.08
+    },
+    "Ceiling Fan 1200mm": {
+      "category": "Home Appliances",
+      "orders": 38,
+      "net": 2106816.74
+    },
+    "Power Bank 20000mAh": {
+      "category": "Accessories",
+      "orders": 20,
+      "net": 201869.43
+    },
+    "HDMI Cable 2m": {
+      "category": "Accessories",
+      "orders": 34,
+      "net": 332860.6
+    },
+    "Lenovo IdeaPad 5": {
+      "category": "Laptops",
+      "orders": 39,
+      "net": 4185994.72
+    },
+    "Realme 12 Pro": {
+      "category": "Mobiles",
+      "orders": 21,
+      "net": 1356195.06
+    },
+    "Bluetooth Speaker": {
+      "category": "Audio",
+      "orders": 35,
+      "net": 1094933.36
+    },
+    "ThinkPad E14": {
+      "category": "Laptops",
+      "orders": 30,
+      "net": 13478090.52
+    },
+    "Oppo Reno 12": {
+      "category": "Mobiles",
+      "orders": 22,
+      "net": 1805114.15
+    },
+    "Galaxy A55": {
+      "category": "Mobiles",
+      "orders": 23,
+      "net": 2241200.26
+    },
+    "Keyboard Combo": {
+      "category": "Accessories",
+      "orders": 27,
+      "net": 259719.19
+    },
+    "65W GaN Charger": {
+      "category": "Accessories",
+      "orders": 17,
+      "net": 128667.88
+    },
+    "MacBook Air M3": {
+      "category": "Laptops",
+      "orders": 29,
+      "net": 2793630.23
+    },
+    "OnePlus Nord 4": {
+      "category": "Mobiles",
+      "orders": 27,
+      "net": 2521277.21
+    },
+    "ASUS Vivobook 16": {
+      "category": "Laptops",
+      "orders": 30,
+      "net": 3349520.59
+    },
+    "USB-C Cable 1m": {
+      "category": "Accessories",
+      "orders": 19,
+      "net": 179177.73
+    },
+    "Pixel 8a": {
+      "category": "Mobiles",
+      "orders": 29,
+      "net": 2390145.03
+    },
+    "Mixer Grinder 750W": {
+      "category": "Home Appliances",
+      "orders": 30,
+      "net": 1261489.05
+    },
+    "HP Pavilion 15": {
+      "category": "Laptops",
+      "orders": 29,
+      "net": 2969751.86
+    },
+    "Air Cooler 90L": {
+      "category": "Home Appliances",
+      "orders": 23,
+      "net": 1371484.86
+    },
+    "Laptop Sleeve 15in": {
+      "category": "Accessories",
+      "orders": 18,
+      "net": 129907.81
+    },
+    "Soundbar 5.1": {
+      "category": "Audio",
+      "orders": 23,
+      "net": 605732.14
+    },
+    "Electric Kettle 1.5L": {
+      "category": "Home Appliances",
+      "orders": 21,
+      "net": 962589.15
+    },
+    "Soundbar 2.1": {
+      "category": "Audio",
+      "orders": 29,
+      "net": 1205026.63
+    },
+    "Wireless Mouse": {
+      "category": "Accessories",
+      "orders": 12,
+      "net": 151140.84
+    },
+    "Dell Inspiron 15": {
+      "category": "Laptops",
+      "orders": 29,
+      "net": 3048031.24
+    },
+    "Wired Headphones": {
+      "category": "Audio",
+      "orders": 28,
+      "net": 811289.0
+    },
+    "Redmi Note 13": {
+      "category": "Mobiles",
+      "orders": 14,
+      "net": 1393407.31
+    },
+    "Induction Cooktop": {
+      "category": "Home Appliances",
+      "orders": 28,
+      "net": 1860289.71
+    },
+    "Home Theatre 5.1": {
+      "category": "Audio",
+      "orders": 24,
+      "net": 1247439.22
+    },
+    "iPhone 13": {
+      "category": "Mobiles",
+      "orders": 24,
+      "net": 1629960.51
+    },
+    "Bluetooth Earbuds": {
+      "category": "Accessories",
+      "orders": 19,
+      "net": 245550.05
+    }
+  },
+  "top10": [
+    {
+      "product": "ThinkPad E14",
+      "category": "Laptops",
+      "orders": 30,
+      "net": 13478090.52
+    },
+    {
+      "product": "Lenovo IdeaPad 5",
+      "category": "Laptops",
+      "orders": 39,
+      "net": 4185994.72
+    },
+    {
+      "product": "ASUS Vivobook 16",
+      "category": "Laptops",
+      "orders": 30,
+      "net": 3349520.59
+    },
+    {
+      "product": "Dell Inspiron 15",
+      "category": "Laptops",
+      "orders": 29,
+      "net": 3048031.24
+    },
+    {
+      "product": "HP Pavilion 15",
+      "category": "Laptops",
+      "orders": 29,
+      "net": 2969751.86
+    },
+    {
+      "product": "MacBook Air M3",
+      "category": "Laptops",
+      "orders": 29,
+      "net": 2793630.23
+    },
+    {
+      "product": "OnePlus Nord 4",
+      "category": "Mobiles",
+      "orders": 27,
+      "net": 2521277.21
+    },
+    {
+      "product": "Pixel 8a",
+      "category": "Mobiles",
+      "orders": 29,
+      "net": 2390145.03
+    },
+    {
+      "product": "Galaxy A55",
+      "category": "Mobiles",
+      "orders": 23,
+      "net": 2241200.26
+    },
+    {
+      "product": "Ceiling Fan 1200mm",
+      "category": "Home Appliances",
+      "orders": 38,
+      "net": 2106816.74
+    }
+  ],
+  "best_month": "2026-06",
+  "top_category": "Laptops",
+  "spike_threshold": 13576546.63,
+  "spike_months": [
+    "2026-06"
+  ],
+  "months": [
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+  ]
+}
