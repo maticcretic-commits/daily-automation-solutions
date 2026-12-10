@@ -1,0 +1,880 @@
+date,invoice,product,category,region,salesperson,qty,unit_price,discount_pct
+2026-04-01,INV-1001,LED TV 43in,Home Appliances,Muzaffarpur,Mohd. Imran,1,46536,0.01
+2026-04-01,INV-1002,Vivo V40,Mobiles,Gaya,Pooja Kumari,2,50511,0.08
+2026-04-01,INV-1003,Party Speaker,Audio,Patna,Anita Singh,1,17497,0.06
+2026-04-01,INV-1004,Ceiling Fan 1200mm,Home Appliances,Patna,Pooja Kumari,2,26693,0.05
+2026-04-02,INV-1005,Power Bank 20000mAh,Accessories,Bhagalpur,Ravi Verma,5,1891,0.02
+2026-04-02,INV-1006,Power Bank 20000mAh,Accessories,Patna,Pooja Kumari,10,1115,0.04
+2026-04-02,INV-1007,HDMI Cable 2m,Accessories,Bhagalpur,Ravi Verma,2,1286,0.01
+2026-04-02,INV-1008,LED TV 43in,Home Appliances,Gaya,Ravi Verma,2,28463,0.05
+2026-04-02,INV-1009,Lenovo IdeaPad 5,Laptops,Bhagalpur,Ravi Verma,1,97759,0.03
+2026-04-03,INV-1010,Realme 12 Pro,Mobiles,Gaya,Mohd. Imran,1,42133,0.08
+2026-04-03,INV-1011,Bluetooth Speaker,Audio,Gaya,Anita Singh,4,1584,0.08
+2026-04-03,INV-1012,Lenovo IdeaPad 5,Laptops,Bhagalpur,Neha Sharma,1,98150,0.01
+2026-04-03,INV-1013,ThinkPad E14,Laptops,Bhagalpur,Anita Singh,1,119102,0.07
+2026-04-04,INV-1014,Oppo Reno 12,Mobiles,Muzaffarpur,Mohd. Imran,3,35309,0.04
+2026-04-04,INV-1015,Vivo V40,Mobiles,Bhagalpur,Ravi Verma,3,20188,0.01
+2026-04-04,INV-1016,Galaxy A55,Mobiles,Bhagalpur,Ravi Verma,4,61879,0.07
+2026-04-04,INV-1017,Keyboard Combo,Accessories,Muzaffarpur,Mohd. Imran,10,2280,0.01
+2026-04-04,INV-1018,65W GaN Charger,Accessories,Muzaffarpur,Neha Sharma,4,671,0.01
+2026-04-04,INV-1019,Ceiling Fan 1200mm,Home Appliances,Bhagalpur,Sanjay Gupta,2,30748,0.0
+2026-04-05,INV-1020,Party Speaker,Audio,Bhagalpur,Anita Singh,4,24092,0.07
+2026-04-05,INV-1021,Party Speaker,Audio,Patna,Sanjay Gupta,3,24165,0.01
+2026-04-05,INV-1022,MacBook Air M3,Laptops,Patna,Ravi Verma,2,91355,0.06
+2026-04-05,INV-1023,OnePlus Nord 4,Mobiles,Patna,Sanjay Gupta,4,37512,0.01
+2026-04-05,INV-1024,ThinkPad E14,Laptops,Gaya,Mohd. Imran,1,38625,0.08
+2026-04-05,INV-1025,Vivo V40,Mobiles,Muzaffarpur,Mohd. Imran,3,29263,0.07
+2026-04-05,INV-1026,Keyboard Combo,Accessories,Gaya,Mohd. Imran,8,2941,0.03
+2026-04-06,INV-1027,Vivo V40,Mobiles,Patna,Mohd. Imran,1,68481,0.01
+2026-04-06,INV-1028,ASUS Vivobook 16,Laptops,Bhagalpur,Ravi Verma,2,72701,0.02
+2026-04-06,INV-1029,USB-C Cable 1m,Accessories,Patna,Ravi Verma,3,1659,0.0
+2026-04-06,INV-1030,OnePlus Nord 4,Mobiles,Bhagalpur,Sanjay Gupta,3,49120,0.01
+2026-04-06,INV-1031,Power Bank 20000mAh,Accessories,Bhagalpur,Ravi Verma,7,536,0.04
+2026-04-07,INV-1032,Pixel 8a,Mobiles,Gaya,Neha Sharma,2,11237,0.02
+2026-04-07,INV-1033,LED TV 43in,Home Appliances,Patna,Neha Sharma,1,6289,0.02
+2026-04-07,INV-1034,Mixer Grinder 750W,Home Appliances,Gaya,Ravi Verma,3,20097,0.03
+2026-04-07,INV-1035,Bluetooth Speaker,Audio,Bhagalpur,Neha Sharma,4,10322,0.08
+2026-04-07,INV-1036,HP Pavilion 15,Laptops,Patna,Anita Singh,2,33966,0.07
+2026-04-08,INV-1037,ThinkPad E14,Laptops,Bhagalpur,Pooja Kumari,2,49150,0.1
+2026-04-08,INV-1038,HDMI Cable 2m,Accessories,Bhagalpur,Neha Sharma,3,2043,0.01
+2026-04-08,INV-1039,ASUS Vivobook 16,Laptops,Patna,Ravi Verma,1,112360,0.1
+2026-04-08,INV-1040,MacBook Air M3,Laptops,Patna,Neha Sharma,1,42730,0.01
+2026-04-08,INV-1041,Air Cooler 90L,Home Appliances,Gaya,Mohd. Imran,3,13656,0.05
+2026-04-09,INV-1042,Laptop Sleeve 15in,Accessories,Bhagalpur,Anita Singh,5,2025,0.03
+2026-04-09,INV-1043,Vivo V40,Mobiles,Gaya,Anita Singh,1,52767,0.01
+2026-04-09,INV-1044,Galaxy A55,Mobiles,Bhagalpur,Ravi Verma,4,36516,0.02
+2026-04-09,INV-1045,ThinkPad E14,Laptops,Muzaffarpur,Neha Sharma,1,107833,0.09
+2026-04-09,INV-1046,HP Pavilion 15,Laptops,Gaya,Mohd. Imran,1,108522,0.04
+2026-04-10,INV-1047,Soundbar 5.1,Audio,Gaya,Mohd. Imran,2,22220,0.1
+2026-04-10,INV-1048,ThinkPad E14,Laptops,Bhagalpur,Pooja Kumari,2,107954,0.08
+2026-04-10,INV-1049,HP Pavilion 15,Laptops,Patna,Sanjay Gupta,1,77066,0.08
+2026-04-10,INV-1050,Air Cooler 90L,Home Appliances,Muzaffarpur,Mohd. Imran,1,30765,0.04
+2026-04-10,INV-1051,Lenovo IdeaPad 5,Laptops,Bhagalpur,Mohd. Imran,1,53899,0.06
+2026-04-11,INV-1052,Keyboard Combo,Accessories,Bhagalpur,Anita Singh,11,1549,0.02
+2026-04-11,INV-1053,Soundbar 5.1,Audio,Patna,Mohd. Imran,2,2569,0.01
+2026-04-11,INV-1054,USB-C Cable 1m,Accessories,Bhagalpur,Neha Sharma,8,2570,0.03
+2026-04-11,INV-1055,Bluetooth Speaker,Audio,Muzaffarpur,Neha Sharma,2,6318,0.04
+2026-04-11,INV-1056,MacBook Air M3,Laptops,Bhagalpur,Anita Singh,2,33205,0.01
+2026-04-11,INV-1057,ASUS Vivobook 16,Laptops,Patna,Mohd. Imran,2,39388,0.09
+2026-04-12,INV-1058,USB-C Cable 1m,Accessories,Muzaffarpur,Mohd. Imran,12,294,0.04
+2026-04-12,INV-1059,Electric Kettle 1.5L,Home Appliances,Patna,Mohd. Imran,3,9492,0.1
+2026-04-12,INV-1060,ASUS Vivobook 16,Laptops,Muzaffarpur,Neha Sharma,2,89446,0.08
+2026-04-12,INV-1061,Laptop Sleeve 15in,Accessories,Patna,Anita Singh,8,923,0.03
+2026-04-12,INV-1062,Soundbar 2.1,Audio,Muzaffarpur,Ravi Verma,2,7482,0.04
+2026-04-12,INV-1063,HDMI Cable 2m,Accessories,Muzaffarpur,Pooja Kumari,3,1679,0.04
+2026-04-12,INV-1064,Wireless Mouse,Accessories,Gaya,Sanjay Gupta,12,1415,0.0
+2026-04-13,INV-1065,Electric Kettle 1.5L,Home Appliances,Muzaffarpur,Pooja Kumari,2,54193,0.0
+2026-04-13,INV-1066,Electric Kettle 1.5L,Home Appliances,Patna,Anita Singh,1,31666,0.08
+2026-04-13,INV-1067,Dell Inspiron 15,Laptops,Muzaffarpur,Ravi Verma,1,35162,0.1
+2026-04-13,INV-1068,HDMI Cable 2m,Accessories,Muzaffarpur,Sanjay Gupta,10,1797,0.01
+2026-04-14,INV-1069,HDMI Cable 2m,Accessories,Gaya,Neha Sharma,10,2610,0.02
+2026-04-14,INV-1070,ASUS Vivobook 16,Laptops,Muzaffarpur,Mohd. Imran,1,80468,0.05
+2026-04-14,INV-1071,Wired Headphones,Audio,Gaya,Neha Sharma,4,10309,0.09
+2026-04-14,INV-1072,Galaxy A55,Mobiles,Bhagalpur,Neha Sharma,2,58351,0.04
+2026-04-15,INV-1073,Party Speaker,Audio,Muzaffarpur,Neha Sharma,2,4261,0.0
+2026-04-15,INV-1074,Dell Inspiron 15,Laptops,Bhagalpur,Anita Singh,1,88671,0.03
+2026-04-15,INV-1075,OnePlus Nord 4,Mobiles,Patna,Neha Sharma,3,23955,0.0
+2026-04-15,INV-1076,Pixel 8a,Mobiles,Patna,Mohd. Imran,3,56634,0.01
+2026-04-16,INV-1077,Soundbar 2.1,Audio,Gaya,Neha Sharma,3,4893,0.08
+2026-04-16,INV-1078,Mixer Grinder 750W,Home Appliances,Gaya,Sanjay Gupta,2,33780,0.08
+2026-04-16,INV-1079,Redmi Note 13,Mobiles,Muzaffarpur,Anita Singh,3,15283,0.02
+2026-04-16,INV-1080,Bluetooth Speaker,Audio,Bhagalpur,Pooja Kumari,4,3968,0.08
+2026-04-17,INV-1081,Galaxy A55,Mobiles,Bhagalpur,Ravi Verma,4,51968,0.02
+2026-04-17,INV-1082,Wired Headphones,Audio,Bhagalpur,Pooja Kumari,5,4610,0.09
+2026-04-17,INV-1083,Mixer Grinder 750W,Home Appliances,Bhagalpur,Neha Sharma,2,12840,0.05
+2026-04-17,INV-1084,Bluetooth Speaker,Audio,Bhagalpur,Mohd. Imran,4,7068,0.07
+2026-04-17,INV-1085,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Anita Singh,2,106118,0.03
+2026-04-18,INV-1086,Soundbar 2.1,Audio,Bhagalpur,Pooja Kumari,5,7142,0.06
+2026-04-18,INV-1087,Soundbar 2.1,Audio,Gaya,Ravi Verma,2,8262,0.08
+2026-04-18,INV-1088,Vivo V40,Mobiles,Gaya,Anita Singh,1,67233,0.02
+2026-04-18,INV-1089,Electric Kettle 1.5L,Home Appliances,Patna,Ravi Verma,1,10737,0.04
+2026-04-18,INV-1090,Oppo Reno 12,Mobiles,Muzaffarpur,Pooja Kumari,3,13314,0.03
+2026-04-18,INV-1091,Realme 12 Pro,Mobiles,Muzaffarpur,Neha Sharma,4,22625,0.03
+2026-04-19,INV-1092,Wireless Mouse,Accessories,Patna,Anita Singh,11,2756,0.01
+2026-04-19,INV-1093,HP Pavilion 15,Laptops,Patna,Pooja Kumari,2,119737,0.03
+2026-04-19,INV-1094,Electric Kettle 1.5L,Home Appliances,Bhagalpur,Pooja Kumari,1,32515,0.09
+2026-04-19,INV-1095,Air Cooler 90L,Home Appliances,Patna,Sanjay Gupta,2,49123,0.04
+2026-04-19,INV-1096,Wired Headphones,Audio,Gaya,Pooja Kumari,1,19806,0.06
+2026-04-19,INV-1097,Induction Cooktop,Home Appliances,Gaya,Pooja Kumari,1,17745,0.05
+2026-04-20,INV-1098,Galaxy A55,Mobiles,Patna,Pooja Kumari,4,14404,0.05
+2026-04-20,INV-1099,Keyboard Combo,Accessories,Muzaffarpur,Pooja Kumari,3,1202,0.03
+2026-04-20,INV-1100,Home Theatre 5.1,Audio,Bhagalpur,Mohd. Imran,5,4410,0.09
+2026-04-20,INV-1101,Dell Inspiron 15,Laptops,Gaya,Ravi Verma,1,69355,0.08
+2026-04-21,INV-1102,Dell Inspiron 15,Laptops,Muzaffarpur,Anita Singh,2,79410,0.05
+2026-04-21,INV-1103,LED TV 43in,Home Appliances,Gaya,Pooja Kumari,3,13448,0.03
+2026-04-21,INV-1104,Soundbar 2.1,Audio,Bhagalpur,Mohd. Imran,4,16793,0.04
+2026-04-21,INV-1105,iPhone 13,Mobiles,Patna,Pooja Kumari,1,61901,0.0
+2026-04-22,INV-1106,iPhone 13,Mobiles,Gaya,Ravi Verma,2,32093,0.01
+2026-04-22,INV-1107,Bluetooth Earbuds,Accessories,Gaya,Neha Sharma,11,1013,0.04
+2026-04-22,INV-1108,ASUS Vivobook 16,Laptops,Muzaffarpur,Anita Singh,2,84832,0.04
+2026-04-22,INV-1109,Dell Inspiron 15,Laptops,Bhagalpur,Mohd. Imran,2,55774,0.06
+2026-04-23,INV-1110,Induction Cooktop,Home Appliances,Gaya,Neha Sharma,3,30490,0.08
+2026-04-23,INV-1111,Redmi Note 13,Mobiles,Muzaffarpur,Mohd. Imran,4,63809,0.01
+2026-04-23,INV-1112,OnePlus Nord 4,Mobiles,Muzaffarpur,Neha Sharma,4,46789,0.0
+2026-04-23,INV-1113,Realme 12 Pro,Mobiles,Muzaffarpur,Anita Singh,1,27561,0.0
+2026-04-24,INV-1114,Dell Inspiron 15,Laptops,Patna,Pooja Kumari,2,63216,0.1
+2026-04-24,INV-1115,Induction Cooktop,Home Appliances,Bhagalpur,Ravi Verma,1,14604,0.03
+2026-04-24,INV-1116,Dell Inspiron 15,Laptops,Gaya,Pooja Kumari,2,68584,0.02
+2026-04-24,INV-1117,Ceiling Fan 1200mm,Home Appliances,Patna,Neha Sharma,1,46605,0.03
+2026-04-25,INV-1118,Oppo Reno 12,Mobiles,Muzaffarpur,Mohd. Imran,2,42965,0.07
+2026-04-25,INV-1119,Ceiling Fan 1200mm,Home Appliances,Patna,Ravi Verma,2,43327,0.02
+2026-04-25,INV-1120,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Neha Sharma,3,4383,0.08
+2026-04-25,INV-1121,Wired Headphones,Audio,Bhagalpur,Mohd. Imran,2,19243,0.07
+2026-04-25,INV-1122,Dell Inspiron 15,Laptops,Muzaffarpur,Mohd. Imran,1,103420,0.1
+2026-04-25,INV-1123,Oppo Reno 12,Mobiles,Muzaffarpur,Mohd. Imran,1,36837,0.02
+2026-04-26,INV-1124,ThinkPad E14,Laptops,Bhagalpur,Neha Sharma,2,40426,0.03
+2026-04-26,INV-1125,Bluetooth Speaker,Audio,Muzaffarpur,Sanjay Gupta,1,24487,0.05
+2026-04-26,INV-1126,MacBook Air M3,Laptops,Muzaffarpur,Ravi Verma,1,36792,0.01
+2026-04-26,INV-1127,Pixel 8a,Mobiles,Patna,Sanjay Gupta,2,52242,0.05
+2026-04-26,INV-1128,Lenovo IdeaPad 5,Laptops,Bhagalpur,Sanjay Gupta,2,58508,0.02
+2026-04-26,INV-1129,Power Bank 20000mAh,Accessories,Muzaffarpur,Sanjay Gupta,12,1706,0.04
+2026-04-27,INV-1130,HP Pavilion 15,Laptops,Patna,Pooja Kumari,2,37765,0.01
+2026-04-27,INV-1131,HDMI Cable 2m,Accessories,Muzaffarpur,Neha Sharma,12,271,0.02
+2026-04-27,INV-1132,MacBook Air M3,Laptops,Gaya,Pooja Kumari,2,76891,0.01
+2026-04-27,INV-1133,MacBook Air M3,Laptops,Gaya,Sanjay Gupta,2,54938,0.08
+2026-04-28,INV-1134,Pixel 8a,Mobiles,Patna,Anita Singh,1,59750,0.01
+2026-04-28,INV-1135,HDMI Cable 2m,Accessories,Muzaffarpur,Mohd. Imran,10,658,0.03
+2026-04-28,INV-1136,Dell Inspiron 15,Laptops,Muzaffarpur,Sanjay Gupta,1,59617,0.01
+2026-04-28,INV-1137,Power Bank 20000mAh,Accessories,Gaya,Neha Sharma,12,2770,0.02
+2026-04-29,INV-1138,Bluetooth Speaker,Audio,Gaya,Mohd. Imran,4,20993,0.04
+2026-04-29,INV-1139,HDMI Cable 2m,Accessories,Bhagalpur,Neha Sharma,4,972,0.05
+2026-04-29,INV-1140,Ceiling Fan 1200mm,Home Appliances,Patna,Neha Sharma,2,50353,0.1
+2026-04-29,INV-1141,Home Theatre 5.1,Audio,Muzaffarpur,Neha Sharma,5,13631,0.05
+2026-04-30,INV-1142,Bluetooth Earbuds,Accessories,Gaya,Sanjay Gupta,6,1797,0.02
+2026-04-30,INV-1143,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Neha Sharma,3,39982,0.08
+2026-04-30,INV-1144,Electric Kettle 1.5L,Home Appliances,Patna,Neha Sharma,2,54809,0.04
+2026-04-30,INV-1145,ASUS Vivobook 16,Laptops,Bhagalpur,Ravi Verma,2,63028,0.06
+2026-05-01,INV-1146,Realme 12 Pro,Mobiles,Patna,Sanjay Gupta,1,17162,0.02
+2026-05-01,INV-1147,Soundbar 2.1,Audio,Muzaffarpur,Anita Singh,3,22545,0.03
+2026-05-01,INV-1148,Soundbar 5.1,Audio,Bhagalpur,Pooja Kumari,5,16625,0.04
+2026-05-01,INV-1149,ThinkPad E14,Laptops,Patna,Pooja Kumari,1,95811,0.02
+2026-05-01,INV-1150,Redmi Note 13,Mobiles,Muzaffarpur,Pooja Kumari,2,65798,0.02
+2026-05-02,INV-1151,Lenovo IdeaPad 5,Laptops,Patna,Anita Singh,1,58485,0.05
+2026-05-02,INV-1152,Mixer Grinder 750W,Home Appliances,Bhagalpur,Pooja Kumari,1,50421,0.0
+2026-05-02,INV-1153,iPhone 13,Mobiles,Bhagalpur,Anita Singh,2,56924,0.0
+2026-05-02,INV-1154,Pixel 8a,Mobiles,Patna,Mohd. Imran,3,44654,0.03
+2026-05-02,INV-1155,Dell Inspiron 15,Laptops,Gaya,Mohd. Imran,1,73925,0.07
+2026-05-02,INV-1156,ASUS Vivobook 16,Laptops,Muzaffarpur,Anita Singh,2,66955,0.04
+2026-05-03,INV-1157,Induction Cooktop,Home Appliances,Patna,Mohd. Imran,1,18233,0.07
+2026-05-03,INV-1158,Redmi Note 13,Mobiles,Bhagalpur,Neha Sharma,2,37573,0.0
+2026-05-03,INV-1159,Induction Cooktop,Home Appliances,Bhagalpur,Neha Sharma,3,44180,0.01
+2026-05-03,INV-1160,Home Theatre 5.1,Audio,Gaya,Pooja Kumari,5,23344,0.03
+2026-05-03,INV-1161,Laptop Sleeve 15in,Accessories,Muzaffarpur,Sanjay Gupta,1,2547,0.03
+2026-05-03,INV-1162,Keyboard Combo,Accessories,Gaya,Sanjay Gupta,5,717,0.0
+2026-05-04,INV-1163,Redmi Note 13,Mobiles,Patna,Anita Singh,4,45378,0.06
+2026-05-04,INV-1164,LED TV 43in,Home Appliances,Patna,Pooja Kumari,2,51560,0.0
+2026-05-04,INV-1165,Electric Kettle 1.5L,Home Appliances,Patna,Ravi Verma,3,4359,0.0
+2026-05-04,INV-1166,Bluetooth Earbuds,Accessories,Patna,Ravi Verma,8,347,0.04
+2026-05-05,INV-1167,Vivo V40,Mobiles,Gaya,Sanjay Gupta,2,55008,0.07
+2026-05-05,INV-1168,65W GaN Charger,Accessories,Patna,Anita Singh,9,1112,0.04
+2026-05-05,INV-1169,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Mohd. Imran,2,116421,0.02
+2026-05-05,INV-1170,HP Pavilion 15,Laptops,Patna,Mohd. Imran,2,107497,0.06
+2026-05-06,INV-1171,Pixel 8a,Mobiles,Muzaffarpur,Pooja Kumari,3,36830,0.08
+2026-05-06,INV-1172,Realme 12 Pro,Mobiles,Patna,Sanjay Gupta,2,29256,0.07
+2026-05-06,INV-1173,Home Theatre 5.1,Audio,Muzaffarpur,Mohd. Imran,1,22843,0.09
+2026-05-06,INV-1174,Power Bank 20000mAh,Accessories,Patna,Sanjay Gupta,8,1942,0.02
+2026-05-07,INV-1175,ASUS Vivobook 16,Laptops,Muzaffarpur,Anita Singh,2,98195,0.07
+2026-05-07,INV-1176,USB-C Cable 1m,Accessories,Bhagalpur,Neha Sharma,2,1727,0.01
+2026-05-07,INV-1177,HDMI Cable 2m,Accessories,Gaya,Neha Sharma,3,1396,0.01
+2026-05-07,INV-1178,Wired Headphones,Audio,Gaya,Pooja Kumari,3,7079,0.01
+2026-05-08,INV-1179,HP Pavilion 15,Laptops,Gaya,Pooja Kumari,2,84033,0.02
+2026-05-08,INV-1180,Induction Cooktop,Home Appliances,Muzaffarpur,Mohd. Imran,2,10249,0.02
+2026-05-08,INV-1181,Laptop Sleeve 15in,Accessories,Gaya,Pooja Kumari,3,2265,0.05
+2026-05-08,INV-1182,iPhone 13,Mobiles,Bhagalpur,Ravi Verma,4,40835,0.01
+2026-05-09,INV-1183,HDMI Cable 2m,Accessories,Muzaffarpur,Ravi Verma,4,1391,0.03
+2026-05-09,INV-1184,Dell Inspiron 15,Laptops,Muzaffarpur,Sanjay Gupta,1,34417,0.08
+2026-05-09,INV-1185,iPhone 13,Mobiles,Patna,Ravi Verma,1,24967,0.01
+2026-05-09,INV-1186,OnePlus Nord 4,Mobiles,Patna,Neha Sharma,1,30197,0.0
+2026-05-09,INV-1187,Ceiling Fan 1200mm,Home Appliances,Patna,Anita Singh,3,17026,0.09
+2026-05-09,INV-1188,MacBook Air M3,Laptops,Bhagalpur,Neha Sharma,2,59977,0.04
+2026-05-09,INV-1189,OnePlus Nord 4,Mobiles,Muzaffarpur,Mohd. Imran,2,41537,0.06
+2026-05-10,INV-1190,LED TV 43in,Home Appliances,Gaya,Anita Singh,2,21922,0.06
+2026-05-10,INV-1191,Home Theatre 5.1,Audio,Bhagalpur,Pooja Kumari,4,16227,0.08
+2026-05-10,INV-1192,Realme 12 Pro,Mobiles,Gaya,Mohd. Imran,1,24700,0.0
+2026-05-10,INV-1193,Laptop Sleeve 15in,Accessories,Gaya,Pooja Kumari,7,1621,0.05
+2026-05-10,INV-1194,Mixer Grinder 750W,Home Appliances,Patna,Ravi Verma,3,18215,0.1
+2026-05-10,INV-1195,HP Pavilion 15,Laptops,Gaya,Pooja Kumari,2,45350,0.02
+2026-05-11,INV-1196,Bluetooth Speaker,Audio,Gaya,Pooja Kumari,2,9837,0.07
+2026-05-11,INV-1197,Soundbar 5.1,Audio,Patna,Ravi Verma,5,8353,0.01
+2026-05-11,INV-1198,Power Bank 20000mAh,Accessories,Muzaffarpur,Mohd. Imran,2,1584,0.0
+2026-05-11,INV-1199,OnePlus Nord 4,Mobiles,Muzaffarpur,Sanjay Gupta,1,11276,0.01
+2026-05-11,INV-1200,HDMI Cable 2m,Accessories,Patna,Mohd. Imran,8,2507,0.04
+2026-05-12,INV-1201,Electric Kettle 1.5L,Home Appliances,Muzaffarpur,Mohd. Imran,2,9618,0.09
+2026-05-12,INV-1202,Bluetooth Speaker,Audio,Bhagalpur,Pooja Kumari,5,15082,0.03
+2026-05-12,INV-1203,HDMI Cable 2m,Accessories,Muzaffarpur,Ravi Verma,10,2528,0.03
+2026-05-12,INV-1204,MacBook Air M3,Laptops,Bhagalpur,Neha Sharma,2,61475,0.1
+2026-05-13,INV-1205,Wired Headphones,Audio,Muzaffarpur,Anita Singh,2,19964,0.06
+2026-05-13,INV-1206,Laptop Sleeve 15in,Accessories,Patna,Mohd. Imran,1,391,0.01
+2026-05-13,INV-1207,Power Bank 20000mAh,Accessories,Muzaffarpur,Sanjay Gupta,3,309,0.03
+2026-05-13,INV-1208,Lenovo IdeaPad 5,Laptops,Bhagalpur,Ravi Verma,2,38090,0.07
+2026-05-14,INV-1209,Keyboard Combo,Accessories,Muzaffarpur,Pooja Kumari,1,2359,0.01
+2026-05-14,INV-1210,Soundbar 5.1,Audio,Bhagalpur,Neha Sharma,3,4908,0.04
+2026-05-14,INV-1211,Home Theatre 5.1,Audio,Patna,Sanjay Gupta,5,11323,0.03
+2026-05-14,INV-1212,HDMI Cable 2m,Accessories,Gaya,Neha Sharma,6,502,0.01
+2026-05-14,INV-1213,Oppo Reno 12,Mobiles,Gaya,Pooja Kumari,2,55553,0.02
+2026-05-15,INV-1214,USB-C Cable 1m,Accessories,Gaya,Anita Singh,1,2597,0.01
+2026-05-15,INV-1215,Bluetooth Earbuds,Accessories,Muzaffarpur,Pooja Kumari,12,2049,0.04
+2026-05-15,INV-1216,Mixer Grinder 750W,Home Appliances,Patna,Pooja Kumari,2,4552,0.06
+2026-05-15,INV-1217,Vivo V40,Mobiles,Patna,Mohd. Imran,3,20327,0.04
+2026-05-16,INV-1218,65W GaN Charger,Accessories,Gaya,Neha Sharma,4,699,0.01
+2026-05-16,INV-1219,HDMI Cable 2m,Accessories,Bhagalpur,Sanjay Gupta,5,2718,0.0
+2026-05-16,INV-1220,Party Speaker,Audio,Patna,Neha Sharma,4,5459,0.07
+2026-05-16,INV-1221,Bluetooth Speaker,Audio,Muzaffarpur,Mohd. Imran,2,22858,0.0
+2026-05-16,INV-1222,Induction Cooktop,Home Appliances,Muzaffarpur,Sanjay Gupta,2,28015,0.04
+2026-05-16,INV-1223,LED TV 43in,Home Appliances,Bhagalpur,Anita Singh,1,34952,0.09
+2026-05-17,INV-1224,Party Speaker,Audio,Gaya,Neha Sharma,5,10456,0.07
+2026-05-17,INV-1225,Soundbar 5.1,Audio,Gaya,Neha Sharma,1,12330,0.02
+2026-05-17,INV-1226,Pixel 8a,Mobiles,Muzaffarpur,Pooja Kumari,4,29388,0.03
+2026-05-17,INV-1227,Wireless Mouse,Accessories,Muzaffarpur,Neha Sharma,2,1445,0.04
+2026-05-17,INV-1228,Mixer Grinder 750W,Home Appliances,Bhagalpur,Sanjay Gupta,2,5681,0.03
+2026-05-17,INV-1229,OnePlus Nord 4,Mobiles,Muzaffarpur,Ravi Verma,3,44555,0.0
+2026-05-18,INV-1230,ASUS Vivobook 16,Laptops,Muzaffarpur,Anita Singh,2,115347,0.09
+2026-05-18,INV-1231,Redmi Note 13,Mobiles,Patna,Ravi Verma,4,24862,0.01
+2026-05-18,INV-1232,Dell Inspiron 15,Laptops,Gaya,Neha Sharma,1,77908,0.05
+2026-05-18,INV-1233,Party Speaker,Audio,Muzaffarpur,Neha Sharma,4,4373,0.05
+2026-05-19,INV-1234,ThinkPad E14,Laptops,Muzaffarpur,Ravi Verma,2,77525,0.01
+2026-05-19,INV-1235,Power Bank 20000mAh,Accessories,Bhagalpur,Sanjay Gupta,3,537,0.01
+2026-05-19,INV-1236,Party Speaker,Audio,Bhagalpur,Anita Singh,2,21274,0.08
+2026-05-19,INV-1237,Mixer Grinder 750W,Home Appliances,Gaya,Anita Singh,2,41312,0.08
+2026-05-19,INV-1238,Keyboard Combo,Accessories,Bhagalpur,Anita Singh,3,2470,0.05
+2026-05-20,INV-1239,Vivo V40,Mobiles,Patna,Ravi Verma,2,23804,0.01
+2026-05-20,INV-1240,Vivo V40,Mobiles,Muzaffarpur,Anita Singh,2,24671,0.07
+2026-05-20,INV-1241,Realme 12 Pro,Mobiles,Bhagalpur,Anita Singh,4,52265,0.04
+2026-05-20,INV-1242,Keyboard Combo,Accessories,Patna,Mohd. Imran,2,786,0.04
+2026-05-21,INV-1243,Electric Kettle 1.5L,Home Appliances,Muzaffarpur,Neha Sharma,2,38459,0.0
+2026-05-21,INV-1244,Power Bank 20000mAh,Accessories,Patna,Mohd. Imran,8,304,0.02
+2026-05-21,INV-1245,MacBook Air M3,Laptops,Muzaffarpur,Pooja Kumari,2,100386,0.01
+2026-05-21,INV-1246,Home Theatre 5.1,Audio,Muzaffarpur,Neha Sharma,5,21371,0.05
+2026-05-22,INV-1247,Bluetooth Speaker,Audio,Gaya,Neha Sharma,2,4432,0.01
+2026-05-22,INV-1248,Bluetooth Speaker,Audio,Bhagalpur,Neha Sharma,1,12191,0.09
+2026-05-22,INV-1249,LED TV 43in,Home Appliances,Gaya,Ravi Verma,3,18080,0.07
+2026-05-22,INV-1250,Redmi Note 13,Mobiles,Muzaffarpur,Mohd. Imran,1,10010,0.02
+2026-05-23,INV-1251,Mixer Grinder 750W,Home Appliances,Gaya,Neha Sharma,1,54154,0.05
+2026-05-23,INV-1252,ThinkPad E14,Laptops,Gaya,Sanjay Gupta,1,61147,0.04
+2026-05-23,INV-1253,MacBook Air M3,Laptops,Patna,Neha Sharma,1,107048,0.09
+2026-05-23,INV-1254,Electric Kettle 1.5L,Home Appliances,Patna,Ravi Verma,2,16974,0.06
+2026-05-23,INV-1255,Soundbar 5.1,Audio,Bhagalpur,Pooja Kumari,2,4100,0.09
+2026-05-23,INV-1256,HP Pavilion 15,Laptops,Patna,Mohd. Imran,2,76883,0.03
+2026-05-24,INV-1257,Keyboard Combo,Accessories,Patna,Pooja Kumari,1,1711,0.04
+2026-05-24,INV-1258,MacBook Air M3,Laptops,Bhagalpur,Pooja Kumari,2,34264,0.04
+2026-05-24,INV-1259,Laptop Sleeve 15in,Accessories,Gaya,Mohd. Imran,4,1165,0.0
+2026-05-24,INV-1260,Lenovo IdeaPad 5,Laptops,Patna,Sanjay Gupta,2,49449,0.06
+2026-05-24,INV-1261,Mixer Grinder 750W,Home Appliances,Muzaffarpur,Pooja Kumari,1,53717,0.0
+2026-05-24,INV-1262,Air Cooler 90L,Home Appliances,Patna,Ravi Verma,1,29252,0.02
+2026-05-24,INV-1263,Pixel 8a,Mobiles,Bhagalpur,Sanjay Gupta,1,26806,0.05
+2026-05-25,INV-1264,Party Speaker,Audio,Gaya,Pooja Kumari,5,16571,0.03
+2026-05-25,INV-1265,Party Speaker,Audio,Gaya,Anita Singh,1,8997,0.02
+2026-05-25,INV-1266,Electric Kettle 1.5L,Home Appliances,Bhagalpur,Sanjay Gupta,1,10071,0.08
+2026-05-25,INV-1267,Bluetooth Earbuds,Accessories,Patna,Anita Singh,4,2410,0.01
+2026-05-25,INV-1268,Electric Kettle 1.5L,Home Appliances,Bhagalpur,Neha Sharma,3,12016,0.03
+2026-05-26,INV-1269,Party Speaker,Audio,Patna,Anita Singh,4,22500,0.05
+2026-05-26,INV-1270,Soundbar 2.1,Audio,Bhagalpur,Sanjay Gupta,3,12687,0.09
+2026-05-26,INV-1271,LED TV 43in,Home Appliances,Gaya,Pooja Kumari,3,47452,0.01
+2026-05-26,INV-1272,Lenovo IdeaPad 5,Laptops,Patna,Sanjay Gupta,2,51432,0.03
+2026-05-27,INV-1273,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Anita Singh,2,92737,0.01
+2026-05-27,INV-1274,ASUS Vivobook 16,Laptops,Patna,Ravi Verma,2,99145,0.05
+2026-05-27,INV-1275,Wired Headphones,Audio,Muzaffarpur,Sanjay Gupta,4,20428,0.0
+2026-05-27,INV-1276,Lenovo IdeaPad 5,Laptops,Patna,Anita Singh,2,86588,0.02
+2026-05-28,INV-1277,Galaxy A55,Mobiles,Bhagalpur,Ravi Verma,1,54555,0.02
+2026-05-28,INV-1278,Mixer Grinder 750W,Home Appliances,Patna,Anita Singh,2,9574,0.06
+2026-05-28,INV-1279,Wired Headphones,Audio,Bhagalpur,Mohd. Imran,2,4360,0.06
+2026-05-28,INV-1280,OnePlus Nord 4,Mobiles,Gaya,Sanjay Gupta,4,50183,0.03
+2026-05-28,INV-1281,Mixer Grinder 750W,Home Appliances,Gaya,Neha Sharma,2,27316,0.01
+2026-05-29,INV-1282,Lenovo IdeaPad 5,Laptops,Bhagalpur,Mohd. Imran,1,83972,0.02
+2026-05-29,INV-1283,Party Speaker,Audio,Bhagalpur,Neha Sharma,1,15333,0.08
+2026-05-29,INV-1284,Lenovo IdeaPad 5,Laptops,Gaya,Sanjay Gupta,2,112490,0.03
+2026-05-29,INV-1285,HP Pavilion 15,Laptops,Patna,Neha Sharma,2,74047,0.04
+2026-05-29,INV-1286,ThinkPad E14,Laptops,Muzaffarpur,Ravi Verma,1,74557,0.01
+2026-05-30,INV-1287,Dell Inspiron 15,Laptops,Gaya,Anita Singh,2,39154,0.03
+2026-05-30,INV-1288,Mixer Grinder 750W,Home Appliances,Patna,Neha Sharma,3,30039,0.05
+2026-05-30,INV-1289,HDMI Cable 2m,Accessories,Bhagalpur,Anita Singh,11,2108,0.03
+2026-05-30,INV-1290,Keyboard Combo,Accessories,Gaya,Ravi Verma,6,1210,0.02
+2026-05-30,INV-1291,Induction Cooktop,Home Appliances,Bhagalpur,Ravi Verma,3,47230,0.05
+2026-05-30,INV-1292,Oppo Reno 12,Mobiles,Muzaffarpur,Mohd. Imran,2,25064,0.05
+2026-05-31,INV-1293,Ceiling Fan 1200mm,Home Appliances,Patna,Mohd. Imran,1,34673,0.1
+2026-05-31,INV-1294,Vivo V40,Mobiles,Gaya,Neha Sharma,2,15536,0.03
+2026-05-31,INV-1295,Wired Headphones,Audio,Gaya,Neha Sharma,5,17833,0.02
+2026-05-31,INV-1296,Keyboard Combo,Accessories,Gaya,Sanjay Gupta,11,1548,0.04
+2026-05-31,INV-1297,MacBook Air M3,Laptops,Bhagalpur,Mohd. Imran,2,53011,0.05
+2026-05-31,INV-1298,Bluetooth Speaker,Audio,Bhagalpur,Ravi Verma,4,10772,0.04
+2026-06-01,INV-1299,LED TV 43in,Home Appliances,Gaya,Neha Sharma,1,50159,0.03
+2026-06-01,INV-1300,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Ravi Verma,1,110315,0.03
+2026-06-01,INV-1301,Ceiling Fan 1200mm,Home Appliances,Gaya,Pooja Kumari,2,30989,0.04
+2026-06-01,INV-1302,ThinkPad E14,Laptops,Bhagalpur,Mohd. Imran,1,81578,0.07
+2026-06-02,INV-1303,Vivo V40,Mobiles,Muzaffarpur,Neha Sharma,1,45452,0.05
+2026-06-02,INV-1304,Air Cooler 90L,Home Appliances,Muzaffarpur,Neha Sharma,2,10144,0.0
+2026-06-02,INV-1305,Electric Kettle 1.5L,Home Appliances,Patna,Neha Sharma,3,39847,0.06
+2026-06-02,INV-1306,Mixer Grinder 750W,Home Appliances,Patna,Sanjay Gupta,2,9795,0.04
+2026-06-03,INV-1307,ThinkPad E14,Laptops,Gaya,Ravi Verma,2,65235,0.1
+2026-06-03,INV-1308,Realme 12 Pro,Mobiles,Bhagalpur,Ravi Verma,3,12266,0.05
+2026-06-03,INV-1309,OnePlus Nord 4,Mobiles,Gaya,Ravi Verma,3,23291,0.08
+2026-06-03,INV-1310,Mixer Grinder 750W,Home Appliances,Patna,Sanjay Gupta,2,3497,0.1
+2026-06-04,INV-1311,LED TV 43in,Home Appliances,Muzaffarpur,Sanjay Gupta,1,34336,0.03
+2026-06-04,INV-1312,Induction Cooktop,Home Appliances,Muzaffarpur,Sanjay Gupta,3,50975,0.03
+2026-06-04,INV-1313,Ceiling Fan 1200mm,Home Appliances,Gaya,Sanjay Gupta,2,28539,0.02
+2026-06-04,INV-1314,Wireless Mouse,Accessories,Muzaffarpur,Anita Singh,6,2231,0.03
+2026-06-04,INV-1315,Ceiling Fan 1200mm,Home Appliances,Bhagalpur,Sanjay Gupta,1,41553,0.07
+2026-06-05,INV-1316,Power Bank 20000mAh,Accessories,Gaya,Anita Singh,1,1970,0.03
+2026-06-05,INV-1317,ASUS Vivobook 16,Laptops,Bhagalpur,Ravi Verma,2,57457,0.09
+2026-06-05,INV-1318,Induction Cooktop,Home Appliances,Gaya,Neha Sharma,2,47210,0.03
+2026-06-05,INV-1319,LED TV 43in,Home Appliances,Muzaffarpur,Neha Sharma,1,46339,0.07
+2026-06-06,INV-1320,Realme 12 Pro,Mobiles,Muzaffarpur,Pooja Kumari,2,67879,0.03
+2026-06-06,INV-1321,Redmi Note 13,Mobiles,Gaya,Sanjay Gupta,2,31473,0.06
+2026-06-06,INV-1322,Pixel 8a,Mobiles,Patna,Pooja Kumari,3,37234,0.01
+2026-06-06,INV-1323,Soundbar 2.1,Audio,Muzaffarpur,Neha Sharma,5,22098,0.0
+2026-06-06,INV-1324,Bluetooth Speaker,Audio,Bhagalpur,Ravi Verma,2,3569,0.04
+2026-06-06,INV-1325,Dell Inspiron 15,Laptops,Gaya,Pooja Kumari,1,48429,0.04
+2026-06-07,INV-1326,Bluetooth Speaker,Audio,Gaya,Mohd. Imran,3,1890,0.02
+2026-06-07,INV-1327,Air Cooler 90L,Home Appliances,Patna,Neha Sharma,2,10779,0.0
+2026-06-07,INV-1328,Home Theatre 5.1,Audio,Muzaffarpur,Neha Sharma,1,11450,0.03
+2026-06-07,INV-1329,Pixel 8a,Mobiles,Muzaffarpur,Ravi Verma,1,47910,0.03
+2026-06-07,INV-1330,Galaxy A55,Mobiles,Muzaffarpur,Mohd. Imran,2,37431,0.03
+2026-06-07,INV-1331,Power Bank 20000mAh,Accessories,Patna,Ravi Verma,6,1119,0.01
+2026-06-08,INV-1332,iPhone 13,Mobiles,Muzaffarpur,Mohd. Imran,2,19664,0.07
+2026-06-08,INV-1333,Bluetooth Earbuds,Accessories,Patna,Anita Singh,12,1286,0.04
+2026-06-08,INV-1334,Keyboard Combo,Accessories,Gaya,Sanjay Gupta,3,1876,0.05
+2026-06-08,INV-1335,Power Bank 20000mAh,Accessories,Bhagalpur,Ravi Verma,5,275,0.02
+2026-06-09,INV-1336,MacBook Air M3,Laptops,Muzaffarpur,Mohd. Imran,1,70892,0.07
+2026-06-09,INV-1337,Induction Cooktop,Home Appliances,Patna,Ravi Verma,1,46824,0.08
+2026-06-09,INV-1338,Bluetooth Speaker,Audio,Patna,Anita Singh,4,19270,0.03
+2026-06-09,INV-1339,Air Cooler 90L,Home Appliances,Bhagalpur,Pooja Kumari,3,35089,0.01
+2026-06-10,INV-1340,Ceiling Fan 1200mm,Home Appliances,Patna,Anita Singh,2,18403,0.0
+2026-06-10,INV-1341,Wireless Mouse,Accessories,Muzaffarpur,Anita Singh,5,308,0.05
+2026-06-10,INV-1342,Pixel 8a,Mobiles,Bhagalpur,Sanjay Gupta,1,41172,0.0
+2026-06-10,INV-1343,Ceiling Fan 1200mm,Home Appliances,Gaya,Pooja Kumari,3,24808,0.02
+2026-06-11,INV-1344,Wireless Mouse,Accessories,Patna,Neha Sharma,7,2756,0.03
+2026-06-11,INV-1345,Induction Cooktop,Home Appliances,Patna,Pooja Kumari,3,24338,0.06
+2026-06-11,INV-1346,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Sanjay Gupta,3,47505,0.07
+2026-06-11,INV-1347,Mixer Grinder 750W,Home Appliances,Muzaffarpur,Mohd. Imran,2,17972,0.08
+2026-06-12,INV-1348,Bluetooth Speaker,Audio,Muzaffarpur,Sanjay Gupta,1,24727,0.08
+2026-06-12,INV-1349,Soundbar 5.1,Audio,Gaya,Ravi Verma,2,10382,0.02
+2026-06-12,INV-1350,iPhone 13,Mobiles,Muzaffarpur,Anita Singh,1,67824,0.07
+2026-06-12,INV-1351,iPhone 13,Mobiles,Muzaffarpur,Anita Singh,4,9640,0.06
+2026-06-12,INV-1352,Laptop Sleeve 15in,Accessories,Bhagalpur,Anita Singh,12,1754,0.02
+2026-06-13,INV-1353,ThinkPad E14,Laptops,Bhagalpur,Ravi Verma,1,57443,0.06
+2026-06-13,INV-1354,USB-C Cable 1m,Accessories,Bhagalpur,Pooja Kumari,6,1224,0.03
+2026-06-13,INV-1355,ASUS Vivobook 16,Laptops,Bhagalpur,Ravi Verma,2,57867,0.04
+2026-06-13,INV-1356,Keyboard Combo,Accessories,Gaya,Mohd. Imran,7,2719,0.03
+2026-06-13,INV-1357,HP Pavilion 15,Laptops,Patna,Pooja Kumari,1,84021,0.01
+2026-06-13,INV-1358,iPhone 13,Mobiles,Gaya,Pooja Kumari,2,62166,0.03
+2026-06-14,INV-1359,Wired Headphones,Audio,Patna,Pooja Kumari,4,7421,0.02
+2026-06-14,INV-1360,ThinkPad E14,Laptops,Gaya,Ravi Verma,1,88754,0.08
+2026-06-14,INV-1361,Dell Inspiron 15,Laptops,Bhagalpur,Neha Sharma,2,39076,0.01
+2026-06-14,INV-1362,iPhone 13,Mobiles,Patna,Sanjay Gupta,1,58912,0.05
+2026-06-14,INV-1363,Electric Kettle 1.5L,Home Appliances,Gaya,Pooja Kumari,1,42708,0.09
+2026-06-14,INV-1364,LED TV 43in,Home Appliances,Patna,Pooja Kumari,2,32703,0.08
+2026-06-15,INV-1365,Lenovo IdeaPad 5,Laptops,Gaya,Mohd. Imran,2,58317,0.0
+2026-06-15,INV-1366,Bluetooth Earbuds,Accessories,Gaya,Ravi Verma,3,2725,0.04
+2026-06-15,INV-1367,Induction Cooktop,Home Appliances,Muzaffarpur,Ravi Verma,2,24582,0.01
+2026-06-15,INV-1368,MacBook Air M3,Laptops,Muzaffarpur,Ravi Verma,2,50045,0.05
+2026-06-16,INV-1369,Pixel 8a,Mobiles,Bhagalpur,Neha Sharma,2,53804,0.04
+2026-06-16,INV-1370,Laptop Sleeve 15in,Accessories,Gaya,Mohd. Imran,12,932,0.05
+2026-06-16,INV-1371,Mixer Grinder 750W,Home Appliances,Bhagalpur,Anita Singh,1,37935,0.06
+2026-06-16,INV-1372,Party Speaker,Audio,Patna,Mohd. Imran,5,11668,0.09
+2026-06-17,INV-1373,Air Cooler 90L,Home Appliances,Gaya,Ravi Verma,1,49275,0.05
+2026-06-17,INV-1374,Pixel 8a,Mobiles,Muzaffarpur,Pooja Kumari,1,42707,0.04
+2026-06-17,INV-1375,HP Pavilion 15,Laptops,Muzaffarpur,Sanjay Gupta,1,71519,0.01
+2026-06-17,INV-1376,Pixel 8a,Mobiles,Muzaffarpur,Ravi Verma,4,26581,0.01
+2026-06-18,INV-1377,iPhone 13,Mobiles,Bhagalpur,Ravi Verma,2,30053,0.0
+2026-06-18,INV-1378,Bluetooth Speaker,Audio,Bhagalpur,Mohd. Imran,3,14105,0.01
+2026-06-18,INV-1379,iPhone 13,Mobiles,Gaya,Sanjay Gupta,1,24794,0.04
+2026-06-18,INV-1380,Galaxy A55,Mobiles,Patna,Anita Singh,3,15418,0.07
+2026-06-19,INV-1381,LED TV 43in,Home Appliances,Bhagalpur,Ravi Verma,2,31404,0.08
+2026-06-19,INV-1382,MacBook Air M3,Laptops,Bhagalpur,Pooja Kumari,1,72685,0.01
+2026-06-19,INV-1383,LED TV 43in,Home Appliances,Muzaffarpur,Anita Singh,2,16008,0.07
+2026-06-19,INV-1384,Soundbar 5.1,Audio,Gaya,Neha Sharma,1,1298,0.03
+2026-06-20,INV-1385,iPhone 13,Mobiles,Muzaffarpur,Ravi Verma,1,10810,0.03
+2026-06-20,INV-1386,iPhone 13,Mobiles,Bhagalpur,Neha Sharma,1,67506,0.03
+2026-06-20,INV-1387,OnePlus Nord 4,Mobiles,Patna,Anita Singh,2,53588,0.07
+2026-06-20,INV-1388,Galaxy A55,Mobiles,Muzaffarpur,Mohd. Imran,2,46462,0.05
+2026-06-20,INV-1389,HDMI Cable 2m,Accessories,Patna,Anita Singh,2,353,0.02
+2026-06-20,INV-1390,HP Pavilion 15,Laptops,Bhagalpur,Anita Singh,1,98516,0.09
+2026-06-21,INV-1391,Party Speaker,Audio,Patna,Ravi Verma,2,11585,0.09
+2026-06-21,INV-1392,Power Bank 20000mAh,Accessories,Bhagalpur,Pooja Kumari,1,1744,0.02
+2026-06-21,INV-1393,Bluetooth Speaker,Audio,Muzaffarpur,Mohd. Imran,1,2461,0.09
+2026-06-21,INV-1394,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Anita Singh,3,51682,0.07
+2026-06-21,INV-1395,Soundbar 5.1,Audio,Muzaffarpur,Ravi Verma,4,2401,0.09
+2026-06-21,INV-1396,Electric Kettle 1.5L,Home Appliances,Gaya,Neha Sharma,1,44987,0.03
+2026-06-22,INV-1397,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Anita Singh,2,11348,0.08
+2026-06-22,INV-1398,OnePlus Nord 4,Mobiles,Gaya,Ravi Verma,2,63836,0.05
+2026-06-22,INV-1399,Ceiling Fan 1200mm,Home Appliances,Gaya,Anita Singh,1,46851,0.03
+2026-06-22,INV-1400,Soundbar 2.1,Audio,Patna,Sanjay Gupta,2,19145,0.03
+2026-06-23,INV-1401,Ceiling Fan 1200mm,Home Appliances,Gaya,Neha Sharma,2,22608,0.01
+2026-06-23,INV-1402,USB-C Cable 1m,Accessories,Patna,Ravi Verma,6,1926,0.04
+2026-06-23,INV-1403,HP Pavilion 15,Laptops,Gaya,Mohd. Imran,1,73963,0.09
+2026-06-23,INV-1404,Oppo Reno 12,Mobiles,Muzaffarpur,Pooja Kumari,3,29654,0.06
+2026-06-24,INV-1405,Lenovo IdeaPad 5,Laptops,Gaya,Neha Sharma,2,62302,0.02
+2026-06-24,INV-1406,Bluetooth Speaker,Audio,Gaya,Ravi Verma,2,21223,0.08
+2026-06-24,INV-1407,LED TV 43in,Home Appliances,Muzaffarpur,Pooja Kumari,2,29323,0.08
+2026-06-24,INV-1408,Vivo V40,Mobiles,Bhagalpur,Neha Sharma,2,23041,0.05
+2026-06-25,INV-1409,Party Speaker,Audio,Muzaffarpur,Neha Sharma,3,4537,0.06
+2026-06-25,INV-1410,Bluetooth Speaker,Audio,Patna,Ravi Verma,5,11846,0.04
+2026-06-25,INV-1411,Oppo Reno 12,Mobiles,Muzaffarpur,Mohd. Imran,1,11007,0.05
+2026-06-25,INV-1412,Oppo Reno 12,Mobiles,Bhagalpur,Sanjay Gupta,1,32698,0.06
+2026-06-26,INV-1413,Galaxy A55,Mobiles,Patna,Sanjay Gupta,2,16622,0.04
+2026-06-26,INV-1414,ASUS Vivobook 16,Laptops,Muzaffarpur,Anita Singh,2,46716,0.03
+2026-06-26,INV-1415,Keyboard Combo,Accessories,Muzaffarpur,Sanjay Gupta,3,1562,0.03
+2026-06-26,INV-1416,Oppo Reno 12,Mobiles,Patna,Mohd. Imran,1,15543,0.04
+2026-06-27,INV-1417,Keyboard Combo,Accessories,Muzaffarpur,Neha Sharma,10,1866,0.05
+2026-06-27,INV-1418,Air Cooler 90L,Home Appliances,Gaya,Ravi Verma,3,28252,0.02
+2026-06-27,INV-1419,Lenovo IdeaPad 5,Laptops,Bhagalpur,Pooja Kumari,2,47117,0.06
+2026-06-27,INV-1420,Oppo Reno 12,Mobiles,Patna,Neha Sharma,4,41043,0.05
+2026-06-27,INV-1421,Party Speaker,Audio,Muzaffarpur,Mohd. Imran,4,9421,0.06
+2026-06-27,INV-1422,Realme 12 Pro,Mobiles,Gaya,Anita Singh,1,57806,0.02
+2026-06-27,INV-1423,MacBook Air M3,Laptops,Bhagalpur,Ravi Verma,1,41550,0.01
+2026-06-28,INV-1424,ASUS Vivobook 16,Laptops,Muzaffarpur,Anita Singh,1,47023,0.07
+2026-06-28,INV-1425,USB-C Cable 1m,Accessories,Muzaffarpur,Pooja Kumari,7,2499,0.01
+2026-06-28,INV-1426,LED TV 43in,Home Appliances,Patna,Anita Singh,3,3877,0.07
+2026-06-28,INV-1427,Mixer Grinder 750W,Home Appliances,Gaya,Pooja Kumari,2,13741,0.03
+2026-06-28,INV-1428,Wireless Mouse,Accessories,Muzaffarpur,Ravi Verma,2,242,0.01
+2026-06-28,INV-1429,LED TV 43in,Home Appliances,Patna,Pooja Kumari,2,41976,0.02
+2026-06-28,INV-1430,HP Pavilion 15,Laptops,Patna,Ravi Verma,1,116082,0.01
+2026-06-29,INV-1431,Party Speaker,Audio,Gaya,Anita Singh,2,7910,0.0
+2026-06-29,INV-1432,ASUS Vivobook 16,Laptops,Gaya,Anita Singh,1,42123,0.08
+2026-06-29,INV-1433,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Neha Sharma,2,33372,0.03
+2026-06-29,INV-1434,USB-C Cable 1m,Accessories,Muzaffarpur,Pooja Kumari,5,671,0.01
+2026-06-30,INV-1435,Soundbar 2.1,Audio,Gaya,Mohd. Imran,3,15357,0.07
+2026-06-30,INV-1436,Galaxy A55,Mobiles,Muzaffarpur,Ravi Verma,2,12852,0.04
+2026-06-30,INV-1437,OnePlus Nord 4,Mobiles,Gaya,Anita Singh,1,11242,0.02
+2026-06-30,INV-1438,Party Speaker,Audio,Bhagalpur,Mohd. Imran,2,23885,0.05
+2026-07-01,INV-1439,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Ravi Verma,2,14468,0.02
+2026-07-01,INV-1440,Lenovo IdeaPad 5,Laptops,Gaya,Neha Sharma,1,62277,0.02
+2026-07-01,INV-1441,HDMI Cable 2m,Accessories,Muzaffarpur,Neha Sharma,9,1140,0.03
+2026-07-01,INV-1442,iPhone 13,Mobiles,Bhagalpur,Sanjay Gupta,4,22174,0.0
+2026-07-02,INV-1443,65W GaN Charger,Accessories,Gaya,Neha Sharma,3,1805,0.0
+2026-07-02,INV-1444,Laptop Sleeve 15in,Accessories,Bhagalpur,Pooja Kumari,12,243,0.02
+2026-07-02,INV-1445,Wired Headphones,Audio,Gaya,Ravi Verma,3,5822,0.03
+2026-07-02,INV-1446,LED TV 43in,Home Appliances,Muzaffarpur,Pooja Kumari,2,28483,0.0
+2026-07-03,INV-1447,Dell Inspiron 15,Laptops,Gaya,Pooja Kumari,1,64359,0.09
+2026-07-03,INV-1448,Galaxy A55,Mobiles,Bhagalpur,Anita Singh,2,33053,0.06
+2026-07-03,INV-1449,Redmi Note 13,Mobiles,Muzaffarpur,Ravi Verma,2,38630,0.07
+2026-07-03,INV-1450,Soundbar 2.1,Audio,Bhagalpur,Mohd. Imran,4,23947,0.05
+2026-07-04,INV-1451,65W GaN Charger,Accessories,Gaya,Anita Singh,6,1896,0.02
+2026-07-04,INV-1452,Home Theatre 5.1,Audio,Bhagalpur,Mohd. Imran,3,16966,0.05
+2026-07-04,INV-1453,LED TV 43in,Home Appliances,Muzaffarpur,Pooja Kumari,1,2102,0.05
+2026-07-04,INV-1454,LED TV 43in,Home Appliances,Gaya,Pooja Kumari,2,7292,0.04
+2026-07-04,INV-1455,Induction Cooktop,Home Appliances,Patna,Ravi Verma,1,37210,0.04
+2026-07-04,INV-1456,HDMI Cable 2m,Accessories,Patna,Anita Singh,1,472,0.0
+2026-07-04,INV-1457,iPhone 13,Mobiles,Muzaffarpur,Mohd. Imran,2,55771,0.08
+2026-07-05,INV-1458,Pixel 8a,Mobiles,Gaya,Sanjay Gupta,1,22320,0.06
+2026-07-05,INV-1459,Galaxy A55,Mobiles,Bhagalpur,Neha Sharma,3,49307,0.06
+2026-07-05,INV-1460,Dell Inspiron 15,Laptops,Muzaffarpur,Neha Sharma,2,64243,0.03
+2026-07-05,INV-1461,Wireless Mouse,Accessories,Bhagalpur,Ravi Verma,9,2942,0.02
+2026-07-05,INV-1462,Bluetooth Speaker,Audio,Gaya,Mohd. Imran,4,17884,0.02
+2026-07-05,INV-1463,Dell Inspiron 15,Laptops,Muzaffarpur,Neha Sharma,2,83680,0.01
+2026-07-06,INV-1464,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Ravi Verma,3,38221,0.09
+2026-07-06,INV-1465,Induction Cooktop,Home Appliances,Muzaffarpur,Neha Sharma,3,46237,0.01
+2026-07-06,INV-1466,Pixel 8a,Mobiles,Patna,Anita Singh,2,34046,0.03
+2026-07-06,INV-1467,Air Cooler 90L,Home Appliances,Patna,Mohd. Imran,1,11637,0.06
+2026-07-07,INV-1468,Bluetooth Speaker,Audio,Patna,Sanjay Gupta,5,6301,0.02
+2026-07-07,INV-1469,ThinkPad E14,Laptops,Muzaffarpur,Pooja Kumari,2,92151,0.02
+2026-07-07,INV-1470,USB-C Cable 1m,Accessories,Muzaffarpur,Pooja Kumari,8,1392,0.02
+2026-07-07,INV-1471,Home Theatre 5.1,Audio,Muzaffarpur,Pooja Kumari,5,17875,0.04
+2026-07-08,INV-1472,ThinkPad E14,Laptops,Gaya,Sanjay Gupta,2,47508,0.03
+2026-07-08,INV-1473,Oppo Reno 12,Mobiles,Bhagalpur,Mohd. Imran,4,17435,0.04
+2026-07-08,INV-1474,HDMI Cable 2m,Accessories,Muzaffarpur,Pooja Kumari,1,2858,0.05
+2026-07-08,INV-1475,USB-C Cable 1m,Accessories,Muzaffarpur,Mohd. Imran,12,2495,0.0
+2026-07-09,INV-1476,Pixel 8a,Mobiles,Muzaffarpur,Sanjay Gupta,3,31743,0.06
+2026-07-09,INV-1477,Wireless Mouse,Accessories,Gaya,Sanjay Gupta,7,2941,0.02
+2026-07-09,INV-1478,Wireless Mouse,Accessories,Patna,Sanjay Gupta,5,1740,0.04
+2026-07-09,INV-1479,Soundbar 2.1,Audio,Bhagalpur,Mohd. Imran,3,8093,0.02
+2026-07-09,INV-1480,Oppo Reno 12,Mobiles,Gaya,Mohd. Imran,3,33205,0.05
+2026-07-10,INV-1481,Party Speaker,Audio,Bhagalpur,Sanjay Gupta,3,20503,0.01
+2026-07-10,INV-1482,Induction Cooktop,Home Appliances,Bhagalpur,Pooja Kumari,2,19169,0.02
+2026-07-10,INV-1483,Galaxy A55,Mobiles,Patna,Mohd. Imran,4,13979,0.03
+2026-07-10,INV-1484,LED TV 43in,Home Appliances,Patna,Mohd. Imran,1,22513,0.01
+2026-07-11,INV-1485,Pixel 8a,Mobiles,Gaya,Sanjay Gupta,1,46493,0.01
+2026-07-11,INV-1486,ASUS Vivobook 16,Laptops,Patna,Sanjay Gupta,2,114429,0.04
+2026-07-11,INV-1487,Induction Cooktop,Home Appliances,Gaya,Ravi Verma,1,47860,0.03
+2026-07-11,INV-1488,Galaxy A55,Mobiles,Gaya,Anita Singh,2,29508,0.07
+2026-07-11,INV-1489,Laptop Sleeve 15in,Accessories,Gaya,Ravi Verma,4,1021,0.02
+2026-07-11,INV-1490,Power Bank 20000mAh,Accessories,Bhagalpur,Anita Singh,12,2804,0.02
+2026-07-11,INV-1491,USB-C Cable 1m,Accessories,Patna,Mohd. Imran,9,2544,0.0
+2026-07-12,INV-1492,Redmi Note 13,Mobiles,Bhagalpur,Ravi Verma,1,11347,0.05
+2026-07-12,INV-1493,ASUS Vivobook 16,Laptops,Muzaffarpur,Neha Sharma,1,60892,0.06
+2026-07-12,INV-1494,Bluetooth Earbuds,Accessories,Muzaffarpur,Anita Singh,9,975,0.03
+2026-07-12,INV-1495,Ceiling Fan 1200mm,Home Appliances,Bhagalpur,Pooja Kumari,1,21595,0.0
+2026-07-12,INV-1496,Party Speaker,Audio,Patna,Neha Sharma,1,22921,0.05
+2026-07-12,INV-1497,HDMI Cable 2m,Accessories,Patna,Sanjay Gupta,3,861,0.03
+2026-07-13,INV-1498,Oppo Reno 12,Mobiles,Muzaffarpur,Mohd. Imran,3,13973,0.07
+2026-07-13,INV-1499,Soundbar 5.1,Audio,Bhagalpur,Sanjay Gupta,4,23248,0.09
+2026-07-13,INV-1500,ASUS Vivobook 16,Laptops,Bhagalpur,Mohd. Imran,2,39419,0.04
+2026-07-13,INV-1501,Galaxy A55,Mobiles,Bhagalpur,Neha Sharma,4,49588,0.01
+2026-07-13,INV-1502,Air Cooler 90L,Home Appliances,Patna,Neha Sharma,1,14083,0.0
+2026-07-14,INV-1503,Dell Inspiron 15,Laptops,Gaya,Mohd. Imran,1,109178,0.0
+2026-07-14,INV-1504,Soundbar 5.1,Audio,Bhagalpur,Sanjay Gupta,5,6067,0.04
+2026-07-14,INV-1505,Ceiling Fan 1200mm,Home Appliances,Bhagalpur,Ravi Verma,2,1724,0.03
+2026-07-14,INV-1506,Ceiling Fan 1200mm,Home Appliances,Bhagalpur,Sanjay Gupta,3,20949,0.08
+2026-07-15,INV-1507,Soundbar 2.1,Audio,Bhagalpur,Sanjay Gupta,4,7982,0.08
+2026-07-15,INV-1508,ASUS Vivobook 16,Laptops,Gaya,Sanjay Gupta,1,118794,0.01
+2026-07-15,INV-1509,Home Theatre 5.1,Audio,Muzaffarpur,Neha Sharma,4,8880,0.02
+2026-07-15,INV-1510,HDMI Cable 2m,Accessories,Bhagalpur,Mohd. Imran,3,2054,0.03
+2026-07-16,INV-1511,OnePlus Nord 4,Mobiles,Gaya,Ravi Verma,4,37100,0.01
+2026-07-16,INV-1512,Soundbar 5.1,Audio,Patna,Anita Singh,4,3485,0.06
+2026-07-16,INV-1513,Soundbar 2.1,Audio,Bhagalpur,Ravi Verma,3,17857,0.06
+2026-07-16,INV-1514,Ceiling Fan 1200mm,Home Appliances,Gaya,Mohd. Imran,2,4369,0.05
+2026-07-17,INV-1515,MacBook Air M3,Laptops,Gaya,Neha Sharma,1,98840,0.1
+2026-07-17,INV-1516,Realme 12 Pro,Mobiles,Patna,Ravi Verma,1,31785,0.03
+2026-07-17,INV-1517,MacBook Air M3,Laptops,Patna,Mohd. Imran,1,82222,0.02
+2026-07-17,INV-1518,Home Theatre 5.1,Audio,Gaya,Neha Sharma,3,5441,0.03
+2026-07-18,INV-1519,Mixer Grinder 750W,Home Appliances,Bhagalpur,Pooja Kumari,2,7935,0.03
+2026-07-18,INV-1520,Lenovo IdeaPad 5,Laptops,Patna,Anita Singh,2,67000,0.04
+2026-07-18,INV-1521,Mixer Grinder 750W,Home Appliances,Muzaffarpur,Neha Sharma,2,36470,0.0
+2026-07-18,INV-1522,Wireless Mouse,Accessories,Bhagalpur,Anita Singh,4,2754,0.02
+2026-07-18,INV-1523,OnePlus Nord 4,Mobiles,Patna,Neha Sharma,3,39212,0.06
+2026-07-18,INV-1524,HDMI Cable 2m,Accessories,Muzaffarpur,Sanjay Gupta,1,1516,0.0
+2026-07-19,INV-1525,Vivo V40,Mobiles,Bhagalpur,Ravi Verma,2,62629,0.06
+2026-07-19,INV-1526,HDMI Cable 2m,Accessories,Gaya,Neha Sharma,9,1832,0.02
+2026-07-19,INV-1527,65W GaN Charger,Accessories,Patna,Sanjay Gupta,7,849,0.03
+2026-07-19,INV-1528,ThinkPad E14,Laptops,Gaya,Ravi Verma,2,82810,0.02
+2026-07-19,INV-1529,LED TV 43in,Home Appliances,Patna,Pooja Kumari,2,6168,0.0
+2026-07-19,INV-1530,iPhone 13,Mobiles,Patna,Sanjay Gupta,3,21989,0.06
+2026-07-20,INV-1531,Pixel 8a,Mobiles,Gaya,Anita Singh,4,43406,0.03
+2026-07-20,INV-1532,Wireless Mouse,Accessories,Gaya,Mohd. Imran,9,288,0.05
+2026-07-20,INV-1533,Pixel 8a,Mobiles,Bhagalpur,Mohd. Imran,3,16245,0.05
+2026-07-20,INV-1534,Lenovo IdeaPad 5,Laptops,Gaya,Mohd. Imran,2,60240,0.04
+2026-07-21,INV-1535,65W GaN Charger,Accessories,Patna,Pooja Kumari,9,1601,0.05
+2026-07-21,INV-1536,Bluetooth Earbuds,Accessories,Patna,Sanjay Gupta,8,1901,0.04
+2026-07-21,INV-1537,Home Theatre 5.1,Audio,Muzaffarpur,Neha Sharma,5,20215,0.08
+2026-07-21,INV-1538,iPhone 13,Mobiles,Bhagalpur,Anita Singh,2,47778,0.02
+2026-07-22,INV-1539,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Ravi Verma,1,5772,0.07
+2026-07-22,INV-1540,Ceiling Fan 1200mm,Home Appliances,Patna,Anita Singh,1,12775,0.01
+2026-07-22,INV-1541,Soundbar 5.1,Audio,Muzaffarpur,Pooja Kumari,2,9480,0.06
+2026-07-22,INV-1542,ThinkPad E14,Laptops,Bhagalpur,Anita Singh,2,88880,0.07
+2026-07-23,INV-1543,HP Pavilion 15,Laptops,Bhagalpur,Neha Sharma,1,42597,0.01
+2026-07-23,INV-1544,Redmi Note 13,Mobiles,Gaya,Anita Singh,4,36417,0.05
+2026-07-23,INV-1545,Home Theatre 5.1,Audio,Bhagalpur,Ravi Verma,5,12049,0.01
+2026-07-23,INV-1546,Home Theatre 5.1,Audio,Muzaffarpur,Mohd. Imran,5,19178,0.0
+2026-07-24,INV-1547,Ceiling Fan 1200mm,Home Appliances,Gaya,Sanjay Gupta,2,32103,0.01
+2026-07-24,INV-1548,Soundbar 2.1,Audio,Bhagalpur,Ravi Verma,2,8774,0.02
+2026-07-24,INV-1549,Bluetooth Speaker,Audio,Gaya,Neha Sharma,3,1570,0.05
+2026-07-24,INV-1550,Power Bank 20000mAh,Accessories,Patna,Sanjay Gupta,1,1273,0.01
+2026-07-25,INV-1551,Pixel 8a,Mobiles,Muzaffarpur,Anita Singh,3,54048,0.03
+2026-07-25,INV-1552,Vivo V40,Mobiles,Muzaffarpur,Anita Singh,3,14324,0.03
+2026-07-25,INV-1553,OnePlus Nord 4,Mobiles,Bhagalpur,Neha Sharma,4,54337,0.08
+2026-07-25,INV-1554,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Neha Sharma,1,62900,0.07
+2026-07-25,INV-1555,Vivo V40,Mobiles,Gaya,Ravi Verma,3,29962,0.08
+2026-07-25,INV-1556,Air Cooler 90L,Home Appliances,Gaya,Ravi Verma,1,36258,0.04
+2026-07-26,INV-1557,Realme 12 Pro,Mobiles,Gaya,Sanjay Gupta,4,58764,0.02
+2026-07-26,INV-1558,Wired Headphones,Audio,Patna,Ravi Verma,2,6338,0.07
+2026-07-26,INV-1559,Bluetooth Speaker,Audio,Gaya,Sanjay Gupta,3,1875,0.06
+2026-07-26,INV-1560,ASUS Vivobook 16,Laptops,Patna,Ravi Verma,1,90236,0.08
+2026-07-26,INV-1561,Pixel 8a,Mobiles,Gaya,Mohd. Imran,1,27104,0.05
+2026-07-26,INV-1562,Realme 12 Pro,Mobiles,Gaya,Pooja Kumari,1,23640,0.07
+2026-07-27,INV-1563,ThinkPad E14,Laptops,Gaya,Mohd. Imran,2,102794,0.05
+2026-07-27,INV-1564,LED TV 43in,Home Appliances,Muzaffarpur,Anita Singh,1,46777,0.01
+2026-07-27,INV-1565,Laptop Sleeve 15in,Accessories,Bhagalpur,Neha Sharma,1,1474,0.01
+2026-07-27,INV-1566,Pixel 8a,Mobiles,Gaya,Ravi Verma,1,32879,0.02
+2026-07-28,INV-1567,OnePlus Nord 4,Mobiles,Bhagalpur,Pooja Kumari,4,13844,0.01
+2026-07-28,INV-1568,Bluetooth Earbuds,Accessories,Gaya,Ravi Verma,11,2980,0.01
+2026-07-28,INV-1569,Soundbar 5.1,Audio,Patna,Neha Sharma,3,10234,0.09
+2026-07-28,INV-1570,Home Theatre 5.1,Audio,Muzaffarpur,Ravi Verma,3,13448,0.06
+2026-07-29,INV-1571,Lenovo IdeaPad 5,Laptops,Gaya,Pooja Kumari,1,113342,0.0
+2026-07-29,INV-1572,HDMI Cable 2m,Accessories,Patna,Sanjay Gupta,5,2795,0.01
+2026-07-29,INV-1573,Mixer Grinder 750W,Home Appliances,Bhagalpur,Pooja Kumari,1,49204,0.06
+2026-07-29,INV-1574,Keyboard Combo,Accessories,Gaya,Sanjay Gupta,2,407,0.04
+2026-07-29,INV-1575,MacBook Air M3,Laptops,Bhagalpur,Sanjay Gupta,2,102599,0.01
+2026-07-30,INV-1576,LED TV 43in,Home Appliances,Muzaffarpur,Neha Sharma,1,39075,0.03
+2026-07-30,INV-1577,ASUS Vivobook 16,Laptops,Muzaffarpur,Ravi Verma,1,88287,0.09
+2026-07-30,INV-1578,HDMI Cable 2m,Accessories,Muzaffarpur,Pooja Kumari,6,2593,0.01
+2026-07-30,INV-1579,Induction Cooktop,Home Appliances,Gaya,Mohd. Imran,3,26340,0.06
+2026-07-31,INV-1580,Oppo Reno 12,Mobiles,Muzaffarpur,Ravi Verma,1,63683,0.02
+2026-07-31,INV-1581,HDMI Cable 2m,Accessories,Muzaffarpur,Ravi Verma,5,1205,0.02
+2026-07-31,INV-1582,Air Cooler 90L,Home Appliances,Gaya,Anita Singh,3,10263,0.07
+2026-07-31,INV-1583,Lenovo IdeaPad 5,Laptops,Patna,Sanjay Gupta,1,91761,0.02
+2026-08-01,INV-1584,MacBook Air M3,Laptops,Bhagalpur,Pooja Kumari,1,62303,0.1
+2026-08-01,INV-1585,HDMI Cable 2m,Accessories,Muzaffarpur,Pooja Kumari,5,1687,0.01
+2026-08-01,INV-1586,USB-C Cable 1m,Accessories,Muzaffarpur,Pooja Kumari,2,1395,0.04
+2026-08-01,INV-1587,Realme 12 Pro,Mobiles,Bhagalpur,Neha Sharma,2,55580,0.03
+2026-08-01,INV-1588,Soundbar 5.1,Audio,Muzaffarpur,Sanjay Gupta,5,8464,0.01
+2026-08-01,INV-1589,65W GaN Charger,Accessories,Bhagalpur,Neha Sharma,3,1508,0.02
+2026-08-02,INV-1590,HDMI Cable 2m,Accessories,Bhagalpur,Anita Singh,3,574,0.01
+2026-08-02,INV-1591,MacBook Air M3,Laptops,Bhagalpur,Pooja Kumari,1,113816,0.04
+2026-08-02,INV-1592,Soundbar 2.1,Audio,Patna,Sanjay Gupta,3,22170,0.05
+2026-08-02,INV-1593,Home Theatre 5.1,Audio,Patna,Neha Sharma,2,4589,0.07
+2026-08-02,INV-1594,ThinkPad E14,Laptops,Patna,Pooja Kumari,2,34972,0.08
+2026-08-02,INV-1595,65W GaN Charger,Accessories,Patna,Ravi Verma,7,413,0.05
+2026-08-03,INV-1596,Bluetooth Earbuds,Accessories,Gaya,Mohd. Imran,5,2339,0.05
+2026-08-03,INV-1597,Soundbar 2.1,Audio,Bhagalpur,Mohd. Imran,3,19088,0.04
+2026-08-03,INV-1598,Power Bank 20000mAh,Accessories,Muzaffarpur,Mohd. Imran,6,2019,0.04
+2026-08-03,INV-1599,Bluetooth Speaker,Audio,Patna,Ravi Verma,4,11447,0.09
+2026-08-04,INV-1600,Air Cooler 90L,Home Appliances,Muzaffarpur,Ravi Verma,3,42462,0.0
+2026-08-04,INV-1601,ThinkPad E14,Laptops,Patna,Sanjay Gupta,2,38133,0.03
+2026-08-04,INV-1602,65W GaN Charger,Accessories,Patna,Sanjay Gupta,10,1168,0.03
+2026-08-04,INV-1603,Laptop Sleeve 15in,Accessories,Gaya,Ravi Verma,5,2141,0.02
+2026-08-05,INV-1604,USB-C Cable 1m,Accessories,Gaya,Sanjay Gupta,8,468,0.04
+2026-08-05,INV-1605,HP Pavilion 15,Laptops,Bhagalpur,Anita Singh,1,34782,0.06
+2026-08-05,INV-1606,OnePlus Nord 4,Mobiles,Patna,Sanjay Gupta,1,35840,0.03
+2026-08-05,INV-1607,LED TV 43in,Home Appliances,Gaya,Mohd. Imran,2,15877,0.08
+2026-08-06,INV-1608,Dell Inspiron 15,Laptops,Bhagalpur,Sanjay Gupta,2,94944,0.09
+2026-08-06,INV-1609,USB-C Cable 1m,Accessories,Bhagalpur,Mohd. Imran,6,829,0.02
+2026-08-06,INV-1610,ASUS Vivobook 16,Laptops,Gaya,Anita Singh,2,42377,0.02
+2026-08-06,INV-1611,Lenovo IdeaPad 5,Laptops,Patna,Neha Sharma,2,87911,0.09
+2026-08-06,INV-1612,Dell Inspiron 15,Laptops,Bhagalpur,Pooja Kumari,2,87522,0.07
+2026-08-07,INV-1613,ThinkPad E14,Laptops,Patna,Anita Singh,1,69271,0.02
+2026-08-07,INV-1614,Realme 12 Pro,Mobiles,Muzaffarpur,Neha Sharma,2,10722,0.08
+2026-08-07,INV-1615,Keyboard Combo,Accessories,Patna,Mohd. Imran,6,1164,0.01
+2026-08-07,INV-1616,Keyboard Combo,Accessories,Gaya,Pooja Kumari,11,606,0.04
+2026-08-08,INV-1617,iPhone 13,Mobiles,Bhagalpur,Pooja Kumari,3,39156,0.06
+2026-08-08,INV-1618,Wired Headphones,Audio,Gaya,Pooja Kumari,4,3105,0.06
+2026-08-08,INV-1619,Soundbar 2.1,Audio,Bhagalpur,Mohd. Imran,5,24557,0.07
+2026-08-08,INV-1620,Dell Inspiron 15,Laptops,Patna,Sanjay Gupta,1,43887,0.07
+2026-08-08,INV-1621,Oppo Reno 12,Mobiles,Muzaffarpur,Anita Singh,3,58597,0.06
+2026-08-08,INV-1622,Keyboard Combo,Accessories,Gaya,Ravi Verma,7,1291,0.01
+2026-08-09,INV-1623,Bluetooth Speaker,Audio,Muzaffarpur,Ravi Verma,4,17416,0.08
+2026-08-09,INV-1624,Soundbar 2.1,Audio,Patna,Sanjay Gupta,2,23188,0.07
+2026-08-09,INV-1625,Soundbar 5.1,Audio,Muzaffarpur,Sanjay Gupta,1,12050,0.08
+2026-08-09,INV-1626,Ceiling Fan 1200mm,Home Appliances,Gaya,Mohd. Imran,3,33674,0.02
+2026-08-09,INV-1627,Party Speaker,Audio,Patna,Neha Sharma,4,3868,0.01
+2026-08-09,INV-1628,Wired Headphones,Audio,Patna,Pooja Kumari,3,6409,0.08
+2026-08-10,INV-1629,ASUS Vivobook 16,Laptops,Patna,Pooja Kumari,2,87736,0.08
+2026-08-10,INV-1630,ASUS Vivobook 16,Laptops,Bhagalpur,Pooja Kumari,1,48778,0.05
+2026-08-10,INV-1631,Air Cooler 90L,Home Appliances,Patna,Pooja Kumari,2,52997,0.08
+2026-08-10,INV-1632,Party Speaker,Audio,Patna,Sanjay Gupta,5,21621,0.07
+2026-08-10,INV-1633,ThinkPad E14,Laptops,Muzaffarpur,Ravi Verma,2,76008,0.08
+2026-08-11,INV-1634,OnePlus Nord 4,Mobiles,Patna,Ravi Verma,1,28797,0.01
+2026-08-11,INV-1635,Keyboard Combo,Accessories,Bhagalpur,Pooja Kumari,9,1342,0.03
+2026-08-11,INV-1636,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Sanjay Gupta,1,19304,0.05
+2026-08-11,INV-1637,Soundbar 2.1,Audio,Muzaffarpur,Sanjay Gupta,4,11448,0.01
+2026-08-12,INV-1638,Ceiling Fan 1200mm,Home Appliances,Bhagalpur,Anita Singh,1,31834,0.03
+2026-08-12,INV-1639,HP Pavilion 15,Laptops,Bhagalpur,Mohd. Imran,1,49505,0.03
+2026-08-12,INV-1640,Induction Cooktop,Home Appliances,Muzaffarpur,Ravi Verma,3,41522,0.05
+2026-08-12,INV-1641,65W GaN Charger,Accessories,Muzaffarpur,Sanjay Gupta,11,2272,0.01
+2026-08-13,INV-1642,Keyboard Combo,Accessories,Gaya,Ravi Verma,5,913,0.04
+2026-08-13,INV-1643,Party Speaker,Audio,Gaya,Mohd. Imran,5,20195,0.02
+2026-08-13,INV-1644,Pixel 8a,Mobiles,Muzaffarpur,Mohd. Imran,1,15468,0.05
+2026-08-13,INV-1645,Induction Cooktop,Home Appliances,Gaya,Pooja Kumari,3,53254,0.09
+2026-08-14,INV-1646,USB-C Cable 1m,Accessories,Gaya,Pooja Kumari,8,567,0.0
+2026-08-14,INV-1647,Power Bank 20000mAh,Accessories,Bhagalpur,Anita Singh,3,584,0.03
+2026-08-14,INV-1648,Wired Headphones,Audio,Muzaffarpur,Pooja Kumari,2,4803,0.05
+2026-08-14,INV-1649,OnePlus Nord 4,Mobiles,Patna,Pooja Kumari,4,52934,0.06
+2026-08-15,INV-1650,Bluetooth Earbuds,Accessories,Muzaffarpur,Pooja Kumari,9,1840,0.02
+2026-08-15,INV-1651,Vivo V40,Mobiles,Bhagalpur,Ravi Verma,1,29742,0.05
+2026-08-15,INV-1652,Air Cooler 90L,Home Appliances,Gaya,Mohd. Imran,2,50267,0.04
+2026-08-15,INV-1653,Bluetooth Speaker,Audio,Gaya,Neha Sharma,3,19278,0.07
+2026-08-15,INV-1654,Wired Headphones,Audio,Gaya,Mohd. Imran,1,4933,0.07
+2026-08-15,INV-1655,Induction Cooktop,Home Appliances,Patna,Mohd. Imran,2,9304,0.06
+2026-08-16,INV-1656,Induction Cooktop,Home Appliances,Patna,Sanjay Gupta,2,32277,0.08
+2026-08-16,INV-1657,ThinkPad E14,Laptops,Gaya,Pooja Kumari,2,70228,0.0
+2026-08-16,INV-1658,MacBook Air M3,Laptops,Gaya,Mohd. Imran,1,36183,0.09
+2026-08-16,INV-1659,ThinkPad E14,Laptops,Gaya,Sanjay Gupta,1,115608,0.09
+2026-08-16,INV-1660,Home Theatre 5.1,Audio,Gaya,Anita Singh,1,13964,0.04
+2026-08-16,INV-1661,65W GaN Charger,Accessories,Muzaffarpur,Ravi Verma,8,420,0.02
+2026-08-17,INV-1662,Realme 12 Pro,Mobiles,Bhagalpur,Sanjay Gupta,1,10554,0.01
+2026-08-17,INV-1663,Lenovo IdeaPad 5,Laptops,Gaya,Anita Singh,1,101671,0.05
+2026-08-17,INV-1664,Galaxy A55,Mobiles,Gaya,Neha Sharma,2,29658,0.03
+2026-08-17,INV-1665,Ceiling Fan 1200mm,Home Appliances,Patna,Sanjay Gupta,3,26692,0.04
+2026-08-18,INV-1666,65W GaN Charger,Accessories,Patna,Mohd. Imran,6,287,0.0
+2026-08-18,INV-1667,HP Pavilion 15,Laptops,Gaya,Ravi Verma,2,68011,0.01
+2026-08-18,INV-1668,Keyboard Combo,Accessories,Patna,Sanjay Gupta,8,679,0.05
+2026-08-18,INV-1669,Wired Headphones,Audio,Gaya,Anita Singh,3,6619,0.09
+2026-08-19,INV-1670,65W GaN Charger,Accessories,Bhagalpur,Pooja Kumari,1,276,0.01
+2026-08-19,INV-1671,Realme 12 Pro,Mobiles,Muzaffarpur,Sanjay Gupta,1,14334,0.03
+2026-08-19,INV-1672,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Mohd. Imran,2,87310,0.03
+2026-08-19,INV-1673,Air Cooler 90L,Home Appliances,Muzaffarpur,Neha Sharma,1,53770,0.05
+2026-08-20,INV-1674,HDMI Cable 2m,Accessories,Gaya,Pooja Kumari,12,673,0.04
+2026-08-20,INV-1675,Soundbar 2.1,Audio,Patna,Ravi Verma,1,1727,0.03
+2026-08-20,INV-1676,Wired Headphones,Audio,Patna,Mohd. Imran,3,19914,0.0
+2026-08-20,INV-1677,Dell Inspiron 15,Laptops,Bhagalpur,Ravi Verma,1,110945,0.07
+2026-08-21,INV-1678,Keyboard Combo,Accessories,Muzaffarpur,Pooja Kumari,8,2744,0.03
+2026-08-21,INV-1679,Mixer Grinder 750W,Home Appliances,Muzaffarpur,Ravi Verma,3,44614,0.04
+2026-08-21,INV-1680,Keyboard Combo,Accessories,Bhagalpur,Mohd. Imran,9,1779,0.04
+2026-08-21,INV-1681,Oppo Reno 12,Mobiles,Muzaffarpur,Anita Singh,4,66937,0.07
+2026-08-22,INV-1682,Keyboard Combo,Accessories,Gaya,Pooja Kumari,2,1702,0.02
+2026-08-22,INV-1683,Party Speaker,Audio,Patna,Anita Singh,3,6417,0.04
+2026-08-22,INV-1684,Air Cooler 90L,Home Appliances,Gaya,Mohd. Imran,3,7655,0.03
+2026-08-22,INV-1685,LED TV 43in,Home Appliances,Bhagalpur,Neha Sharma,2,25207,0.02
+2026-08-22,INV-1686,MacBook Air M3,Laptops,Bhagalpur,Neha Sharma,1,104863,0.05
+2026-08-22,INV-1687,Bluetooth Earbuds,Accessories,Bhagalpur,Pooja Kumari,11,1540,0.05
+2026-08-23,INV-1688,Bluetooth Speaker,Audio,Gaya,Neha Sharma,3,4722,0.04
+2026-08-23,INV-1689,Realme 12 Pro,Mobiles,Muzaffarpur,Mohd. Imran,1,25525,0.05
+2026-08-23,INV-1690,Mixer Grinder 750W,Home Appliances,Patna,Neha Sharma,1,16171,0.05
+2026-08-23,INV-1691,Induction Cooktop,Home Appliances,Patna,Neha Sharma,1,15726,0.01
+2026-08-23,INV-1692,Wired Headphones,Audio,Gaya,Sanjay Gupta,4,24514,0.1
+2026-08-23,INV-1693,Bluetooth Speaker,Audio,Patna,Mohd. Imran,1,16104,0.07
+2026-08-24,INV-1694,ThinkPad E14,Laptops,Muzaffarpur,Sanjay Gupta,1,54539,0.09
+2026-08-24,INV-1695,Soundbar 5.1,Audio,Gaya,Anita Singh,2,14519,0.07
+2026-08-24,INV-1696,Wired Headphones,Audio,Patna,Mohd. Imran,2,13202,0.03
+2026-08-24,INV-1697,Air Cooler 90L,Home Appliances,Gaya,Sanjay Gupta,3,16478,0.06
+2026-08-25,INV-1698,Party Speaker,Audio,Patna,Pooja Kumari,4,5197,0.05
+2026-08-25,INV-1699,iPhone 13,Mobiles,Gaya,Neha Sharma,2,26911,0.04
+2026-08-25,INV-1700,MacBook Air M3,Laptops,Patna,Pooja Kumari,1,92141,0.01
+2026-08-25,INV-1701,Electric Kettle 1.5L,Home Appliances,Patna,Mohd. Imran,2,50433,0.02
+2026-08-26,INV-1702,Ceiling Fan 1200mm,Home Appliances,Gaya,Pooja Kumari,3,45589,0.04
+2026-08-26,INV-1703,HDMI Cable 2m,Accessories,Muzaffarpur,Mohd. Imran,4,2520,0.03
+2026-08-26,INV-1704,Laptop Sleeve 15in,Accessories,Patna,Ravi Verma,3,1828,0.02
+2026-08-26,INV-1705,Galaxy A55,Mobiles,Gaya,Anita Singh,4,18157,0.07
+2026-08-27,INV-1706,iPhone 13,Mobiles,Patna,Sanjay Gupta,2,10243,0.08
+2026-08-27,INV-1707,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Anita Singh,3,37930,0.03
+2026-08-27,INV-1708,ThinkPad E14,Laptops,Muzaffarpur,Ravi Verma,2,69986,0.0
+2026-08-27,INV-1709,Air Cooler 90L,Home Appliances,Muzaffarpur,Anita Singh,3,45965,0.1
+2026-08-28,INV-1710,ASUS Vivobook 16,Laptops,Gaya,Ravi Verma,2,36015,0.07
+2026-08-28,INV-1711,HP Pavilion 15,Laptops,Patna,Ravi Verma,2,119554,0.08
+2026-08-28,INV-1712,Bluetooth Earbuds,Accessories,Bhagalpur,Anita Singh,10,2501,0.01
+2026-08-28,INV-1713,Dell Inspiron 15,Laptops,Muzaffarpur,Mohd. Imran,2,75371,0.02
+2026-08-29,INV-1714,Soundbar 5.1,Audio,Patna,Anita Singh,5,13660,0.02
+2026-08-29,INV-1715,ASUS Vivobook 16,Laptops,Patna,Pooja Kumari,1,46843,0.05
+2026-08-29,INV-1716,Mixer Grinder 750W,Home Appliances,Gaya,Anita Singh,1,12130,0.03
+2026-08-29,INV-1717,LED TV 43in,Home Appliances,Muzaffarpur,Mohd. Imran,2,53557,0.02
+2026-08-29,INV-1718,Vivo V40,Mobiles,Gaya,Sanjay Gupta,1,11846,0.04
+2026-08-29,INV-1719,Soundbar 2.1,Audio,Patna,Anita Singh,2,24758,0.07
+2026-08-30,INV-1720,Soundbar 2.1,Audio,Muzaffarpur,Mohd. Imran,2,7331,0.07
+2026-08-30,INV-1721,Power Bank 20000mAh,Accessories,Gaya,Neha Sharma,12,2453,0.05
+2026-08-30,INV-1722,Vivo V40,Mobiles,Muzaffarpur,Neha Sharma,3,39399,0.01
+2026-08-30,INV-1723,Electric Kettle 1.5L,Home Appliances,Gaya,Mohd. Imran,2,46696,0.03
+2026-08-30,INV-1724,Party Speaker,Audio,Bhagalpur,Anita Singh,3,13813,0.04
+2026-08-30,INV-1725,ThinkPad E14,Laptops,Muzaffarpur,Sanjay Gupta,2,44595,0.09
+2026-08-31,INV-1726,ASUS Vivobook 16,Laptops,Bhagalpur,Ravi Verma,1,68165,0.02
+2026-08-31,INV-1727,Soundbar 2.1,Audio,Gaya,Sanjay Gupta,2,21869,0.05
+2026-08-31,INV-1728,Redmi Note 13,Mobiles,Muzaffarpur,Ravi Verma,2,49764,0.07
+2026-08-31,INV-1729,iPhone 13,Mobiles,Muzaffarpur,Ravi Verma,4,20305,0.03
+2026-08-31,INV-1730,Wired Headphones,Audio,Muzaffarpur,Neha Sharma,2,10356,0.04
+2026-09-01,INV-1731,Air Cooler 90L,Home Appliances,Muzaffarpur,Neha Sharma,2,28552,0.1
+2026-09-01,INV-1732,Dell Inspiron 15,Laptops,Muzaffarpur,Neha Sharma,2,113301,0.03
+2026-09-01,INV-1733,HP Pavilion 15,Laptops,Patna,Anita Singh,1,59890,0.01
+2026-09-01,INV-1734,Home Theatre 5.1,Audio,Bhagalpur,Ravi Verma,5,5100,0.16
+2026-09-01,INV-1735,OnePlus Nord 4,Mobiles,Muzaffarpur,Pooja Kumari,4,44004,0.07
+2026-09-02,INV-1736,Electric Kettle 1.5L,Home Appliances,Muzaffarpur,Ravi Verma,2,7433,0.03
+2026-09-02,INV-1737,Home Theatre 5.1,Audio,Gaya,Pooja Kumari,5,23862,0.12
+2026-09-02,INV-1738,65W GaN Charger,Accessories,Patna,Mohd. Imran,2,1859,0.0
+2026-09-02,INV-1739,Lenovo IdeaPad 5,Laptops,Bhagalpur,Mohd. Imran,1,118920,0.03
+2026-09-02,INV-1740,Laptop Sleeve 15in,Accessories,Muzaffarpur,Ravi Verma,1,1156,0.03
+2026-09-03,INV-1741,Electric Kettle 1.5L,Home Appliances,Patna,Ravi Verma,1,14293,0.01
+2026-09-03,INV-1742,Pixel 8a,Mobiles,Patna,Neha Sharma,3,20730,0.08
+2026-09-03,INV-1743,LED TV 43in,Home Appliances,Bhagalpur,Mohd. Imran,1,44162,0.09
+2026-09-03,INV-1744,Soundbar 2.1,Audio,Bhagalpur,Sanjay Gupta,2,10758,0.2
+2026-09-04,INV-1745,Pixel 8a,Mobiles,Gaya,Mohd. Imran,4,48978,0.05
+2026-09-04,INV-1746,Mixer Grinder 750W,Home Appliances,Patna,Mohd. Imran,1,3407,0.01
+2026-09-04,INV-1747,Air Cooler 90L,Home Appliances,Patna,Anita Singh,2,39103,0.05
+2026-09-04,INV-1748,Soundbar 5.1,Audio,Patna,Pooja Kumari,1,24685,0.19
+2026-09-05,INV-1749,Soundbar 2.1,Audio,Muzaffarpur,Neha Sharma,2,7814,0.2
+2026-09-05,INV-1750,Laptop Sleeve 15in,Accessories,Bhagalpur,Ravi Verma,12,1171,0.02
+2026-09-05,INV-1751,Vivo V40,Mobiles,Muzaffarpur,Pooja Kumari,4,29916,0.0
+2026-09-05,INV-1752,HP Pavilion 15,Laptops,Gaya,Ravi Verma,2,69482,0.03
+2026-09-05,INV-1753,Mixer Grinder 750W,Home Appliances,Bhagalpur,Pooja Kumari,3,19735,0.03
+2026-09-05,INV-1754,OnePlus Nord 4,Mobiles,Muzaffarpur,Neha Sharma,2,26738,0.02
+2026-09-05,INV-1755,Mixer Grinder 750W,Home Appliances,Patna,Pooja Kumari,1,32336,0.03
+2026-09-06,INV-1756,Oppo Reno 12,Mobiles,Patna,Neha Sharma,2,55646,0.03
+2026-09-06,INV-1757,Bluetooth Earbuds,Accessories,Gaya,Mohd. Imran,4,2167,0.03
+2026-09-06,INV-1758,Lenovo IdeaPad 5,Laptops,Bhagalpur,Sanjay Gupta,1,51468,0.04
+2026-09-06,INV-1759,HDMI Cable 2m,Accessories,Gaya,Pooja Kumari,9,2284,0.0
+2026-09-06,INV-1760,Mixer Grinder 750W,Home Appliances,Bhagalpur,Sanjay Gupta,2,39693,0.03
+2026-09-06,INV-1761,Electric Kettle 1.5L,Home Appliances,Muzaffarpur,Pooja Kumari,1,19599,0.02
+2026-09-06,INV-1762,Vivo V40,Mobiles,Patna,Sanjay Gupta,4,23051,0.05
+2026-09-07,INV-1763,Party Speaker,Audio,Muzaffarpur,Sanjay Gupta,2,1043,0.12
+2026-09-07,INV-1764,Induction Cooktop,Home Appliances,Muzaffarpur,Mohd. Imran,2,51124,0.05
+2026-09-07,INV-1765,Dell Inspiron 15,Laptops,Gaya,Ravi Verma,1,34243,0.08
+2026-09-07,INV-1766,Oppo Reno 12,Mobiles,Gaya,Neha Sharma,4,17970,0.06
+2026-09-08,INV-1767,LED TV 43in,Home Appliances,Gaya,Ravi Verma,3,21628,0.04
+2026-09-08,INV-1768,Induction Cooktop,Home Appliances,Patna,Anita Singh,1,47172,0.02
+2026-09-08,INV-1769,Bluetooth Speaker,Audio,Patna,Sanjay Gupta,1,17466,0.11
+2026-09-08,INV-1770,Pixel 8a,Mobiles,Gaya,Anita Singh,3,48133,0.05
+2026-09-08,INV-1771,Party Speaker,Audio,Bhagalpur,Pooja Kumari,3,23223,0.23
+2026-09-09,INV-1772,Soundbar 5.1,Audio,Muzaffarpur,Pooja Kumari,4,2790,0.25
+2026-09-09,INV-1773,Ceiling Fan 1200mm,Home Appliances,Patna,Mohd. Imran,1,38398,0.05
+2026-09-09,INV-1774,ASUS Vivobook 16,Laptops,Gaya,Pooja Kumari,2,111419,0.0
+2026-09-09,INV-1775,Oppo Reno 12,Mobiles,Patna,Ravi Verma,3,35846,0.04
+2026-09-09,INV-1776,USB-C Cable 1m,Accessories,Gaya,Pooja Kumari,7,460,0.05
+2026-09-10,INV-1777,Vivo V40,Mobiles,Bhagalpur,Mohd. Imran,4,37658,0.01
+2026-09-10,INV-1778,Vivo V40,Mobiles,Gaya,Anita Singh,3,35376,0.0
+2026-09-10,INV-1779,Power Bank 20000mAh,Accessories,Patna,Mohd. Imran,6,2690,0.03
+2026-09-10,INV-1780,Bluetooth Earbuds,Accessories,Gaya,Pooja Kumari,11,1277,0.01
+2026-09-11,INV-1781,MacBook Air M3,Laptops,Bhagalpur,Pooja Kumari,2,103547,0.09
+2026-09-11,INV-1782,HP Pavilion 15,Laptops,Muzaffarpur,Sanjay Gupta,2,41530,0.08
+2026-09-11,INV-1783,Dell Inspiron 15,Laptops,Patna,Ravi Verma,2,109637,0.05
+2026-09-11,INV-1784,iPhone 13,Mobiles,Muzaffarpur,Anita Singh,2,20904,0.0
+2026-09-12,INV-1785,MacBook Air M3,Laptops,Muzaffarpur,Sanjay Gupta,1,109369,0.06
+2026-09-12,INV-1786,Home Theatre 5.1,Audio,Gaya,Pooja Kumari,2,21129,0.13
+2026-09-12,INV-1787,Soundbar 5.1,Audio,Bhagalpur,Pooja Kumari,2,14269,0.21
+2026-09-12,INV-1788,Wired Headphones,Audio,Bhagalpur,Neha Sharma,3,24274,0.13
+2026-09-12,INV-1789,HP Pavilion 15,Laptops,Bhagalpur,Neha Sharma,1,52226,0.03
+2026-09-12,INV-1790,Pixel 8a,Mobiles,Bhagalpur,Ravi Verma,3,31200,0.05
+2026-09-13,INV-1791,Mixer Grinder 750W,Home Appliances,Bhagalpur,Neha Sharma,2,40096,0.05
+2026-09-13,INV-1792,HP Pavilion 15,Laptops,Bhagalpur,Neha Sharma,1,92707,0.04
+2026-09-13,INV-1793,Wired Headphones,Audio,Patna,Ravi Verma,1,19411,0.25
+2026-09-13,INV-1794,HP Pavilion 15,Laptops,Gaya,Pooja Kumari,2,44473,0.08
+2026-09-13,INV-1795,Induction Cooktop,Home Appliances,Gaya,Ravi Verma,3,31559,0.05
+2026-09-13,INV-1796,LED TV 43in,Home Appliances,Gaya,Pooja Kumari,1,7145,0.02
+2026-09-14,INV-1797,USB-C Cable 1m,Accessories,Gaya,Neha Sharma,9,1849,0.02
+2026-09-14,INV-1798,Lenovo IdeaPad 5,Laptops,Gaya,Sanjay Gupta,1,119034,0.02
+2026-09-14,INV-1799,HP Pavilion 15,Laptops,Bhagalpur,Anita Singh,1,53245,0.08
+2026-09-14,INV-1800,ASUS Vivobook 16,Laptops,Bhagalpur,Mohd. Imran,2,47299,0.07
+2026-09-15,INV-1801,iPhone 13,Mobiles,Muzaffarpur,Ravi Verma,2,42993,0.03
+2026-09-15,INV-1802,Wired Headphones,Audio,Patna,Sanjay Gupta,2,1045,0.19
+2026-09-15,INV-1803,MacBook Air M3,Laptops,Gaya,Neha Sharma,1,34407,0.08
+2026-09-15,INV-1804,Galaxy A55,Mobiles,Bhagalpur,Anita Singh,3,62988,0.0
+2026-09-15,INV-1805,Dell Inspiron 15,Laptops,Patna,Pooja Kumari,2,41169,0.04
+2026-09-16,INV-1806,Galaxy A55,Mobiles,Bhagalpur,Ravi Verma,1,41019,0.04
+2026-09-16,INV-1807,USB-C Cable 1m,Accessories,Muzaffarpur,Neha Sharma,3,2457,0.02
+2026-09-16,INV-1808,Lenovo IdeaPad 5,Laptops,Patna,Pooja Kumari,1,33885,0.07
+2026-09-16,INV-1809,Vivo V40,Mobiles,Patna,Ravi Verma,1,15316,0.01
+2026-09-17,INV-1810,Laptop Sleeve 15in,Accessories,Patna,Pooja Kumari,12,1532,0.05
+2026-09-17,INV-1811,Induction Cooktop,Home Appliances,Muzaffarpur,Ravi Verma,1,38780,0.05
+2026-09-17,INV-1812,OnePlus Nord 4,Mobiles,Gaya,Anita Singh,2,54287,0.01
+2026-09-17,INV-1813,Galaxy A55,Mobiles,Patna,Sanjay Gupta,2,32334,0.04
+2026-09-18,INV-1814,Mixer Grinder 750W,Home Appliances,Patna,Sanjay Gupta,1,2564,0.08
+2026-09-18,INV-1815,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Sanjay Gupta,3,21849,0.08
+2026-09-18,INV-1816,Lenovo IdeaPad 5,Laptops,Patna,Neha Sharma,1,73193,0.07
+2026-09-18,INV-1817,Laptop Sleeve 15in,Accessories,Patna,Neha Sharma,1,398,0.05
+2026-09-18,INV-1818,HDMI Cable 2m,Accessories,Muzaffarpur,Neha Sharma,3,1790,0.03
+2026-09-19,INV-1819,Soundbar 5.1,Audio,Gaya,Neha Sharma,3,2046,0.18
+2026-09-19,INV-1820,Soundbar 2.1,Audio,Gaya,Mohd. Imran,3,21254,0.21
+2026-09-19,INV-1821,LED TV 43in,Home Appliances,Bhagalpur,Anita Singh,3,3378,0.04
+2026-09-19,INV-1822,OnePlus Nord 4,Mobiles,Patna,Anita Singh,1,25400,0.04
+2026-09-19,INV-1823,Bluetooth Speaker,Audio,Muzaffarpur,Neha Sharma,3,1707,0.2
+2026-09-19,INV-1824,Lenovo IdeaPad 5,Laptops,Muzaffarpur,Ravi Verma,2,51828,0.08
+2026-09-19,INV-1825,LED TV 43in,Home Appliances,Muzaffarpur,Ravi Verma,3,28937,0.07
+2026-09-20,INV-1826,Realme 12 Pro,Mobiles,Gaya,Neha Sharma,1,14196,0.04
+2026-09-20,INV-1827,Home Theatre 5.1,Audio,Gaya,Mohd. Imran,3,18927,0.18
+2026-09-20,INV-1828,MacBook Air M3,Laptops,Patna,Mohd. Imran,1,74049,0.01
+2026-09-20,INV-1829,Realme 12 Pro,Mobiles,Muzaffarpur,Pooja Kumari,2,53331,0.08
+2026-09-20,INV-1830,Soundbar 2.1,Audio,Bhagalpur,Ravi Verma,2,2896,0.15
+2026-09-20,INV-1831,Induction Cooktop,Home Appliances,Muzaffarpur,Anita Singh,3,11301,0.1
+2026-09-21,INV-1832,Realme 12 Pro,Mobiles,Bhagalpur,Mohd. Imran,2,59719,0.07
+2026-09-21,INV-1833,Home Theatre 5.1,Audio,Muzaffarpur,Neha Sharma,3,17854,0.13
+2026-09-21,INV-1834,Lenovo IdeaPad 5,Laptops,Patna,Anita Singh,2,45402,0.05
+2026-09-21,INV-1835,OnePlus Nord 4,Mobiles,Gaya,Pooja Kumari,1,19992,0.05
+2026-09-21,INV-1836,Keyboard Combo,Accessories,Patna,Anita Singh,1,829,0.04
+2026-09-22,INV-1837,Bluetooth Earbuds,Accessories,Patna,Ravi Verma,3,1838,0.03
+2026-09-22,INV-1838,Lenovo IdeaPad 5,Laptops,Patna,Neha Sharma,1,111880,0.01
+2026-09-22,INV-1839,Lenovo IdeaPad 5,Laptops,Patna,Sanjay Gupta,1,78012,0.08
+2026-09-22,INV-1840,Keyboard Combo,Accessories,Patna,Ravi Verma,12,1988,0.02
+2026-09-23,INV-1841,Air Cooler 90L,Home Appliances,Gaya,Anita Singh,3,44191,0.06
+2026-09-23,INV-1842,Party Speaker,Audio,Bhagalpur,Pooja Kumari,5,19666,0.22
+2026-09-23,INV-1843,MacBook Air M3,Laptops,Gaya,Ravi Verma,2,53890,0.04
+2026-09-23,INV-1844,Oppo Reno 12,Mobiles,Bhagalpur,Sanjay Gupta,1,43187,0.08
+2026-09-24,INV-1845,HDMI Cable 2m,Accessories,Bhagalpur,Anita Singh,10,2480,0.0
+2026-09-24,INV-1846,Galaxy A55,Mobiles,Gaya,Ravi Verma,1,56974,0.05
+2026-09-24,INV-1847,Wired Headphones,Audio,Bhagalpur,Mohd. Imran,1,20074,0.16
+2026-09-24,INV-1848,Wired Headphones,Audio,Muzaffarpur,Mohd. Imran,2,20119,0.23
+2026-09-24,INV-1849,Bluetooth Speaker,Audio,Muzaffarpur,Sanjay Gupta,4,17843,0.2
+2026-09-25,INV-1850,Wired Headphones,Audio,Bhagalpur,Pooja Kumari,4,6005,0.11
+2026-09-25,INV-1851,Vivo V40,Mobiles,Bhagalpur,Neha Sharma,1,26256,0.05
+2026-09-25,INV-1852,Soundbar 2.1,Audio,Gaya,Neha Sharma,4,17120,0.23
+2026-09-25,INV-1853,HP Pavilion 15,Laptops,Patna,Ravi Verma,1,112861,0.05
+2026-09-26,INV-1854,Redmi Note 13,Mobiles,Bhagalpur,Mohd. Imran,2,53499,0.08
+2026-09-26,INV-1855,Wired Headphones,Audio,Patna,Pooja Kumari,1,1598,0.22
+2026-09-26,INV-1856,Pixel 8a,Mobiles,Bhagalpur,Anita Singh,2,43417,0.01
+2026-09-26,INV-1857,Electric Kettle 1.5L,Home Appliances,Muzaffarpur,Sanjay Gupta,1,39371,0.02
+2026-09-26,INV-1858,Ceiling Fan 1200mm,Home Appliances,Muzaffarpur,Neha Sharma,2,13947,0.03
+2026-09-26,INV-1859,Ceiling Fan 1200mm,Home Appliances,Patna,Mohd. Imran,1,27496,0.05
+2026-09-27,INV-1860,OnePlus Nord 4,Mobiles,Patna,Ravi Verma,1,16670,0.06
+2026-09-27,INV-1861,HDMI Cable 2m,Accessories,Patna,Pooja Kumari,7,2495,0.02
+2026-09-27,INV-1862,65W GaN Charger,Accessories,Muzaffarpur,Pooja Kumari,9,2207,0.01
+2026-09-27,INV-1863,ThinkPad E14,Laptops,Patna,Sanjay Gupta,1,52853,0.03
+2026-09-27,INV-1864,65W GaN Charger,Accessories,Muzaffarpur,Mohd. Imran,2,2998,0.05
+2026-09-27,INV-1865,Bluetooth Earbuds,Accessories,Patna,Sanjay Gupta,10,896,0.0
+2026-09-28,INV-1866,Home Theatre 5.1,Audio,Gaya,Mohd. Imran,3,20824,0.17
+2026-09-28,INV-1867,Redmi Note 13,Mobiles,Patna,Anita Singh,3,49171,0.04
+2026-09-28,INV-1868,Oppo Reno 12,Mobiles,Gaya,Ravi Verma,4,27081,0.07
+2026-09-28,INV-1869,OnePlus Nord 4,Mobiles,Gaya,Anita Singh,2,35762,0.07
+2026-09-29,INV-1870,Galaxy A55,Mobiles,Gaya,Mohd. Imran,4,52835,0.02
+2026-09-29,INV-1871,LED TV 43in,Home Appliances,Gaya,Neha Sharma,1,33083,0.07
+2026-09-29,INV-1872,Bluetooth Speaker,Audio,Gaya,Pooja Kumari,3,4576,0.12
+2026-09-29,INV-1873,Bluetooth Speaker,Audio,Patna,Mohd. Imran,3,21788,0.11
+2026-09-30,INV-1874,Dell Inspiron 15,Laptops,Bhagalpur,Anita Singh,2,116615,0.09
+2026-09-30,INV-1875,Lenovo IdeaPad 5,Laptops,Gaya,Sanjay Gupta,2,69480,0.06
+2026-09-30,INV-1876,Bluetooth Earbuds,Accessories,Muzaffarpur,Pooja Kumari,4,1358,0.0
+2026-09-30,INV-1877,HP Pavilion 15,Laptops,Bhagalpur,Pooja Kumari,2,65541,0.04
+2026-09-30,INV-1878,Lenovo IdeaPad 5,Laptops,Bhagalpur,Pooja Kumari,1,57110,0.06
+2026-06-18,INV-1879,ThinkPad E14,Laptops,Patna,Ravi Verma,200,54999,0.05
