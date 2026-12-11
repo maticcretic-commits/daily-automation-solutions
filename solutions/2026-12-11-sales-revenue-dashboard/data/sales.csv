@@ -1,0 +1,934 @@
+date,invoice,customer,product,category,region,qty,unit_price,discount_pct
+2026-04-01,INV-2001,Best Denki,ThinkPad E14,Laptops,East,2,1993,0.07
+2026-04-01,INV-2002,Harvey Norman SG,Lenovo IdeaPad 5,Laptops,West,1,2566,0.06
+2026-04-01,INV-2003,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,3,2181,0.07
+2026-04-01,INV-2004,Sim Lim Traders,Wireless Mouse,Accessories,Central,3,43,0.01
+2026-04-01,INV-2005,Harvey Norman SG,USB-C Cable 1m,Accessories,West,12,38,0.04
+2026-04-02,INV-2006,KL Gadget World,MacBook Air M3,Laptops,North-East,3,1462,0.03
+2026-04-02,INV-2007,Challenger Retail,Power Bank 20000mAh,Accessories,Central,13,66,0.01
+2026-04-02,INV-2008,Harvey Norman SG,OnePlus Nord 4,Mobiles,West,4,686,0.06
+2026-04-02,INV-2009,Courts Megastore,Bluetooth Earbuds,Accessories,Central,3,41,0.02
+2026-04-03,INV-2010,Harvey Norman SG,Power Bank 20000mAh,Accessories,West,11,57,0.05
+2026-04-03,INV-2011,Best Denki,Dell Inspiron 15,Laptops,East,3,1117,0.06
+2026-04-03,INV-2012,Mustafa Centre,OnePlus Nord 4,Mobiles,Central,3,772,0.04
+2026-04-03,INV-2013,Gain City,Laptop Sleeve 15in,Accessories,North,2,85,0.04
+2026-04-03,INV-2014,Harvey Norman SG,ASUS Vivobook 16,Laptops,West,2,2427,0.06
+2026-04-04,INV-2015,KL Gadget World,iPhone 13,Mobiles,North-East,5,745,0.07
+2026-04-04,INV-2016,Mustafa Centre,Vivo V40,Mobiles,Central,4,715,0.07
+2026-04-04,INV-2017,Harvey Norman SG,Power Bank 20000mAh,Accessories,West,12,93,0.02
+2026-04-04,INV-2018,Courts Megastore,Oppo Reno 12,Mobiles,Central,6,835,0.07
+2026-04-04,INV-2019,Harvey Norman SG,Dell Inspiron 15,Laptops,West,3,2324,0.05
+2026-04-04,INV-2020,Courts Megastore,ThinkPad E14,Laptops,Central,1,1260,0.07
+2026-04-05,INV-2021,Best Denki,USB-C Cable 1m,Accessories,East,2,28,0.04
+2026-04-05,INV-2022,Challenger Retail,Air Cooler 90L,Home Appliances,Central,4,517,0.02
+2026-04-05,INV-2023,Best Denki,Lenovo IdeaPad 5,Laptops,East,2,1218,0.01
+2026-04-05,INV-2024,Sim Lim Traders,Soundbar 5.1,Audio,Central,7,274,0.09
+2026-04-05,INV-2025,Audio House,Galaxy A55,Mobiles,Central,2,1373,0.02
+2026-04-05,INV-2026,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,3,757,0.08
+2026-04-06,INV-2027,Mustafa Centre,ASUS Vivobook 16,Laptops,Central,2,2806,0.07
+2026-04-06,INV-2028,Mustafa Centre,Vivo V40,Mobiles,Central,6,1410,0.05
+2026-04-06,INV-2029,KL Gadget World,OnePlus Nord 4,Mobiles,North-East,6,1413,0.04
+2026-04-06,INV-2030,JB Electronics Mart,ThinkPad E14,Laptops,North,3,2708,0.04
+2026-04-07,INV-2031,Gain City,Bluetooth Earbuds,Accessories,North,20,31,0.0
+2026-04-07,INV-2032,Harvey Norman SG,Party Speaker,Audio,West,6,60,0.07
+2026-04-07,INV-2033,Best Denki,Power Bank 20000mAh,Accessories,East,2,8,0.04
+2026-04-07,INV-2034,Penang Tech Hub,Bluetooth Speaker,Audio,North-East,6,161,0.08
+2026-04-08,INV-2035,Courts Megastore,Galaxy A55,Mobiles,Central,2,1262,0.04
+2026-04-08,INV-2036,Courts Megastore,65W GaN Charger,Accessories,Central,4,86,0.04
+2026-04-08,INV-2037,JB Electronics Mart,Ceiling Fan 1200mm,Home Appliances,North,4,544,0.08
+2026-04-08,INV-2038,Challenger Retail,Ceiling Fan 1200mm,Home Appliances,Central,4,537,0.01
+2026-04-09,INV-2039,Harvey Norman SG,65W GaN Charger,Accessories,West,5,90,0.01
+2026-04-09,INV-2040,KL Gadget World,Keyboard Combo,Accessories,North-East,4,83,0.02
+2026-04-09,INV-2041,Gain City,Laptop Sleeve 15in,Accessories,North,11,63,0.01
+2026-04-09,INV-2042,Mustafa Centre,Soundbar 5.1,Audio,Central,4,169,0.01
+2026-04-10,INV-2043,Mustafa Centre,Soundbar 5.1,Audio,Central,5,439,0.05
+2026-04-10,INV-2044,Best Denki,Pixel 8a,Mobiles,East,6,524,0.0
+2026-04-10,INV-2045,Tampines Mobile Point,Wired Headphones,Audio,East,7,237,0.03
+2026-04-10,INV-2046,Harvey Norman SG,Lenovo IdeaPad 5,Laptops,West,2,1840,0.09
+2026-04-11,INV-2047,Gain City,iPhone 13,Mobiles,North,5,455,0.06
+2026-04-11,INV-2048,Courts Megastore,Galaxy A55,Mobiles,Central,2,348,0.05
+2026-04-11,INV-2049,Courts Megastore,Power Bank 20000mAh,Accessories,Central,6,63,0.0
+2026-04-11,INV-2050,Courts Megastore,Redmi Note 13,Mobiles,Central,1,1296,0.03
+2026-04-11,INV-2051,Courts Megastore,Wireless Mouse,Accessories,Central,13,43,0.02
+2026-04-11,INV-2052,Best Denki,Mixer Grinder 750W,Home Appliances,East,2,33,0.04
+2026-04-11,INV-2053,Courts Megastore,Soundbar 5.1,Audio,Central,6,164,0.01
+2026-04-12,INV-2054,Harvey Norman SG,Dell Inspiron 15,Laptops,West,2,2017,0.08
+2026-04-12,INV-2055,Gain City,Bluetooth Speaker,Audio,North,6,188,0.09
+2026-04-12,INV-2056,Best Denki,Galaxy A55,Mobiles,East,1,490,0.04
+2026-04-12,INV-2057,Challenger Retail,Oppo Reno 12,Mobiles,Central,1,1363,0.07
+2026-04-12,INV-2058,Courts Megastore,Party Speaker,Audio,Central,3,187,0.02
+2026-04-12,INV-2059,Audio House,ThinkPad E14,Laptops,Central,1,1901,0.03
+2026-04-13,INV-2060,Best Denki,Dell Inspiron 15,Laptops,East,1,1303,0.02
+2026-04-13,INV-2061,Audio House,Lenovo IdeaPad 5,Laptops,Central,1,969,0.02
+2026-04-13,INV-2062,Harvey Norman SG,Oppo Reno 12,Mobiles,West,3,1057,0.04
+2026-04-13,INV-2063,Challenger Retail,Soundbar 5.1,Audio,Central,1,208,0.04
+2026-04-14,INV-2064,Harvey Norman SG,Lenovo IdeaPad 5,Laptops,West,2,1219,0.03
+2026-04-14,INV-2065,Best Denki,Soundbar 5.1,Audio,East,2,45,0.06
+2026-04-14,INV-2066,Mustafa Centre,Bluetooth Speaker,Audio,Central,1,352,0.1
+2026-04-14,INV-2067,Gain City,ASUS Vivobook 16,Laptops,North,2,2538,0.05
+2026-04-15,INV-2068,Challenger Retail,Oppo Reno 12,Mobiles,Central,6,725,0.03
+2026-04-15,INV-2069,Penang Tech Hub,HDMI Cable 2m,Accessories,North-East,1,38,0.05
+2026-04-15,INV-2070,Challenger Retail,Induction Cooktop,Home Appliances,Central,4,237,0.03
+2026-04-15,INV-2071,Sim Lim Traders,Home Theatre 5.1,Audio,Central,6,338,0.08
+2026-04-15,INV-2072,Best Denki,MacBook Air M3,Laptops,East,2,1731,0.02
+2026-04-16,INV-2073,Best Denki,Wireless Mouse,Accessories,East,1,60,0.05
+2026-04-16,INV-2074,Audio House,Galaxy A55,Mobiles,Central,2,1007,0.02
+2026-04-16,INV-2075,Mustafa Centre,Vivo V40,Mobiles,Central,6,869,0.0
+2026-04-16,INV-2076,Sim Lim Traders,OnePlus Nord 4,Mobiles,Central,3,790,0.02
+2026-04-17,INV-2077,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,2,273,0.07
+2026-04-17,INV-2078,Best Denki,Electric Kettle 1.5L,Home Appliances,East,4,56,0.04
+2026-04-17,INV-2079,JB Electronics Mart,MacBook Air M3,Laptops,North,1,2615,0.09
+2026-04-17,INV-2080,JB Electronics Mart,Keyboard Combo,Accessories,North,15,25,0.04
+2026-04-18,INV-2081,Courts Megastore,ThinkPad E14,Laptops,Central,1,2932,0.07
+2026-04-18,INV-2082,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,2,778,0.04
+2026-04-18,INV-2083,Gain City,Party Speaker,Audio,North,6,358,0.03
+2026-04-18,INV-2084,JB Electronics Mart,ASUS Vivobook 16,Laptops,North,3,1730,0.05
+2026-04-18,INV-2085,Courts Megastore,Galaxy A55,Mobiles,Central,4,637,0.06
+2026-04-18,INV-2086,Courts Megastore,Keyboard Combo,Accessories,Central,4,70,0.02
+2026-04-19,INV-2087,Harvey Norman SG,HP Pavilion 15,Laptops,West,3,1973,0.0
+2026-04-19,INV-2088,Harvey Norman SG,Realme 12 Pro,Mobiles,West,6,1386,0.02
+2026-04-19,INV-2089,Tampines Mobile Point,Home Theatre 5.1,Audio,East,8,162,0.08
+2026-04-19,INV-2090,Challenger Retail,MacBook Air M3,Laptops,Central,1,838,0.06
+2026-04-19,INV-2091,JB Electronics Mart,MacBook Air M3,Laptops,North,3,1769,0.04
+2026-04-19,INV-2092,Challenger Retail,HP Pavilion 15,Laptops,Central,2,2717,0.07
+2026-04-20,INV-2093,Harvey Norman SG,Electric Kettle 1.5L,Home Appliances,West,1,900,0.04
+2026-04-20,INV-2094,Gain City,HP Pavilion 15,Laptops,North,3,1233,0.0
+2026-04-20,INV-2095,Audio House,Power Bank 20000mAh,Accessories,Central,16,37,0.0
+2026-04-20,INV-2096,Challenger Retail,Power Bank 20000mAh,Accessories,Central,6,49,0.05
+2026-04-21,INV-2097,Best Denki,Air Cooler 90L,Home Appliances,East,2,708,0.08
+2026-04-21,INV-2098,Courts Megastore,HP Pavilion 15,Laptops,Central,1,1251,0.06
+2026-04-21,INV-2099,Courts Megastore,MacBook Air M3,Laptops,Central,2,2679,0.04
+2026-04-21,INV-2100,Penang Tech Hub,HDMI Cable 2m,Accessories,North-East,10,31,0.01
+2026-04-22,INV-2101,Harvey Norman SG,Soundbar 5.1,Audio,West,6,379,0.06
+2026-04-22,INV-2102,Harvey Norman SG,Party Speaker,Audio,West,6,304,0.02
+2026-04-22,INV-2103,Audio House,HDMI Cable 2m,Accessories,Central,9,34,0.01
+2026-04-22,INV-2104,Best Denki,HP Pavilion 15,Laptops,East,1,1498,0.03
+2026-04-22,INV-2105,Harvey Norman SG,65W GaN Charger,Accessories,West,18,29,0.05
+2026-04-23,INV-2106,Gain City,Ceiling Fan 1200mm,Home Appliances,North,4,1005,0.02
+2026-04-23,INV-2107,Gain City,Air Cooler 90L,Home Appliances,North,2,137,0.07
+2026-04-23,INV-2108,Challenger Retail,HDMI Cable 2m,Accessories,Central,17,34,0.03
+2026-04-23,INV-2109,Courts Megastore,Ceiling Fan 1200mm,Home Appliances,Central,1,712,0.07
+2026-04-23,INV-2110,Courts Megastore,Bluetooth Speaker,Audio,Central,5,61,0.03
+2026-04-24,INV-2111,Gain City,Keyboard Combo,Accessories,North,20,48,0.04
+2026-04-24,INV-2112,Sim Lim Traders,Party Speaker,Audio,Central,7,181,0.06
+2026-04-24,INV-2113,Penang Tech Hub,Laptop Sleeve 15in,Accessories,North-East,2,98,0.05
+2026-04-24,INV-2114,Best Denki,Laptop Sleeve 15in,Accessories,East,3,87,0.01
+2026-04-25,INV-2115,Best Denki,65W GaN Charger,Accessories,East,10,47,0.05
+2026-04-25,INV-2116,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,1,949,0.03
+2026-04-25,INV-2117,Challenger Retail,Home Theatre 5.1,Audio,Central,2,147,0.01
+2026-04-25,INV-2118,Gain City,LED TV 43in,Home Appliances,North,1,905,0.01
+2026-04-25,INV-2119,JB Electronics Mart,ThinkPad E14,Laptops,North,1,1279,0.01
+2026-04-25,INV-2120,Challenger Retail,Pixel 8a,Mobiles,Central,4,681,0.03
+2026-04-25,INV-2121,Harvey Norman SG,Induction Cooktop,Home Appliances,West,1,743,0.04
+2026-04-26,INV-2122,Harvey Norman SG,Lenovo IdeaPad 5,Laptops,West,2,1886,0.01
+2026-04-26,INV-2123,JB Electronics Mart,Pixel 8a,Mobiles,North,6,893,0.03
+2026-04-26,INV-2124,Courts Megastore,Bluetooth Speaker,Audio,Central,7,89,0.01
+2026-04-26,INV-2125,Harvey Norman SG,Air Cooler 90L,Home Appliances,West,1,267,0.01
+2026-04-26,INV-2126,Gain City,ASUS Vivobook 16,Laptops,North,3,2256,0.02
+2026-04-26,INV-2127,Sim Lim Traders,Air Cooler 90L,Home Appliances,Central,2,852,0.03
+2026-04-27,INV-2128,KL Gadget World,Keyboard Combo,Accessories,North-East,6,15,0.04
+2026-04-27,INV-2129,Challenger Retail,Ceiling Fan 1200mm,Home Appliances,Central,1,444,0.05
+2026-04-27,INV-2130,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,1,498,0.0
+2026-04-27,INV-2131,Sim Lim Traders,Pixel 8a,Mobiles,Central,6,373,0.01
+2026-04-28,INV-2132,Gain City,Induction Cooktop,Home Appliances,North,3,235,0.02
+2026-04-28,INV-2133,Sim Lim Traders,Wireless Mouse,Accessories,Central,19,49,0.04
+2026-04-28,INV-2134,Gain City,Dell Inspiron 15,Laptops,North,1,2017,0.05
+2026-04-28,INV-2135,Harvey Norman SG,Bluetooth Speaker,Audio,West,8,34,0.02
+2026-04-29,INV-2136,Penang Tech Hub,Party Speaker,Audio,North-East,6,355,0.0
+2026-04-29,INV-2137,Harvey Norman SG,Power Bank 20000mAh,Accessories,West,13,61,0.02
+2026-04-29,INV-2138,Courts Megastore,ThinkPad E14,Laptops,Central,3,2970,0.09
+2026-04-29,INV-2139,Courts Megastore,MacBook Air M3,Laptops,Central,3,1374,0.05
+2026-04-30,INV-2140,Harvey Norman SG,Bluetooth Speaker,Audio,West,4,132,0.1
+2026-04-30,INV-2141,Harvey Norman SG,Galaxy A55,Mobiles,West,4,1441,0.07
+2026-04-30,INV-2142,Harvey Norman SG,Home Theatre 5.1,Audio,West,8,397,0.04
+2026-04-30,INV-2143,Challenger Retail,Bluetooth Earbuds,Accessories,Central,12,74,0.03
+2026-05-01,INV-2144,Courts Megastore,Bluetooth Speaker,Audio,Central,7,360,0.06
+2026-05-01,INV-2145,Courts Megastore,OnePlus Nord 4,Mobiles,Central,5,1379,0.05
+2026-05-01,INV-2146,KL Gadget World,Wired Headphones,Audio,North-East,7,499,0.04
+2026-05-01,INV-2147,Harvey Norman SG,iPhone 13,Mobiles,West,6,916,0.07
+2026-05-02,INV-2148,Sim Lim Traders,Oppo Reno 12,Mobiles,Central,1,1447,0.04
+2026-05-02,INV-2149,Gain City,ASUS Vivobook 16,Laptops,North,1,2756,0.01
+2026-05-02,INV-2150,KL Gadget World,ASUS Vivobook 16,Laptops,North-East,2,1449,0.04
+2026-05-02,INV-2151,KL Gadget World,Redmi Note 13,Mobiles,North-East,5,1383,0.02
+2026-05-02,INV-2152,Mustafa Centre,Soundbar 2.1,Audio,Central,4,124,0.02
+2026-05-02,INV-2153,Sim Lim Traders,Dell Inspiron 15,Laptops,Central,1,2298,0.06
+2026-05-02,INV-2154,Penang Tech Hub,Pixel 8a,Mobiles,North-East,3,799,0.01
+2026-05-03,INV-2155,KL Gadget World,Mixer Grinder 750W,Home Appliances,North-East,2,590,0.08
+2026-05-03,INV-2156,Challenger Retail,Ceiling Fan 1200mm,Home Appliances,Central,1,201,0.07
+2026-05-03,INV-2157,Courts Megastore,Realme 12 Pro,Mobiles,Central,3,431,0.07
+2026-05-03,INV-2158,Harvey Norman SG,Party Speaker,Audio,West,6,403,0.08
+2026-05-03,INV-2159,Penang Tech Hub,Home Theatre 5.1,Audio,North-East,1,259,0.07
+2026-05-03,INV-2160,JB Electronics Mart,Wired Headphones,Audio,North,2,97,0.02
+2026-05-04,INV-2161,Best Denki,Home Theatre 5.1,Audio,East,6,200,0.01
+2026-05-04,INV-2162,Best Denki,Galaxy A55,Mobiles,East,2,1152,0.03
+2026-05-04,INV-2163,Courts Megastore,Bluetooth Speaker,Audio,Central,4,133,0.02
+2026-05-04,INV-2164,Best Denki,MacBook Air M3,Laptops,East,3,2041,0.0
+2026-05-05,INV-2165,Harvey Norman SG,OnePlus Nord 4,Mobiles,West,6,521,0.06
+2026-05-05,INV-2166,Best Denki,65W GaN Charger,Accessories,East,16,30,0.03
+2026-05-05,INV-2167,Courts Megastore,MacBook Air M3,Laptops,Central,3,1472,0.09
+2026-05-05,INV-2168,KL Gadget World,Oppo Reno 12,Mobiles,North-East,6,1343,0.07
+2026-05-06,INV-2169,Courts Megastore,Keyboard Combo,Accessories,Central,17,6,0.02
+2026-05-06,INV-2170,Best Denki,Induction Cooktop,Home Appliances,East,1,44,0.06
+2026-05-06,INV-2171,Harvey Norman SG,Ceiling Fan 1200mm,Home Appliances,West,1,1160,0.06
+2026-05-06,INV-2172,Harvey Norman SG,Party Speaker,Audio,West,6,485,0.05
+2026-05-07,INV-2173,Mustafa Centre,Mixer Grinder 750W,Home Appliances,Central,2,695,0.02
+2026-05-07,INV-2174,JB Electronics Mart,MacBook Air M3,Laptops,North,3,2328,0.01
+2026-05-07,INV-2175,JB Electronics Mart,Pixel 8a,Mobiles,North,1,282,0.04
+2026-05-07,INV-2176,Courts Megastore,Induction Cooktop,Home Appliances,Central,2,314,0.08
+2026-05-08,INV-2177,Penang Tech Hub,Laptop Sleeve 15in,Accessories,North-East,13,9,0.04
+2026-05-08,INV-2178,Courts Megastore,Soundbar 2.1,Audio,Central,8,222,0.06
+2026-05-08,INV-2179,Harvey Norman SG,Wireless Mouse,Accessories,West,9,70,0.04
+2026-05-08,INV-2180,Challenger Retail,LED TV 43in,Home Appliances,Central,4,781,0.07
+2026-05-09,INV-2181,Challenger Retail,65W GaN Charger,Accessories,Central,4,85,0.04
+2026-05-09,INV-2182,KL Gadget World,OnePlus Nord 4,Mobiles,North-East,5,1189,0.01
+2026-05-09,INV-2183,Courts Megastore,Vivo V40,Mobiles,Central,4,1373,0.02
+2026-05-09,INV-2184,Courts Megastore,Oppo Reno 12,Mobiles,Central,6,1472,0.07
+2026-05-09,INV-2185,Best Denki,Ceiling Fan 1200mm,Home Appliances,East,2,1081,0.03
+2026-05-09,INV-2186,Challenger Retail,Power Bank 20000mAh,Accessories,Central,15,34,0.05
+2026-05-10,INV-2187,Mustafa Centre,Induction Cooktop,Home Appliances,Central,4,364,0.09
+2026-05-10,INV-2188,Gain City,USB-C Cable 1m,Accessories,North,18,94,0.0
+2026-05-10,INV-2189,Harvey Norman SG,Ceiling Fan 1200mm,Home Appliances,West,1,1197,0.03
+2026-05-10,INV-2190,Penang Tech Hub,iPhone 13,Mobiles,North-East,6,521,0.08
+2026-05-10,INV-2191,Mustafa Centre,Bluetooth Earbuds,Accessories,Central,11,70,0.03
+2026-05-10,INV-2192,Challenger Retail,Laptop Sleeve 15in,Accessories,Central,18,69,0.03
+2026-05-11,INV-2193,Gain City,OnePlus Nord 4,Mobiles,North,3,1470,0.02
+2026-05-11,INV-2194,Challenger Retail,Air Cooler 90L,Home Appliances,Central,3,529,0.06
+2026-05-11,INV-2195,Challenger Retail,Mixer Grinder 750W,Home Appliances,Central,1,514,0.07
+2026-05-11,INV-2196,Mustafa Centre,HDMI Cable 2m,Accessories,Central,3,37,0.01
+2026-05-12,INV-2197,Challenger Retail,Soundbar 5.1,Audio,Central,5,145,0.02
+2026-05-12,INV-2198,Audio House,Air Cooler 90L,Home Appliances,Central,4,847,0.06
+2026-05-12,INV-2199,Courts Megastore,ASUS Vivobook 16,Laptops,Central,3,1833,0.06
+2026-05-12,INV-2200,Gain City,USB-C Cable 1m,Accessories,North,10,13,0.01
+2026-05-12,INV-2201,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,1,1291,0.06
+2026-05-13,INV-2202,Audio House,Soundbar 2.1,Audio,Central,4,77,0.08
+2026-05-13,INV-2203,Challenger Retail,Wired Headphones,Audio,Central,1,475,0.03
+2026-05-13,INV-2204,JB Electronics Mart,Soundbar 5.1,Audio,North,2,464,0.06
+2026-05-13,INV-2205,Harvey Norman SG,Soundbar 2.1,Audio,West,7,432,0.03
+2026-05-13,INV-2206,Courts Megastore,Pixel 8a,Mobiles,Central,1,1210,0.0
+2026-05-14,INV-2207,Challenger Retail,OnePlus Nord 4,Mobiles,Central,6,764,0.04
+2026-05-14,INV-2208,Challenger Retail,Air Cooler 90L,Home Appliances,Central,1,849,0.04
+2026-05-14,INV-2209,Harvey Norman SG,Galaxy A55,Mobiles,West,1,614,0.07
+2026-05-14,INV-2210,KL Gadget World,Electric Kettle 1.5L,Home Appliances,North-East,3,1174,0.09
+2026-05-14,INV-2211,Courts Megastore,Bluetooth Earbuds,Accessories,Central,6,96,0.05
+2026-05-15,INV-2212,Challenger Retail,Lenovo IdeaPad 5,Laptops,Central,2,854,0.03
+2026-05-15,INV-2213,Audio House,Mixer Grinder 750W,Home Appliances,Central,4,1077,0.09
+2026-05-15,INV-2214,Gain City,Lenovo IdeaPad 5,Laptops,North,1,2554,0.04
+2026-05-15,INV-2215,Challenger Retail,Induction Cooktop,Home Appliances,Central,2,1168,0.04
+2026-05-16,INV-2216,Mustafa Centre,LED TV 43in,Home Appliances,Central,2,1035,0.05
+2026-05-16,INV-2217,Courts Megastore,Realme 12 Pro,Mobiles,Central,6,649,0.05
+2026-05-16,INV-2218,JB Electronics Mart,Party Speaker,Audio,North,1,159,0.06
+2026-05-16,INV-2219,Best Denki,Pixel 8a,Mobiles,East,6,498,0.07
+2026-05-16,INV-2220,KL Gadget World,Bluetooth Earbuds,Accessories,North-East,20,81,0.03
+2026-05-16,INV-2221,Challenger Retail,USB-C Cable 1m,Accessories,Central,2,19,0.0
+2026-05-16,INV-2222,Best Denki,Lenovo IdeaPad 5,Laptops,East,1,1192,0.06
+2026-05-17,INV-2223,Audio House,Redmi Note 13,Mobiles,Central,2,1027,0.04
+2026-05-17,INV-2224,JB Electronics Mart,Electric Kettle 1.5L,Home Appliances,North,3,345,0.02
+2026-05-17,INV-2225,Challenger Retail,ASUS Vivobook 16,Laptops,Central,2,2680,0.01
+2026-05-17,INV-2226,JB Electronics Mart,Induction Cooktop,Home Appliances,North,1,934,0.06
+2026-05-17,INV-2227,Harvey Norman SG,Laptop Sleeve 15in,Accessories,West,15,51,0.0
+2026-05-17,INV-2228,Sim Lim Traders,Oppo Reno 12,Mobiles,Central,5,268,0.07
+2026-05-18,INV-2229,Gain City,iPhone 13,Mobiles,North,6,1389,0.03
+2026-05-18,INV-2230,Courts Megastore,ASUS Vivobook 16,Laptops,Central,3,1127,0.06
+2026-05-18,INV-2231,Courts Megastore,ASUS Vivobook 16,Laptops,Central,3,1739,0.1
+2026-05-18,INV-2232,Sim Lim Traders,Keyboard Combo,Accessories,Central,6,25,0.04
+2026-05-18,INV-2233,Courts Megastore,Ceiling Fan 1200mm,Home Appliances,Central,2,292,0.02
+2026-05-19,INV-2234,Best Denki,ThinkPad E14,Laptops,East,2,1496,0.04
+2026-05-19,INV-2235,Audio House,ThinkPad E14,Laptops,Central,3,2333,0.01
+2026-05-19,INV-2236,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,2,250,0.08
+2026-05-19,INV-2237,Sim Lim Traders,Oppo Reno 12,Mobiles,Central,6,575,0.0
+2026-05-20,INV-2238,Mustafa Centre,Air Cooler 90L,Home Appliances,Central,4,989,0.04
+2026-05-20,INV-2239,Mustafa Centre,HDMI Cable 2m,Accessories,Central,10,95,0.02
+2026-05-20,INV-2240,Harvey Norman SG,USB-C Cable 1m,Accessories,West,5,65,0.02
+2026-05-20,INV-2241,Courts Megastore,HP Pavilion 15,Laptops,Central,2,1335,0.0
+2026-05-21,INV-2242,Harvey Norman SG,HP Pavilion 15,Laptops,West,3,2541,0.03
+2026-05-21,INV-2243,Harvey Norman SG,HP Pavilion 15,Laptops,West,2,1474,0.08
+2026-05-21,INV-2244,Gain City,Realme 12 Pro,Mobiles,North,2,541,0.07
+2026-05-21,INV-2245,Harvey Norman SG,USB-C Cable 1m,Accessories,West,17,52,0.04
+2026-05-22,INV-2246,Courts Megastore,65W GaN Charger,Accessories,Central,4,18,0.01
+2026-05-22,INV-2247,Courts Megastore,Realme 12 Pro,Mobiles,Central,5,1097,0.01
+2026-05-22,INV-2248,Penang Tech Hub,Wired Headphones,Audio,North-East,5,441,0.05
+2026-05-22,INV-2249,Tampines Mobile Point,iPhone 13,Mobiles,East,2,1138,0.07
+2026-05-23,INV-2250,Audio House,MacBook Air M3,Laptops,Central,2,2827,0.07
+2026-05-23,INV-2251,Audio House,MacBook Air M3,Laptops,Central,2,1325,0.04
+2026-05-23,INV-2252,Best Denki,Mixer Grinder 750W,Home Appliances,East,4,287,0.09
+2026-05-23,INV-2253,Harvey Norman SG,OnePlus Nord 4,Mobiles,West,4,1276,0.08
+2026-05-23,INV-2254,Tampines Mobile Point,Redmi Note 13,Mobiles,East,3,1023,0.05
+2026-05-23,INV-2255,Sim Lim Traders,OnePlus Nord 4,Mobiles,Central,2,1400,0.03
+2026-05-23,INV-2256,Best Denki,Lenovo IdeaPad 5,Laptops,East,3,1876,0.06
+2026-05-24,INV-2257,Challenger Retail,Bluetooth Earbuds,Accessories,Central,12,60,0.04
+2026-05-24,INV-2258,Gain City,Dell Inspiron 15,Laptops,North,2,2949,0.09
+2026-05-24,INV-2259,Best Denki,Power Bank 20000mAh,Accessories,East,11,23,0.03
+2026-05-24,INV-2260,Harvey Norman SG,LED TV 43in,Home Appliances,West,2,705,0.09
+2026-05-24,INV-2261,Audio House,Soundbar 5.1,Audio,Central,8,349,0.04
+2026-05-24,INV-2262,Penang Tech Hub,Power Bank 20000mAh,Accessories,North-East,19,56,0.04
+2026-05-24,INV-2263,Tampines Mobile Point,ASUS Vivobook 16,Laptops,East,3,1033,0.02
+2026-05-25,INV-2264,Challenger Retail,Home Theatre 5.1,Audio,Central,3,186,0.08
+2026-05-25,INV-2265,Harvey Norman SG,Realme 12 Pro,Mobiles,West,2,1288,0.01
+2026-05-25,INV-2266,Challenger Retail,65W GaN Charger,Accessories,Central,14,97,0.0
+2026-05-25,INV-2267,Challenger Retail,Redmi Note 13,Mobiles,Central,3,584,0.07
+2026-05-26,INV-2268,KL Gadget World,Galaxy A55,Mobiles,North-East,5,1256,0.08
+2026-05-26,INV-2269,Challenger Retail,Bluetooth Earbuds,Accessories,Central,4,62,0.04
+2026-05-26,INV-2270,Gain City,Realme 12 Pro,Mobiles,North,2,1183,0.05
+2026-05-26,INV-2271,Courts Megastore,Soundbar 5.1,Audio,Central,4,148,0.02
+2026-05-27,INV-2272,Harvey Norman SG,ASUS Vivobook 16,Laptops,West,2,1426,0.05
+2026-05-27,INV-2273,Penang Tech Hub,Vivo V40,Mobiles,North-East,2,376,0.08
+2026-05-27,INV-2274,Harvey Norman SG,Laptop Sleeve 15in,Accessories,West,14,15,0.01
+2026-05-27,INV-2275,Audio House,Vivo V40,Mobiles,Central,5,1109,0.08
+2026-05-27,INV-2276,Challenger Retail,65W GaN Charger,Accessories,Central,2,99,0.04
+2026-05-28,INV-2277,Courts Megastore,Induction Cooktop,Home Appliances,Central,1,799,0.05
+2026-05-28,INV-2278,JB Electronics Mart,65W GaN Charger,Accessories,North,4,27,0.03
+2026-05-28,INV-2279,Audio House,Power Bank 20000mAh,Accessories,Central,20,43,0.01
+2026-05-28,INV-2280,Best Denki,Party Speaker,Audio,East,7,442,0.05
+2026-05-28,INV-2281,Sim Lim Traders,Induction Cooktop,Home Appliances,Central,2,918,0.07
+2026-05-29,INV-2282,Courts Megastore,Soundbar 5.1,Audio,Central,2,114,0.01
+2026-05-29,INV-2283,JB Electronics Mart,Bluetooth Earbuds,Accessories,North,15,51,0.0
+2026-05-29,INV-2284,Challenger Retail,USB-C Cable 1m,Accessories,Central,4,32,0.04
+2026-05-29,INV-2285,Challenger Retail,Wired Headphones,Audio,Central,1,280,0.06
+2026-05-30,INV-2286,Challenger Retail,iPhone 13,Mobiles,Central,1,823,0.07
+2026-05-30,INV-2287,Gain City,Bluetooth Earbuds,Accessories,North,4,26,0.01
+2026-05-30,INV-2288,Challenger Retail,Pixel 8a,Mobiles,Central,2,460,0.04
+2026-05-30,INV-2289,KL Gadget World,Redmi Note 13,Mobiles,North-East,1,1042,0.08
+2026-05-30,INV-2290,KL Gadget World,Lenovo IdeaPad 5,Laptops,North-East,1,1751,0.1
+2026-05-30,INV-2291,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,2,2949,0.07
+2026-05-31,INV-2292,Tampines Mobile Point,Bluetooth Earbuds,Accessories,East,15,84,0.04
+2026-05-31,INV-2293,Audio House,HP Pavilion 15,Laptops,Central,2,2051,0.09
+2026-05-31,INV-2294,Courts Megastore,Pixel 8a,Mobiles,Central,4,240,0.02
+2026-05-31,INV-2295,JB Electronics Mart,Power Bank 20000mAh,Accessories,North,12,29,0.01
+2026-05-31,INV-2296,Best Denki,Dell Inspiron 15,Laptops,East,3,2721,0.01
+2026-05-31,INV-2297,Courts Megastore,Mixer Grinder 750W,Home Appliances,Central,2,562,0.05
+2026-06-01,INV-2298,Gain City,OnePlus Nord 4,Mobiles,North,6,369,0.06
+2026-06-01,INV-2299,JB Electronics Mart,Soundbar 2.1,Audio,North,2,336,0.1
+2026-06-01,INV-2300,Sim Lim Traders,Bluetooth Speaker,Audio,Central,8,350,0.04
+2026-06-01,INV-2301,Courts Megastore,Vivo V40,Mobiles,Central,4,551,0.03
+2026-06-01,INV-2302,Challenger Retail,MacBook Air M3,Laptops,Central,1,2470,0.02
+2026-06-02,INV-2303,Challenger Retail,Realme 12 Pro,Mobiles,Central,2,831,0.06
+2026-06-02,INV-2304,Challenger Retail,Realme 12 Pro,Mobiles,Central,5,1087,0.05
+2026-06-02,INV-2305,Challenger Retail,Electric Kettle 1.5L,Home Appliances,Central,1,1127,0.03
+2026-06-02,INV-2306,Sim Lim Traders,Party Speaker,Audio,Central,5,52,0.02
+2026-06-03,INV-2307,Audio House,iPhone 13,Mobiles,Central,4,984,0.02
+2026-06-03,INV-2308,Harvey Norman SG,Realme 12 Pro,Mobiles,West,5,701,0.0
+2026-06-03,INV-2309,Courts Megastore,65W GaN Charger,Accessories,Central,3,27,0.03
+2026-06-03,INV-2310,Sim Lim Traders,Galaxy A55,Mobiles,Central,5,1232,0.02
+2026-06-04,INV-2311,Harvey Norman SG,Bluetooth Earbuds,Accessories,West,14,50,0.02
+2026-06-04,INV-2312,Courts Megastore,Wired Headphones,Audio,Central,5,268,0.04
+2026-06-04,INV-2313,Harvey Norman SG,Vivo V40,Mobiles,West,4,987,0.02
+2026-06-04,INV-2314,Challenger Retail,Oppo Reno 12,Mobiles,Central,6,1457,0.02
+2026-06-04,INV-2315,Challenger Retail,Dell Inspiron 15,Laptops,Central,2,2951,0.07
+2026-06-05,INV-2316,Courts Megastore,LED TV 43in,Home Appliances,Central,4,69,0.09
+2026-06-05,INV-2317,Best Denki,Lenovo IdeaPad 5,Laptops,East,1,2700,0.08
+2026-06-05,INV-2318,Challenger Retail,Bluetooth Earbuds,Accessories,Central,20,69,0.04
+2026-06-05,INV-2319,Best Denki,Keyboard Combo,Accessories,East,6,40,0.01
+2026-06-06,INV-2320,Harvey Norman SG,Redmi Note 13,Mobiles,West,6,513,0.02
+2026-06-06,INV-2321,Challenger Retail,Wireless Mouse,Accessories,Central,8,20,0.04
+2026-06-06,INV-2322,Sim Lim Traders,Induction Cooktop,Home Appliances,Central,1,403,0.09
+2026-06-06,INV-2323,Harvey Norman SG,Pixel 8a,Mobiles,West,1,1291,0.05
+2026-06-06,INV-2324,Best Denki,USB-C Cable 1m,Accessories,East,12,77,0.02
+2026-06-06,INV-2325,Challenger Retail,Keyboard Combo,Accessories,Central,5,36,0.02
+2026-06-07,INV-2326,Tampines Mobile Point,Home Theatre 5.1,Audio,East,7,33,0.01
+2026-06-07,INV-2327,Challenger Retail,Pixel 8a,Mobiles,Central,1,1244,0.04
+2026-06-07,INV-2328,Audio House,Pixel 8a,Mobiles,Central,2,788,0.04
+2026-06-07,INV-2329,Mustafa Centre,Keyboard Combo,Accessories,Central,9,64,0.03
+2026-06-07,INV-2330,Best Denki,Keyboard Combo,Accessories,East,20,74,0.0
+2026-06-07,INV-2331,Harvey Norman SG,ASUS Vivobook 16,Laptops,West,1,1243,0.02
+2026-06-08,INV-2332,Mustafa Centre,Party Speaker,Audio,Central,8,248,0.06
+2026-06-08,INV-2333,Mustafa Centre,Keyboard Combo,Accessories,Central,20,68,0.03
+2026-06-08,INV-2334,Harvey Norman SG,Wired Headphones,Audio,West,5,324,0.01
+2026-06-08,INV-2335,Tampines Mobile Point,Wired Headphones,Audio,East,6,181,0.06
+2026-06-09,INV-2336,Sim Lim Traders,OnePlus Nord 4,Mobiles,Central,1,1455,0.05
+2026-06-09,INV-2337,Courts Megastore,Dell Inspiron 15,Laptops,Central,2,1032,0.05
+2026-06-09,INV-2338,Challenger Retail,Lenovo IdeaPad 5,Laptops,Central,3,1772,0.07
+2026-06-09,INV-2339,JB Electronics Mart,Redmi Note 13,Mobiles,North,3,518,0.05
+2026-06-10,INV-2340,JB Electronics Mart,MacBook Air M3,Laptops,North,3,1339,0.0
+2026-06-10,INV-2341,Challenger Retail,iPhone 13,Mobiles,Central,1,1137,0.05
+2026-06-10,INV-2342,Challenger Retail,Soundbar 5.1,Audio,Central,1,230,0.0
+2026-06-10,INV-2343,Harvey Norman SG,Electric Kettle 1.5L,Home Appliances,West,1,446,0.09
+2026-06-11,INV-2344,Gain City,ThinkPad E14,Laptops,North,1,1590,0.01
+2026-06-11,INV-2345,Courts Megastore,Ceiling Fan 1200mm,Home Appliances,Central,2,1104,0.03
+2026-06-11,INV-2346,Courts Megastore,ThinkPad E14,Laptops,Central,3,1778,0.1
+2026-06-11,INV-2347,Audio House,MacBook Air M3,Laptops,Central,2,2237,0.04
+2026-06-12,INV-2348,JB Electronics Mart,LED TV 43in,Home Appliances,North,3,193,0.0
+2026-06-12,INV-2349,Harvey Norman SG,Air Cooler 90L,Home Appliances,West,4,749,0.0
+2026-06-12,INV-2350,Best Denki,Laptop Sleeve 15in,Accessories,East,4,19,0.05
+2026-06-12,INV-2351,Tampines Mobile Point,Electric Kettle 1.5L,Home Appliances,East,4,548,0.01
+2026-06-13,INV-2352,Mustafa Centre,HP Pavilion 15,Laptops,Central,1,1032,0.06
+2026-06-13,INV-2353,Gain City,Mixer Grinder 750W,Home Appliances,North,2,162,0.09
+2026-06-13,INV-2354,KL Gadget World,Oppo Reno 12,Mobiles,North-East,4,1409,0.08
+2026-06-13,INV-2355,Best Denki,Bluetooth Earbuds,Accessories,East,16,79,0.04
+2026-06-13,INV-2356,Challenger Retail,HP Pavilion 15,Laptops,Central,1,988,0.05
+2026-06-13,INV-2357,KL Gadget World,LED TV 43in,Home Appliances,North-East,2,68,0.03
+2026-06-13,INV-2358,Sim Lim Traders,Power Bank 20000mAh,Accessories,Central,6,9,0.05
+2026-06-14,INV-2359,Harvey Norman SG,Induction Cooktop,Home Appliances,West,4,1046,0.07
+2026-06-14,INV-2360,Harvey Norman SG,HP Pavilion 15,Laptops,West,3,1472,0.01
+2026-06-14,INV-2361,Courts Megastore,65W GaN Charger,Accessories,Central,14,45,0.02
+2026-06-14,INV-2362,Challenger Retail,Lenovo IdeaPad 5,Laptops,Central,3,1094,0.08
+2026-06-14,INV-2363,KL Gadget World,Bluetooth Earbuds,Accessories,North-East,5,93,0.05
+2026-06-14,INV-2364,Best Denki,ThinkPad E14,Laptops,East,1,1537,0.0
+2026-06-15,INV-2365,Challenger Retail,LED TV 43in,Home Appliances,Central,3,514,0.1
+2026-06-15,INV-2366,Challenger Retail,ASUS Vivobook 16,Laptops,Central,1,1850,0.05
+2026-06-15,INV-2367,Best Denki,Party Speaker,Audio,East,5,53,0.07
+2026-06-15,INV-2368,Best Denki,Vivo V40,Mobiles,East,3,1358,0.04
+2026-06-16,INV-2369,Challenger Retail,Mixer Grinder 750W,Home Appliances,Central,4,420,0.1
+2026-06-16,INV-2370,Mustafa Centre,65W GaN Charger,Accessories,Central,7,14,0.02
+2026-06-16,INV-2371,Harvey Norman SG,Party Speaker,Audio,West,3,338,0.01
+2026-06-16,INV-2372,KL Gadget World,Home Theatre 5.1,Audio,North-East,2,335,0.06
+2026-06-17,INV-2373,Challenger Retail,Mixer Grinder 750W,Home Appliances,Central,2,1123,0.07
+2026-06-17,INV-2374,Courts Megastore,Vivo V40,Mobiles,Central,4,708,0.03
+2026-06-17,INV-2375,Tampines Mobile Point,Lenovo IdeaPad 5,Laptops,East,2,1645,0.02
+2026-06-17,INV-2376,Challenger Retail,Bluetooth Earbuds,Accessories,Central,7,8,0.0
+2026-06-17,INV-2377,KL Gadget World,Vivo V40,Mobiles,North-East,1,1363,0.05
+2026-06-18,INV-2378,Courts Megastore,Party Speaker,Audio,Central,7,243,0.08
+2026-06-18,INV-2379,JB Electronics Mart,Vivo V40,Mobiles,North,3,1192,0.06
+2026-06-18,INV-2380,Harvey Norman SG,Induction Cooktop,Home Appliances,West,3,421,0.09
+2026-06-18,INV-2381,Sim Lim Traders,Keyboard Combo,Accessories,Central,5,83,0.01
+2026-06-19,INV-2382,Tampines Mobile Point,Air Cooler 90L,Home Appliances,East,2,459,0.0
+2026-06-19,INV-2383,Harvey Norman SG,ThinkPad E14,Laptops,West,2,937,0.1
+2026-06-19,INV-2384,Courts Megastore,Power Bank 20000mAh,Accessories,Central,17,72,0.01
+2026-06-19,INV-2385,Harvey Norman SG,MacBook Air M3,Laptops,West,2,2352,0.02
+2026-06-20,INV-2386,Harvey Norman SG,Oppo Reno 12,Mobiles,West,1,828,0.08
+2026-06-20,INV-2387,Courts Megastore,Electric Kettle 1.5L,Home Appliances,Central,1,840,0.03
+2026-06-20,INV-2388,Gain City,Wired Headphones,Audio,North,4,165,0.09
+2026-06-20,INV-2389,JB Electronics Mart,Bluetooth Speaker,Audio,North,2,491,0.06
+2026-06-20,INV-2390,Challenger Retail,Vivo V40,Mobiles,Central,3,456,0.07
+2026-06-20,INV-2391,Mustafa Centre,OnePlus Nord 4,Mobiles,Central,3,404,0.06
+2026-06-21,INV-2392,Courts Megastore,Soundbar 5.1,Audio,Central,3,207,0.05
+2026-06-21,INV-2393,Challenger Retail,65W GaN Charger,Accessories,Central,14,33,0.01
+2026-06-21,INV-2394,Challenger Retail,Bluetooth Earbuds,Accessories,Central,16,45,0.01
+2026-06-21,INV-2395,KL Gadget World,HDMI Cable 2m,Accessories,North-East,6,75,0.01
+2026-06-21,INV-2396,Harvey Norman SG,Home Theatre 5.1,Audio,West,4,471,0.05
+2026-06-21,INV-2397,JB Electronics Mart,MacBook Air M3,Laptops,North,3,2270,0.04
+2026-06-22,INV-2398,Courts Megastore,Keyboard Combo,Accessories,Central,3,18,0.05
+2026-06-22,INV-2399,Best Denki,HDMI Cable 2m,Accessories,East,11,96,0.04
+2026-06-22,INV-2400,Harvey Norman SG,Party Speaker,Audio,West,1,285,0.09
+2026-06-22,INV-2401,Mustafa Centre,Lenovo IdeaPad 5,Laptops,Central,2,1618,0.06
+2026-06-22,INV-2402,Harvey Norman SG,Wired Headphones,Audio,West,2,409,0.05
+2026-06-23,INV-2403,KL Gadget World,ThinkPad E14,Laptops,North-East,3,2318,0.06
+2026-06-23,INV-2404,Gain City,Laptop Sleeve 15in,Accessories,North,8,10,0.02
+2026-06-23,INV-2405,Courts Megastore,Air Cooler 90L,Home Appliances,Central,1,316,0.04
+2026-06-23,INV-2406,Sim Lim Traders,Soundbar 2.1,Audio,Central,6,224,0.09
+2026-06-24,INV-2407,Courts Megastore,Redmi Note 13,Mobiles,Central,5,530,0.02
+2026-06-24,INV-2408,Challenger Retail,iPhone 13,Mobiles,Central,6,479,0.04
+2026-06-24,INV-2409,Courts Megastore,Oppo Reno 12,Mobiles,Central,6,291,0.06
+2026-06-24,INV-2410,JB Electronics Mart,Laptop Sleeve 15in,Accessories,North,16,97,0.0
+2026-06-25,INV-2411,Challenger Retail,Home Theatre 5.1,Audio,Central,2,355,0.05
+2026-06-25,INV-2412,Best Denki,LED TV 43in,Home Appliances,East,3,347,0.08
+2026-06-25,INV-2413,KL Gadget World,Wireless Mouse,Accessories,North-East,14,15,0.04
+2026-06-25,INV-2414,Courts Megastore,Air Cooler 90L,Home Appliances,Central,2,330,0.08
+2026-06-25,INV-2415,KL Gadget World,Soundbar 5.1,Audio,North-East,7,285,0.03
+2026-06-26,INV-2416,Harvey Norman SG,HDMI Cable 2m,Accessories,West,5,83,0.0
+2026-06-26,INV-2417,Gain City,Wired Headphones,Audio,North,6,406,0.1
+2026-06-26,INV-2418,Challenger Retail,Vivo V40,Mobiles,Central,3,977,0.04
+2026-06-26,INV-2419,Audio House,USB-C Cable 1m,Accessories,Central,19,27,0.01
+2026-06-27,INV-2420,Challenger Retail,iPhone 13,Mobiles,Central,1,463,0.02
+2026-06-27,INV-2421,Best Denki,HDMI Cable 2m,Accessories,East,6,35,0.05
+2026-06-27,INV-2422,Sim Lim Traders,Induction Cooktop,Home Appliances,Central,1,832,0.09
+2026-06-27,INV-2423,Harvey Norman SG,ThinkPad E14,Laptops,West,1,2713,0.08
+2026-06-27,INV-2424,Challenger Retail,Party Speaker,Audio,Central,8,481,0.07
+2026-06-27,INV-2425,Challenger Retail,HDMI Cable 2m,Accessories,Central,1,45,0.04
+2026-06-28,INV-2426,Challenger Retail,Soundbar 5.1,Audio,Central,5,417,0.03
+2026-06-28,INV-2427,Courts Megastore,Keyboard Combo,Accessories,Central,11,47,0.05
+2026-06-28,INV-2428,Courts Megastore,Ceiling Fan 1200mm,Home Appliances,Central,1,1175,0.07
+2026-06-28,INV-2429,Courts Megastore,Oppo Reno 12,Mobiles,Central,1,1364,0.03
+2026-06-28,INV-2430,Sim Lim Traders,OnePlus Nord 4,Mobiles,Central,5,912,0.01
+2026-06-28,INV-2431,Courts Megastore,Ceiling Fan 1200mm,Home Appliances,Central,1,1164,0.02
+2026-06-28,INV-2432,Courts Megastore,Wireless Mouse,Accessories,Central,5,16,0.04
+2026-06-29,INV-2433,Challenger Retail,Redmi Note 13,Mobiles,Central,3,949,0.01
+2026-06-29,INV-2434,Courts Megastore,Soundbar 2.1,Audio,Central,2,202,0.04
+2026-06-29,INV-2435,Harvey Norman SG,Induction Cooktop,Home Appliances,West,1,1056,0.0
+2026-06-29,INV-2436,Best Denki,Home Theatre 5.1,Audio,East,2,317,0.01
+2026-06-30,INV-2437,Challenger Retail,OnePlus Nord 4,Mobiles,Central,1,341,0.01
+2026-06-30,INV-2438,Challenger Retail,LED TV 43in,Home Appliances,Central,1,607,0.01
+2026-06-30,INV-2439,Best Denki,Keyboard Combo,Accessories,East,7,13,0.04
+2026-06-30,INV-2440,Challenger Retail,MacBook Air M3,Laptops,Central,3,2932,0.09
+2026-06-30,INV-2441,Sim Lim Traders,MacBook Air M3,Laptops,Central,2,2084,0.02
+2026-07-01,INV-2442,KL Gadget World,Home Theatre 5.1,Audio,North-East,1,430,0.09
+2026-07-01,INV-2443,Challenger Retail,iPhone 13,Mobiles,Central,6,216,0.01
+2026-07-01,INV-2444,Mustafa Centre,LED TV 43in,Home Appliances,Central,3,1175,0.01
+2026-07-01,INV-2445,JB Electronics Mart,Vivo V40,Mobiles,North,6,513,0.04
+2026-07-02,INV-2446,Courts Megastore,Galaxy A55,Mobiles,Central,4,733,0.08
+2026-07-02,INV-2447,Mustafa Centre,OnePlus Nord 4,Mobiles,Central,4,906,0.03
+2026-07-02,INV-2448,Challenger Retail,Wireless Mouse,Accessories,Central,20,66,0.02
+2026-07-02,INV-2449,JB Electronics Mart,Electric Kettle 1.5L,Home Appliances,North,4,598,0.03
+2026-07-03,INV-2450,Mustafa Centre,OnePlus Nord 4,Mobiles,Central,5,425,0.02
+2026-07-03,INV-2451,Mustafa Centre,ASUS Vivobook 16,Laptops,Central,2,1926,0.0
+2026-07-03,INV-2452,Challenger Retail,Realme 12 Pro,Mobiles,Central,1,1314,0.07
+2026-07-03,INV-2453,Harvey Norman SG,Redmi Note 13,Mobiles,West,1,372,0.0
+2026-07-03,INV-2454,Gain City,65W GaN Charger,Accessories,North,2,60,0.04
+2026-07-04,INV-2455,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,1,907,0.07
+2026-07-04,INV-2456,Sim Lim Traders,Electric Kettle 1.5L,Home Appliances,Central,4,1005,0.01
+2026-07-04,INV-2457,Challenger Retail,ThinkPad E14,Laptops,Central,3,886,0.1
+2026-07-04,INV-2458,Challenger Retail,Oppo Reno 12,Mobiles,Central,6,263,0.02
+2026-07-04,INV-2459,Mustafa Centre,ASUS Vivobook 16,Laptops,Central,3,969,0.06
+2026-07-04,INV-2460,Harvey Norman SG,Pixel 8a,Mobiles,West,6,429,0.06
+2026-07-05,INV-2461,Challenger Retail,Lenovo IdeaPad 5,Laptops,Central,2,2524,0.09
+2026-07-05,INV-2462,Best Denki,Dell Inspiron 15,Laptops,East,3,1268,0.08
+2026-07-05,INV-2463,Harvey Norman SG,Home Theatre 5.1,Audio,West,4,446,0.09
+2026-07-05,INV-2464,Sim Lim Traders,HP Pavilion 15,Laptops,Central,2,2420,0.03
+2026-07-05,INV-2465,Gain City,USB-C Cable 1m,Accessories,North,5,64,0.01
+2026-07-05,INV-2466,Penang Tech Hub,Power Bank 20000mAh,Accessories,North-East,6,30,0.02
+2026-07-06,INV-2467,Harvey Norman SG,65W GaN Charger,Accessories,West,13,89,0.04
+2026-07-06,INV-2468,Challenger Retail,ThinkPad E14,Laptops,Central,1,1221,0.06
+2026-07-06,INV-2469,Gain City,Keyboard Combo,Accessories,North,17,89,0.02
+2026-07-06,INV-2470,Gain City,ThinkPad E14,Laptops,North,1,1432,0.05
+2026-07-07,INV-2471,Mustafa Centre,ASUS Vivobook 16,Laptops,Central,1,1563,0.07
+2026-07-07,INV-2472,Mustafa Centre,Electric Kettle 1.5L,Home Appliances,Central,3,614,0.07
+2026-07-07,INV-2473,Best Denki,ASUS Vivobook 16,Laptops,East,1,1804,0.01
+2026-07-07,INV-2474,Harvey Norman SG,Bluetooth Earbuds,Accessories,West,9,8,0.01
+2026-07-08,INV-2475,Challenger Retail,Dell Inspiron 15,Laptops,Central,2,2384,0.05
+2026-07-08,INV-2476,Harvey Norman SG,Bluetooth Earbuds,Accessories,West,9,20,0.0
+2026-07-08,INV-2477,Challenger Retail,LED TV 43in,Home Appliances,Central,1,361,0.0
+2026-07-08,INV-2478,Harvey Norman SG,Soundbar 5.1,Audio,West,8,151,0.07
+2026-07-09,INV-2479,Harvey Norman SG,Ceiling Fan 1200mm,Home Appliances,West,3,385,0.0
+2026-07-09,INV-2480,Gain City,Power Bank 20000mAh,Accessories,North,18,97,0.04
+2026-07-09,INV-2481,Sim Lim Traders,Pixel 8a,Mobiles,Central,1,718,0.01
+2026-07-09,INV-2482,Best Denki,Wired Headphones,Audio,East,2,370,0.06
+2026-07-10,INV-2483,Gain City,Redmi Note 13,Mobiles,North,5,1083,0.04
+2026-07-10,INV-2484,Courts Megastore,Power Bank 20000mAh,Accessories,Central,14,9,0.03
+2026-07-10,INV-2485,KL Gadget World,Galaxy A55,Mobiles,North-East,2,1442,0.08
+2026-07-10,INV-2486,Penang Tech Hub,HP Pavilion 15,Laptops,North-East,3,1384,0.07
+2026-07-10,INV-2487,Mustafa Centre,Soundbar 5.1,Audio,Central,7,85,0.04
+2026-07-11,INV-2488,Gain City,Realme 12 Pro,Mobiles,North,1,1167,0.05
+2026-07-11,INV-2489,Penang Tech Hub,ThinkPad E14,Laptops,North-East,1,831,0.01
+2026-07-11,INV-2490,Harvey Norman SG,Party Speaker,Audio,West,5,407,0.01
+2026-07-11,INV-2491,Challenger Retail,Soundbar 2.1,Audio,Central,2,53,0.0
+2026-07-11,INV-2492,Best Denki,Realme 12 Pro,Mobiles,East,4,560,0.06
+2026-07-11,INV-2493,Mustafa Centre,Galaxy A55,Mobiles,Central,1,580,0.07
+2026-07-12,INV-2494,Gain City,OnePlus Nord 4,Mobiles,North,5,1116,0.01
+2026-07-12,INV-2495,Challenger Retail,Induction Cooktop,Home Appliances,Central,2,682,0.02
+2026-07-12,INV-2496,Mustafa Centre,Ceiling Fan 1200mm,Home Appliances,Central,3,256,0.03
+2026-07-12,INV-2497,Gain City,Air Cooler 90L,Home Appliances,North,4,1121,0.0
+2026-07-12,INV-2498,Audio House,Air Cooler 90L,Home Appliances,Central,2,1082,0.02
+2026-07-12,INV-2499,Mustafa Centre,Soundbar 5.1,Audio,Central,7,164,0.04
+2026-07-13,INV-2500,Sim Lim Traders,ASUS Vivobook 16,Laptops,Central,2,1638,0.06
+2026-07-13,INV-2501,Courts Megastore,LED TV 43in,Home Appliances,Central,3,598,0.02
+2026-07-13,INV-2502,KL Gadget World,Electric Kettle 1.5L,Home Appliances,North-East,2,608,0.01
+2026-07-13,INV-2503,Harvey Norman SG,Bluetooth Speaker,Audio,West,2,448,0.06
+2026-07-14,INV-2504,KL Gadget World,Oppo Reno 12,Mobiles,North-East,3,679,0.02
+2026-07-14,INV-2505,Best Denki,Galaxy A55,Mobiles,East,6,211,0.04
+2026-07-14,INV-2506,Penang Tech Hub,USB-C Cable 1m,Accessories,North-East,17,79,0.01
+2026-07-14,INV-2507,Courts Megastore,Soundbar 2.1,Audio,Central,2,437,0.07
+2026-07-15,INV-2508,Challenger Retail,Power Bank 20000mAh,Accessories,Central,11,68,0.05
+2026-07-15,INV-2509,Mustafa Centre,Vivo V40,Mobiles,Central,3,406,0.05
+2026-07-15,INV-2510,Courts Megastore,Bluetooth Speaker,Audio,Central,6,247,0.01
+2026-07-15,INV-2511,Best Denki,Wireless Mouse,Accessories,East,8,20,0.02
+2026-07-15,INV-2512,Best Denki,ThinkPad E14,Laptops,East,3,1533,0.02
+2026-07-16,INV-2513,Courts Megastore,Galaxy A55,Mobiles,Central,1,1457,0.01
+2026-07-16,INV-2514,Courts Megastore,ASUS Vivobook 16,Laptops,Central,2,2788,0.09
+2026-07-16,INV-2515,Courts Megastore,Redmi Note 13,Mobiles,Central,3,488,0.04
+2026-07-16,INV-2516,Courts Megastore,Bluetooth Earbuds,Accessories,Central,11,64,0.0
+2026-07-16,INV-2517,Harvey Norman SG,Bluetooth Speaker,Audio,West,7,227,0.06
+2026-07-17,INV-2518,Harvey Norman SG,Soundbar 2.1,Audio,West,8,439,0.02
+2026-07-17,INV-2519,KL Gadget World,Pixel 8a,Mobiles,North-East,5,709,0.04
+2026-07-17,INV-2520,Sim Lim Traders,Keyboard Combo,Accessories,Central,15,38,0.02
+2026-07-17,INV-2521,Penang Tech Hub,Oppo Reno 12,Mobiles,North-East,3,474,0.08
+2026-07-17,INV-2522,Challenger Retail,Pixel 8a,Mobiles,Central,5,635,0.01
+2026-07-18,INV-2523,Harvey Norman SG,Party Speaker,Audio,West,7,139,0.03
+2026-07-18,INV-2524,Courts Megastore,Air Cooler 90L,Home Appliances,Central,4,902,0.05
+2026-07-18,INV-2525,Best Denki,HP Pavilion 15,Laptops,East,3,1903,0.06
+2026-07-18,INV-2526,Courts Megastore,OnePlus Nord 4,Mobiles,Central,5,644,0.02
+2026-07-18,INV-2527,JB Electronics Mart,HP Pavilion 15,Laptops,North,2,1001,0.02
+2026-07-18,INV-2528,Harvey Norman SG,USB-C Cable 1m,Accessories,West,15,27,0.01
+2026-07-19,INV-2529,Harvey Norman SG,Party Speaker,Audio,West,1,79,0.09
+2026-07-19,INV-2530,Challenger Retail,ASUS Vivobook 16,Laptops,Central,1,2115,0.09
+2026-07-19,INV-2531,Challenger Retail,Ceiling Fan 1200mm,Home Appliances,Central,4,289,0.02
+2026-07-19,INV-2532,Harvey Norman SG,USB-C Cable 1m,Accessories,West,2,36,0.03
+2026-07-19,INV-2533,Mustafa Centre,LED TV 43in,Home Appliances,Central,4,649,0.08
+2026-07-19,INV-2534,Gain City,Pixel 8a,Mobiles,North,1,865,0.07
+2026-07-20,INV-2535,Audio House,HP Pavilion 15,Laptops,Central,1,2735,0.08
+2026-07-20,INV-2536,Penang Tech Hub,HDMI Cable 2m,Accessories,North-East,1,19,0.01
+2026-07-20,INV-2537,Sim Lim Traders,Dell Inspiron 15,Laptops,Central,3,2596,0.02
+2026-07-20,INV-2538,Sim Lim Traders,HP Pavilion 15,Laptops,Central,2,2629,0.09
+2026-07-21,INV-2539,Courts Megastore,Party Speaker,Audio,Central,5,495,0.01
+2026-07-21,INV-2540,Best Denki,Laptop Sleeve 15in,Accessories,East,2,62,0.01
+2026-07-21,INV-2541,Challenger Retail,iPhone 13,Mobiles,Central,2,592,0.07
+2026-07-21,INV-2542,Courts Megastore,Galaxy A55,Mobiles,Central,4,519,0.05
+2026-07-22,INV-2543,Courts Megastore,Power Bank 20000mAh,Accessories,Central,3,54,0.02
+2026-07-22,INV-2544,Harvey Norman SG,USB-C Cable 1m,Accessories,West,5,54,0.0
+2026-07-22,INV-2545,Penang Tech Hub,Power Bank 20000mAh,Accessories,North-East,20,11,0.03
+2026-07-22,INV-2546,Courts Megastore,Induction Cooktop,Home Appliances,Central,4,877,0.07
+2026-07-22,INV-2547,Mustafa Centre,Wired Headphones,Audio,Central,1,128,0.07
+2026-07-23,INV-2548,Best Denki,HP Pavilion 15,Laptops,East,3,2339,0.07
+2026-07-23,INV-2549,Gain City,ASUS Vivobook 16,Laptops,North,1,2407,0.02
+2026-07-23,INV-2550,Challenger Retail,Electric Kettle 1.5L,Home Appliances,Central,1,701,0.01
+2026-07-23,INV-2551,Gain City,Air Cooler 90L,Home Appliances,North,4,1164,0.0
+2026-07-24,INV-2552,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,2,2914,0.09
+2026-07-24,INV-2553,Best Denki,Lenovo IdeaPad 5,Laptops,East,2,1284,0.03
+2026-07-24,INV-2554,Sim Lim Traders,Oppo Reno 12,Mobiles,Central,2,437,0.01
+2026-07-24,INV-2555,Courts Megastore,Dell Inspiron 15,Laptops,Central,1,1689,0.09
+2026-07-24,INV-2556,Gain City,Mixer Grinder 750W,Home Appliances,North,1,660,0.02
+2026-07-25,INV-2557,Best Denki,Realme 12 Pro,Mobiles,East,1,520,0.05
+2026-07-25,INV-2558,Harvey Norman SG,LED TV 43in,Home Appliances,West,4,100,0.06
+2026-07-25,INV-2559,Courts Megastore,Bluetooth Speaker,Audio,Central,6,362,0.01
+2026-07-25,INV-2560,Courts Megastore,Realme 12 Pro,Mobiles,Central,4,1324,0.05
+2026-07-25,INV-2561,Mustafa Centre,Power Bank 20000mAh,Accessories,Central,9,13,0.0
+2026-07-25,INV-2562,Challenger Retail,HDMI Cable 2m,Accessories,Central,20,36,0.01
+2026-07-26,INV-2563,Courts Megastore,Oppo Reno 12,Mobiles,Central,6,371,0.01
+2026-07-26,INV-2564,KL Gadget World,Air Cooler 90L,Home Appliances,North-East,1,565,0.04
+2026-07-26,INV-2565,Best Denki,Keyboard Combo,Accessories,East,16,71,0.01
+2026-07-26,INV-2566,Best Denki,Keyboard Combo,Accessories,East,10,6,0.02
+2026-07-26,INV-2567,Courts Megastore,LED TV 43in,Home Appliances,Central,2,967,0.08
+2026-07-26,INV-2568,Best Denki,Laptop Sleeve 15in,Accessories,East,18,70,0.04
+2026-07-27,INV-2569,Courts Megastore,USB-C Cable 1m,Accessories,Central,12,84,0.05
+2026-07-27,INV-2570,Tampines Mobile Point,Galaxy A55,Mobiles,East,5,948,0.04
+2026-07-27,INV-2571,Challenger Retail,Electric Kettle 1.5L,Home Appliances,Central,1,1008,0.03
+2026-07-27,INV-2572,Sim Lim Traders,Party Speaker,Audio,Central,8,286,0.03
+2026-07-27,INV-2573,Challenger Retail,Galaxy A55,Mobiles,Central,6,1414,0.04
+2026-07-28,INV-2574,Courts Megastore,Air Cooler 90L,Home Appliances,Central,4,582,0.05
+2026-07-28,INV-2575,Best Denki,ThinkPad E14,Laptops,East,3,862,0.03
+2026-07-28,INV-2576,Gain City,Dell Inspiron 15,Laptops,North,1,1741,0.05
+2026-07-28,INV-2577,Best Denki,Ceiling Fan 1200mm,Home Appliances,East,1,821,0.04
+2026-07-29,INV-2578,Best Denki,Oppo Reno 12,Mobiles,East,5,451,0.06
+2026-07-29,INV-2579,KL Gadget World,Redmi Note 13,Mobiles,North-East,3,701,0.04
+2026-07-29,INV-2580,Harvey Norman SG,ASUS Vivobook 16,Laptops,West,2,852,0.05
+2026-07-29,INV-2581,Best Denki,Pixel 8a,Mobiles,East,3,691,0.02
+2026-07-30,INV-2582,Audio House,ASUS Vivobook 16,Laptops,Central,3,2695,0.07
+2026-07-30,INV-2583,Gain City,iPhone 13,Mobiles,North,4,774,0.06
+2026-07-30,INV-2584,Challenger Retail,iPhone 13,Mobiles,Central,2,760,0.01
+2026-07-30,INV-2585,Courts Megastore,Soundbar 2.1,Audio,Central,2,398,0.06
+2026-07-31,INV-2586,Harvey Norman SG,iPhone 13,Mobiles,West,3,680,0.01
+2026-07-31,INV-2587,Harvey Norman SG,Home Theatre 5.1,Audio,West,6,104,0.08
+2026-07-31,INV-2588,Courts Megastore,Induction Cooktop,Home Appliances,Central,2,779,0.05
+2026-07-31,INV-2589,Sim Lim Traders,Soundbar 2.1,Audio,Central,1,104,0.06
+2026-07-31,INV-2590,Harvey Norman SG,ThinkPad E14,Laptops,West,1,2733,0.09
+2026-08-01,INV-2591,Tampines Mobile Point,Party Speaker,Audio,East,1,194,0.08
+2026-08-01,INV-2592,Audio House,Realme 12 Pro,Mobiles,Central,1,704,0.08
+2026-08-01,INV-2593,Sim Lim Traders,OnePlus Nord 4,Mobiles,Central,6,239,0.05
+2026-08-01,INV-2594,Mustafa Centre,Air Cooler 90L,Home Appliances,Central,2,354,0.05
+2026-08-01,INV-2595,Sim Lim Traders,Air Cooler 90L,Home Appliances,Central,2,470,0.08
+2026-08-01,INV-2596,Tampines Mobile Point,iPhone 13,Mobiles,East,6,1184,0.02
+2026-08-01,INV-2597,Audio House,65W GaN Charger,Accessories,Central,5,85,0.01
+2026-08-02,INV-2598,Challenger Retail,Oppo Reno 12,Mobiles,Central,2,449,0.0
+2026-08-02,INV-2599,Sim Lim Traders,Induction Cooktop,Home Appliances,Central,4,366,0.08
+2026-08-02,INV-2600,Gain City,Realme 12 Pro,Mobiles,North,1,1238,0.06
+2026-08-02,INV-2601,Best Denki,Party Speaker,Audio,East,5,211,0.07
+2026-08-02,INV-2602,Courts Megastore,iPhone 13,Mobiles,Central,6,452,0.04
+2026-08-02,INV-2603,Challenger Retail,ThinkPad E14,Laptops,Central,1,1672,0.01
+2026-08-02,INV-2604,KL Gadget World,Vivo V40,Mobiles,North-East,3,342,0.04
+2026-08-03,INV-2605,Challenger Retail,Mixer Grinder 750W,Home Appliances,Central,2,124,0.02
+2026-08-03,INV-2606,Tampines Mobile Point,Galaxy A55,Mobiles,East,2,1389,0.01
+2026-08-03,INV-2607,Courts Megastore,ASUS Vivobook 16,Laptops,Central,2,2995,0.05
+2026-08-03,INV-2608,Tampines Mobile Point,Realme 12 Pro,Mobiles,East,4,1248,0.08
+2026-08-04,INV-2609,Best Denki,OnePlus Nord 4,Mobiles,East,5,1352,0.04
+2026-08-04,INV-2610,Harvey Norman SG,Dell Inspiron 15,Laptops,West,2,1178,0.02
+2026-08-04,INV-2611,Harvey Norman SG,ThinkPad E14,Laptops,West,3,2334,0.07
+2026-08-04,INV-2612,Gain City,Redmi Note 13,Mobiles,North,6,824,0.06
+2026-08-04,INV-2613,Sim Lim Traders,USB-C Cable 1m,Accessories,Central,4,45,0.03
+2026-08-05,INV-2614,Challenger Retail,MacBook Air M3,Laptops,Central,3,1904,0.03
+2026-08-05,INV-2615,Courts Megastore,Wired Headphones,Audio,Central,7,312,0.03
+2026-08-05,INV-2616,Mustafa Centre,ASUS Vivobook 16,Laptops,Central,3,2908,0.01
+2026-08-05,INV-2617,Harvey Norman SG,OnePlus Nord 4,Mobiles,West,4,345,0.06
+2026-08-06,INV-2618,Mustafa Centre,Realme 12 Pro,Mobiles,Central,3,262,0.07
+2026-08-06,INV-2619,Penang Tech Hub,Party Speaker,Audio,North-East,3,292,0.06
+2026-08-06,INV-2620,Best Denki,Pixel 8a,Mobiles,East,5,1450,0.0
+2026-08-06,INV-2621,JB Electronics Mart,LED TV 43in,Home Appliances,North,4,803,0.01
+2026-08-07,INV-2622,Courts Megastore,HDMI Cable 2m,Accessories,Central,3,59,0.0
+2026-08-07,INV-2623,Penang Tech Hub,ASUS Vivobook 16,Laptops,North-East,3,1614,0.08
+2026-08-07,INV-2624,Challenger Retail,Wired Headphones,Audio,Central,6,450,0.05
+2026-08-07,INV-2625,Courts Megastore,Bluetooth Speaker,Audio,Central,5,283,0.09
+2026-08-07,INV-2626,Sim Lim Traders,Laptop Sleeve 15in,Accessories,Central,10,71,0.04
+2026-08-08,INV-2627,Harvey Norman SG,65W GaN Charger,Accessories,West,15,13,0.02
+2026-08-08,INV-2628,Best Denki,Wireless Mouse,Accessories,East,7,8,0.04
+2026-08-08,INV-2629,Harvey Norman SG,65W GaN Charger,Accessories,West,9,93,0.01
+2026-08-08,INV-2630,Mustafa Centre,Lenovo IdeaPad 5,Laptops,Central,3,1388,0.02
+2026-08-08,INV-2631,Challenger Retail,Home Theatre 5.1,Audio,Central,1,78,0.02
+2026-08-08,INV-2632,Challenger Retail,Bluetooth Earbuds,Accessories,Central,6,24,0.04
+2026-08-08,INV-2633,Sim Lim Traders,OnePlus Nord 4,Mobiles,Central,4,1480,0.06
+2026-08-09,INV-2634,Harvey Norman SG,ASUS Vivobook 16,Laptops,West,3,1855,0.09
+2026-08-09,INV-2635,Gain City,Ceiling Fan 1200mm,Home Appliances,North,1,356,0.03
+2026-08-09,INV-2636,KL Gadget World,Dell Inspiron 15,Laptops,North-East,1,2184,0.06
+2026-08-09,INV-2637,Gain City,Air Cooler 90L,Home Appliances,North,4,336,0.01
+2026-08-09,INV-2638,Courts Megastore,Electric Kettle 1.5L,Home Appliances,Central,4,85,0.0
+2026-08-09,INV-2639,Best Denki,Realme 12 Pro,Mobiles,East,4,1041,0.0
+2026-08-10,INV-2640,Harvey Norman SG,Dell Inspiron 15,Laptops,West,3,2845,0.02
+2026-08-10,INV-2641,Sim Lim Traders,Lenovo IdeaPad 5,Laptops,Central,1,2353,0.03
+2026-08-10,INV-2642,JB Electronics Mart,USB-C Cable 1m,Accessories,North,5,52,0.0
+2026-08-10,INV-2643,Penang Tech Hub,ASUS Vivobook 16,Laptops,North-East,1,2225,0.09
+2026-08-11,INV-2644,Audio House,Redmi Note 13,Mobiles,Central,4,904,0.06
+2026-08-11,INV-2645,Challenger Retail,HP Pavilion 15,Laptops,Central,2,1978,0.06
+2026-08-11,INV-2646,Audio House,Laptop Sleeve 15in,Accessories,Central,9,59,0.03
+2026-08-11,INV-2647,Harvey Norman SG,Electric Kettle 1.5L,Home Appliances,West,4,971,0.03
+2026-08-11,INV-2648,Challenger Retail,Wired Headphones,Audio,Central,2,80,0.03
+2026-08-12,INV-2649,Penang Tech Hub,Bluetooth Speaker,Audio,North-East,7,405,0.03
+2026-08-12,INV-2650,Best Denki,Mixer Grinder 750W,Home Appliances,East,2,649,0.1
+2026-08-12,INV-2651,Best Denki,Power Bank 20000mAh,Accessories,East,15,86,0.05
+2026-08-12,INV-2652,KL Gadget World,Lenovo IdeaPad 5,Laptops,North-East,2,1549,0.06
+2026-08-13,INV-2653,JB Electronics Mart,Power Bank 20000mAh,Accessories,North,4,88,0.05
+2026-08-13,INV-2654,Challenger Retail,Bluetooth Speaker,Audio,Central,5,53,0.1
+2026-08-13,INV-2655,Best Denki,ASUS Vivobook 16,Laptops,East,3,929,0.05
+2026-08-13,INV-2656,Audio House,LED TV 43in,Home Appliances,Central,1,650,0.04
+2026-08-14,INV-2657,Harvey Norman SG,LED TV 43in,Home Appliances,West,3,1002,0.05
+2026-08-14,INV-2658,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,1,2760,0.04
+2026-08-14,INV-2659,Tampines Mobile Point,ASUS Vivobook 16,Laptops,East,1,1376,0.02
+2026-08-14,INV-2660,Challenger Retail,Ceiling Fan 1200mm,Home Appliances,Central,4,1013,0.02
+2026-08-15,INV-2661,Courts Megastore,MacBook Air M3,Laptops,Central,1,1658,0.05
+2026-08-15,INV-2662,Sim Lim Traders,HP Pavilion 15,Laptops,Central,3,879,0.03
+2026-08-15,INV-2663,Gain City,Oppo Reno 12,Mobiles,North,1,347,0.07
+2026-08-15,INV-2664,Harvey Norman SG,Pixel 8a,Mobiles,West,2,746,0.02
+2026-08-15,INV-2665,Courts Megastore,Soundbar 5.1,Audio,Central,3,133,0.07
+2026-08-15,INV-2666,Challenger Retail,Wired Headphones,Audio,Central,2,432,0.04
+2026-08-16,INV-2667,Gain City,65W GaN Charger,Accessories,North,18,69,0.01
+2026-08-16,INV-2668,Gain City,iPhone 13,Mobiles,North,2,827,0.06
+2026-08-16,INV-2669,Harvey Norman SG,Dell Inspiron 15,Laptops,West,1,1966,0.06
+2026-08-16,INV-2670,Best Denki,iPhone 13,Mobiles,East,5,1164,0.03
+2026-08-16,INV-2671,Sim Lim Traders,Bluetooth Speaker,Audio,Central,3,175,0.05
+2026-08-16,INV-2672,JB Electronics Mart,Keyboard Combo,Accessories,North,14,80,0.04
+2026-08-16,INV-2673,Best Denki,ThinkPad E14,Laptops,East,3,1570,0.06
+2026-08-17,INV-2674,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,4,831,0.06
+2026-08-17,INV-2675,Harvey Norman SG,Wired Headphones,Audio,West,5,371,0.07
+2026-08-17,INV-2676,Sim Lim Traders,Lenovo IdeaPad 5,Laptops,Central,2,1726,0.04
+2026-08-17,INV-2677,Mustafa Centre,MacBook Air M3,Laptops,Central,2,1529,0.01
+2026-08-17,INV-2678,Harvey Norman SG,LED TV 43in,Home Appliances,West,3,1059,0.02
+2026-08-18,INV-2679,Harvey Norman SG,Wireless Mouse,Accessories,West,19,80,0.02
+2026-08-18,INV-2680,Harvey Norman SG,Power Bank 20000mAh,Accessories,West,3,25,0.04
+2026-08-18,INV-2681,Challenger Retail,iPhone 13,Mobiles,Central,5,1374,0.07
+2026-08-18,INV-2682,Courts Megastore,Bluetooth Speaker,Audio,Central,2,49,0.07
+2026-08-19,INV-2683,Gain City,Realme 12 Pro,Mobiles,North,6,1253,0.08
+2026-08-19,INV-2684,JB Electronics Mart,Bluetooth Speaker,Audio,North,1,123,0.01
+2026-08-19,INV-2685,Harvey Norman SG,Air Cooler 90L,Home Appliances,West,1,1053,0.05
+2026-08-19,INV-2686,Challenger Retail,HDMI Cable 2m,Accessories,Central,18,80,0.05
+2026-08-20,INV-2687,Harvey Norman SG,Redmi Note 13,Mobiles,West,3,764,0.01
+2026-08-20,INV-2688,Courts Megastore,Induction Cooktop,Home Appliances,Central,3,627,0.03
+2026-08-20,INV-2689,Sim Lim Traders,Ceiling Fan 1200mm,Home Appliances,Central,3,619,0.05
+2026-08-20,INV-2690,Gain City,USB-C Cable 1m,Accessories,North,10,88,0.04
+2026-08-21,INV-2691,Tampines Mobile Point,Soundbar 5.1,Audio,East,1,190,0.05
+2026-08-21,INV-2692,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,3,2592,0.04
+2026-08-21,INV-2693,JB Electronics Mart,HP Pavilion 15,Laptops,North,3,2883,0.04
+2026-08-21,INV-2694,Gain City,LED TV 43in,Home Appliances,North,3,965,0.05
+2026-08-22,INV-2695,KL Gadget World,OnePlus Nord 4,Mobiles,North-East,2,786,0.05
+2026-08-22,INV-2696,Harvey Norman SG,Lenovo IdeaPad 5,Laptops,West,3,1640,0.06
+2026-08-22,INV-2697,Audio House,Oppo Reno 12,Mobiles,Central,4,370,0.02
+2026-08-22,INV-2698,Best Denki,Wired Headphones,Audio,East,3,477,0.04
+2026-08-22,INV-2699,Challenger Retail,Galaxy A55,Mobiles,Central,1,465,0.08
+2026-08-22,INV-2700,JB Electronics Mart,ThinkPad E14,Laptops,North,3,2327,0.04
+2026-08-23,INV-2701,Harvey Norman SG,Redmi Note 13,Mobiles,West,2,285,0.06
+2026-08-23,INV-2702,JB Electronics Mart,Pixel 8a,Mobiles,North,4,1403,0.07
+2026-08-23,INV-2703,Harvey Norman SG,Vivo V40,Mobiles,West,3,751,0.04
+2026-08-23,INV-2704,Best Denki,Party Speaker,Audio,East,3,261,0.08
+2026-08-23,INV-2705,Best Denki,Party Speaker,Audio,East,4,497,0.05
+2026-08-23,INV-2706,Best Denki,Lenovo IdeaPad 5,Laptops,East,3,1956,0.06
+2026-08-24,INV-2707,Challenger Retail,Ceiling Fan 1200mm,Home Appliances,Central,1,960,0.01
+2026-08-24,INV-2708,Gain City,Soundbar 5.1,Audio,North,8,227,0.06
+2026-08-24,INV-2709,Courts Megastore,Home Theatre 5.1,Audio,Central,1,175,0.1
+2026-08-24,INV-2710,Tampines Mobile Point,Wired Headphones,Audio,East,5,198,0.04
+2026-08-25,INV-2711,Best Denki,Bluetooth Earbuds,Accessories,East,18,29,0.02
+2026-08-25,INV-2712,Harvey Norman SG,Home Theatre 5.1,Audio,West,4,383,0.09
+2026-08-25,INV-2713,Courts Megastore,Vivo V40,Mobiles,Central,4,1103,0.07
+2026-08-25,INV-2714,Mustafa Centre,ASUS Vivobook 16,Laptops,Central,1,1055,0.09
+2026-08-25,INV-2715,Best Denki,Wired Headphones,Audio,East,2,246,0.02
+2026-08-26,INV-2716,Courts Megastore,ASUS Vivobook 16,Laptops,Central,1,1623,0.09
+2026-08-26,INV-2717,KL Gadget World,iPhone 13,Mobiles,North-East,1,611,0.01
+2026-08-26,INV-2718,Courts Megastore,Soundbar 5.1,Audio,Central,5,251,0.06
+2026-08-26,INV-2719,Challenger Retail,USB-C Cable 1m,Accessories,Central,11,16,0.04
+2026-08-27,INV-2720,JB Electronics Mart,OnePlus Nord 4,Mobiles,North,2,686,0.03
+2026-08-27,INV-2721,Harvey Norman SG,Lenovo IdeaPad 5,Laptops,West,1,2998,0.01
+2026-08-27,INV-2722,Tampines Mobile Point,Redmi Note 13,Mobiles,East,1,1070,0.05
+2026-08-27,INV-2723,Challenger Retail,Wireless Mouse,Accessories,Central,11,45,0.01
+2026-08-28,INV-2724,Challenger Retail,Dell Inspiron 15,Laptops,Central,2,1856,0.05
+2026-08-28,INV-2725,Harvey Norman SG,Home Theatre 5.1,Audio,West,4,249,0.07
+2026-08-28,INV-2726,Courts Megastore,Power Bank 20000mAh,Accessories,Central,20,87,0.01
+2026-08-28,INV-2727,Harvey Norman SG,Wired Headphones,Audio,West,6,27,0.06
+2026-08-29,INV-2728,Challenger Retail,MacBook Air M3,Laptops,Central,2,2426,0.05
+2026-08-29,INV-2729,Mustafa Centre,Wired Headphones,Audio,Central,7,365,0.03
+2026-08-29,INV-2730,Harvey Norman SG,Soundbar 2.1,Audio,West,6,83,0.08
+2026-08-29,INV-2731,KL Gadget World,Air Cooler 90L,Home Appliances,North-East,2,1173,0.02
+2026-08-29,INV-2732,Sim Lim Traders,Laptop Sleeve 15in,Accessories,Central,18,13,0.05
+2026-08-29,INV-2733,Best Denki,Power Bank 20000mAh,Accessories,East,4,45,0.02
+2026-08-29,INV-2734,Harvey Norman SG,Power Bank 20000mAh,Accessories,West,9,82,0.0
+2026-08-30,INV-2735,Audio House,Vivo V40,Mobiles,Central,4,1476,0.04
+2026-08-30,INV-2736,Mustafa Centre,MacBook Air M3,Laptops,Central,1,2912,0.05
+2026-08-30,INV-2737,Audio House,Electric Kettle 1.5L,Home Appliances,Central,1,1177,0.08
+2026-08-30,INV-2738,Sim Lim Traders,Pixel 8a,Mobiles,Central,6,1300,0.03
+2026-08-30,INV-2739,Best Denki,Pixel 8a,Mobiles,East,3,222,0.03
+2026-08-30,INV-2740,Gain City,Galaxy A55,Mobiles,North,5,671,0.02
+2026-08-31,INV-2741,Gain City,Power Bank 20000mAh,Accessories,North,4,13,0.05
+2026-08-31,INV-2742,Harvey Norman SG,Bluetooth Earbuds,Accessories,West,17,10,0.02
+2026-08-31,INV-2743,Challenger Retail,Realme 12 Pro,Mobiles,Central,5,866,0.06
+2026-08-31,INV-2744,Gain City,LED TV 43in,Home Appliances,North,4,1155,0.08
+2026-09-01,INV-2745,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,3,711,0.04
+2026-09-01,INV-2746,Challenger Retail,65W GaN Charger,Accessories,Central,15,7,0.05
+2026-09-01,INV-2747,Challenger Retail,ASUS Vivobook 16,Laptops,Central,2,2289,0.09
+2026-09-01,INV-2748,Challenger Retail,Wireless Mouse,Accessories,Central,10,83,0.02
+2026-09-01,INV-2749,Courts Megastore,Bluetooth Earbuds,Accessories,Central,3,7,0.02
+2026-09-01,INV-2750,Courts Megastore,Home Theatre 5.1,Audio,Central,7,208,0.05
+2026-09-02,INV-2751,Mustafa Centre,Galaxy A55,Mobiles,Central,4,1092,0.08
+2026-09-02,INV-2752,Mustafa Centre,Air Cooler 90L,Home Appliances,Central,2,328,0.09
+2026-09-02,INV-2753,Courts Megastore,iPhone 13,Mobiles,Central,3,1013,0.01
+2026-09-02,INV-2754,Audio House,Ceiling Fan 1200mm,Home Appliances,Central,1,314,0.06
+2026-09-02,INV-2755,Courts Megastore,ASUS Vivobook 16,Laptops,Central,1,1564,0.1
+2026-09-03,INV-2756,Harvey Norman SG,Galaxy A55,Mobiles,West,3,426,0.05
+2026-09-03,INV-2757,Best Denki,Air Cooler 90L,Home Appliances,East,1,194,0.01
+2026-09-03,INV-2758,Audio House,Home Theatre 5.1,Audio,Central,1,160,0.03
+2026-09-03,INV-2759,JB Electronics Mart,Electric Kettle 1.5L,Home Appliances,North,4,448,0.09
+2026-09-03,INV-2760,Challenger Retail,Soundbar 2.1,Audio,Central,8,124,0.05
+2026-09-04,INV-2761,Courts Megastore,Soundbar 2.1,Audio,Central,6,180,0.09
+2026-09-04,INV-2762,Harvey Norman SG,Dell Inspiron 15,Laptops,West,1,1537,0.08
+2026-09-04,INV-2763,KL Gadget World,Ceiling Fan 1200mm,Home Appliances,North-East,3,713,0.1
+2026-09-04,INV-2764,Courts Megastore,Mixer Grinder 750W,Home Appliances,Central,4,39,0.03
+2026-09-04,INV-2765,Mustafa Centre,Dell Inspiron 15,Laptops,Central,2,1328,0.03
+2026-09-04,INV-2766,Sim Lim Traders,Home Theatre 5.1,Audio,Central,1,493,0.04
+2026-09-05,INV-2767,JB Electronics Mart,MacBook Air M3,Laptops,North,1,2981,0.06
+2026-09-05,INV-2768,Tampines Mobile Point,iPhone 13,Mobiles,East,4,722,0.02
+2026-09-05,INV-2769,Harvey Norman SG,Keyboard Combo,Accessories,West,13,52,0.04
+2026-09-05,INV-2770,Sim Lim Traders,Dell Inspiron 15,Laptops,Central,3,1432,0.0
+2026-09-05,INV-2771,Challenger Retail,HDMI Cable 2m,Accessories,Central,13,49,0.0
+2026-09-05,INV-2772,Courts Megastore,Realme 12 Pro,Mobiles,Central,2,1424,0.06
+2026-09-05,INV-2773,Gain City,Ceiling Fan 1200mm,Home Appliances,North,4,523,0.06
+2026-09-06,INV-2774,Mustafa Centre,Mixer Grinder 750W,Home Appliances,Central,3,611,0.07
+2026-09-06,INV-2775,Sim Lim Traders,Lenovo IdeaPad 5,Laptops,Central,3,2783,0.06
+2026-09-06,INV-2776,Sim Lim Traders,Mixer Grinder 750W,Home Appliances,Central,4,876,0.02
+2026-09-06,INV-2777,Mustafa Centre,Dell Inspiron 15,Laptops,Central,3,2234,0.06
+2026-09-06,INV-2778,Challenger Retail,Party Speaker,Audio,Central,4,386,0.03
+2026-09-06,INV-2779,Gain City,iPhone 13,Mobiles,North,2,783,0.01
+2026-09-06,INV-2780,Courts Megastore,Air Cooler 90L,Home Appliances,Central,2,944,0.03
+2026-09-07,INV-2781,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,4,248,0.01
+2026-09-07,INV-2782,Courts Megastore,OnePlus Nord 4,Mobiles,Central,2,585,0.06
+2026-09-07,INV-2783,Harvey Norman SG,Dell Inspiron 15,Laptops,West,3,1536,0.09
+2026-09-07,INV-2784,Challenger Retail,Pixel 8a,Mobiles,Central,6,1049,0.06
+2026-09-07,INV-2785,Best Denki,HDMI Cable 2m,Accessories,East,15,24,0.01
+2026-09-08,INV-2786,Harvey Norman SG,Ceiling Fan 1200mm,Home Appliances,West,1,979,0.03
+2026-09-08,INV-2787,JB Electronics Mart,Laptop Sleeve 15in,Accessories,North,3,16,0.0
+2026-09-08,INV-2788,Courts Megastore,Pixel 8a,Mobiles,Central,5,714,0.04
+2026-09-08,INV-2789,Courts Megastore,Mixer Grinder 750W,Home Appliances,Central,2,361,0.05
+2026-09-08,INV-2790,Best Denki,Induction Cooktop,Home Appliances,East,2,543,0.04
+2026-09-08,INV-2791,Audio House,Vivo V40,Mobiles,Central,1,577,0.06
+2026-09-09,INV-2792,Mustafa Centre,HDMI Cable 2m,Accessories,Central,18,93,0.0
+2026-09-09,INV-2793,Audio House,Redmi Note 13,Mobiles,Central,3,835,0.03
+2026-09-09,INV-2794,Challenger Retail,Lenovo IdeaPad 5,Laptops,Central,3,2112,0.0
+2026-09-09,INV-2795,Audio House,ASUS Vivobook 16,Laptops,Central,3,2795,0.1
+2026-09-09,INV-2796,Best Denki,Ceiling Fan 1200mm,Home Appliances,East,3,1074,0.04
+2026-09-09,INV-2797,Penang Tech Hub,Home Theatre 5.1,Audio,North-East,5,295,0.09
+2026-09-10,INV-2798,Sim Lim Traders,iPhone 13,Mobiles,Central,6,427,0.07
+2026-09-10,INV-2799,Mustafa Centre,Air Cooler 90L,Home Appliances,Central,3,824,0.09
+2026-09-10,INV-2800,Challenger Retail,Redmi Note 13,Mobiles,Central,2,440,0.06
+2026-09-10,INV-2801,Mustafa Centre,Wired Headphones,Audio,Central,7,139,0.08
+2026-09-10,INV-2802,Courts Megastore,Air Cooler 90L,Home Appliances,Central,2,77,0.02
+2026-09-11,INV-2803,Courts Megastore,Power Bank 20000mAh,Accessories,Central,19,37,0.02
+2026-09-11,INV-2804,Sim Lim Traders,Power Bank 20000mAh,Accessories,Central,14,55,0.03
+2026-09-11,INV-2805,Courts Megastore,Induction Cooktop,Home Appliances,Central,1,1095,0.05
+2026-09-11,INV-2806,Harvey Norman SG,Ceiling Fan 1200mm,Home Appliances,West,2,235,0.01
+2026-09-11,INV-2807,Sim Lim Traders,Home Theatre 5.1,Audio,Central,2,110,0.02
+2026-09-11,INV-2808,Penang Tech Hub,Power Bank 20000mAh,Accessories,North-East,20,36,0.02
+2026-09-11,INV-2809,Best Denki,Oppo Reno 12,Mobiles,East,1,820,0.05
+2026-09-12,INV-2810,Courts Megastore,HDMI Cable 2m,Accessories,Central,8,56,0.01
+2026-09-12,INV-2811,Gain City,Soundbar 5.1,Audio,North,2,497,0.03
+2026-09-12,INV-2812,Harvey Norman SG,Air Cooler 90L,Home Appliances,West,2,701,0.04
+2026-09-12,INV-2813,Courts Megastore,iPhone 13,Mobiles,Central,3,1377,0.08
+2026-09-12,INV-2814,Harvey Norman SG,USB-C Cable 1m,Accessories,West,18,45,0.01
+2026-09-12,INV-2815,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,1,875,0.09
+2026-09-12,INV-2816,Harvey Norman SG,Soundbar 5.1,Audio,West,1,479,0.02
+2026-09-13,INV-2817,JB Electronics Mart,ThinkPad E14,Laptops,North,3,2677,0.05
+2026-09-13,INV-2818,Challenger Retail,Lenovo IdeaPad 5,Laptops,Central,3,1493,0.03
+2026-09-13,INV-2819,JB Electronics Mart,Soundbar 5.1,Audio,North,4,304,0.06
+2026-09-13,INV-2820,Challenger Retail,Lenovo IdeaPad 5,Laptops,Central,3,2139,0.03
+2026-09-13,INV-2821,Gain City,Ceiling Fan 1200mm,Home Appliances,North,4,553,0.02
+2026-09-13,INV-2822,Gain City,Realme 12 Pro,Mobiles,North,4,401,0.07
+2026-09-13,INV-2823,Gain City,Home Theatre 5.1,Audio,North,6,181,0.07
+2026-09-13,INV-2824,Audio House,ThinkPad E14,Laptops,Central,3,1910,0.1
+2026-09-14,INV-2825,KL Gadget World,HP Pavilion 15,Laptops,North-East,2,2446,0.06
+2026-09-14,INV-2826,Courts Megastore,ASUS Vivobook 16,Laptops,Central,1,2273,0.08
+2026-09-14,INV-2827,Tampines Mobile Point,Oppo Reno 12,Mobiles,East,4,1422,0.08
+2026-09-14,INV-2828,Challenger Retail,Oppo Reno 12,Mobiles,Central,3,1320,0.02
+2026-09-14,INV-2829,JB Electronics Mart,Soundbar 5.1,Audio,North,6,296,0.02
+2026-09-14,INV-2830,Best Denki,Wired Headphones,Audio,East,3,317,0.06
+2026-09-15,INV-2831,Gain City,Induction Cooktop,Home Appliances,North,3,175,0.07
+2026-09-15,INV-2832,JB Electronics Mart,Redmi Note 13,Mobiles,North,1,349,0.05
+2026-09-15,INV-2833,Courts Megastore,Wireless Mouse,Accessories,Central,16,28,0.01
+2026-09-15,INV-2834,Courts Megastore,65W GaN Charger,Accessories,Central,4,59,0.04
+2026-09-15,INV-2835,Courts Megastore,Keyboard Combo,Accessories,Central,4,46,0.02
+2026-09-15,INV-2836,Best Denki,Home Theatre 5.1,Audio,East,4,440,0.07
+2026-09-16,INV-2837,Courts Megastore,Realme 12 Pro,Mobiles,Central,3,279,0.02
+2026-09-16,INV-2838,Sim Lim Traders,Soundbar 5.1,Audio,Central,2,50,0.1
+2026-09-16,INV-2839,Sim Lim Traders,Soundbar 2.1,Audio,Central,4,119,0.0
+2026-09-16,INV-2840,KL Gadget World,Induction Cooktop,Home Appliances,North-East,4,612,0.04
+2026-09-16,INV-2841,JB Electronics Mart,Bluetooth Earbuds,Accessories,North,5,80,0.03
+2026-09-17,INV-2842,Mustafa Centre,Lenovo IdeaPad 5,Laptops,Central,1,911,0.03
+2026-09-17,INV-2843,Challenger Retail,Soundbar 2.1,Audio,Central,8,268,0.09
+2026-09-17,INV-2844,Sim Lim Traders,Bluetooth Earbuds,Accessories,Central,9,22,0.05
+2026-09-17,INV-2845,Harvey Norman SG,Home Theatre 5.1,Audio,West,1,25,0.07
+2026-09-17,INV-2846,Courts Megastore,LED TV 43in,Home Appliances,Central,4,81,0.1
+2026-09-18,INV-2847,Challenger Retail,Realme 12 Pro,Mobiles,Central,6,984,0.01
+2026-09-18,INV-2848,JB Electronics Mart,iPhone 13,Mobiles,North,6,1382,0.02
+2026-09-18,INV-2849,Best Denki,Air Cooler 90L,Home Appliances,East,4,32,0.08
+2026-09-18,INV-2850,Courts Megastore,Party Speaker,Audio,Central,7,210,0.07
+2026-09-18,INV-2851,Courts Megastore,LED TV 43in,Home Appliances,Central,2,712,0.08
+2026-09-18,INV-2852,Challenger Retail,Mixer Grinder 750W,Home Appliances,Central,4,406,0.05
+2026-09-19,INV-2853,Best Denki,USB-C Cable 1m,Accessories,East,1,84,0.01
+2026-09-19,INV-2854,Challenger Retail,Oppo Reno 12,Mobiles,Central,2,705,0.08
+2026-09-19,INV-2855,Gain City,Bluetooth Earbuds,Accessories,North,11,19,0.01
+2026-09-19,INV-2856,Gain City,Soundbar 2.1,Audio,North,6,306,0.05
+2026-09-19,INV-2857,Best Denki,65W GaN Charger,Accessories,East,17,70,0.04
+2026-09-19,INV-2858,Challenger Retail,Laptop Sleeve 15in,Accessories,Central,17,18,0.0
+2026-09-19,INV-2859,Courts Megastore,Party Speaker,Audio,Central,8,60,0.03
+2026-09-19,INV-2860,Harvey Norman SG,USB-C Cable 1m,Accessories,West,20,5,0.01
+2026-09-20,INV-2861,Tampines Mobile Point,Party Speaker,Audio,East,4,487,0.02
+2026-09-20,INV-2862,Courts Megastore,HDMI Cable 2m,Accessories,Central,18,88,0.04
+2026-09-20,INV-2863,Mustafa Centre,Party Speaker,Audio,Central,8,266,0.08
+2026-09-20,INV-2864,Challenger Retail,Induction Cooktop,Home Appliances,Central,2,342,0.09
+2026-09-20,INV-2865,Harvey Norman SG,Power Bank 20000mAh,Accessories,West,9,57,0.05
+2026-09-20,INV-2866,Harvey Norman SG,OnePlus Nord 4,Mobiles,West,6,929,0.04
+2026-09-20,INV-2867,Harvey Norman SG,Home Theatre 5.1,Audio,West,8,344,0.02
+2026-09-20,INV-2868,Gain City,Soundbar 5.1,Audio,North,8,494,0.04
+2026-09-20,INV-2869,Gain City,Air Cooler 90L,Home Appliances,North,1,91,0.1
+2026-09-21,INV-2870,Courts Megastore,Power Bank 20000mAh,Accessories,Central,5,34,0.02
+2026-09-21,INV-2871,Challenger Retail,Bluetooth Earbuds,Accessories,Central,16,17,0.03
+2026-09-21,INV-2872,JB Electronics Mart,Electric Kettle 1.5L,Home Appliances,North,3,768,0.07
+2026-09-21,INV-2873,Audio House,MacBook Air M3,Laptops,Central,1,2314,0.05
+2026-09-21,INV-2874,Mustafa Centre,Lenovo IdeaPad 5,Laptops,Central,1,2766,0.0
+2026-09-22,INV-2875,Mustafa Centre,Realme 12 Pro,Mobiles,Central,1,815,0.07
+2026-09-22,INV-2876,Harvey Norman SG,Home Theatre 5.1,Audio,West,3,20,0.01
+2026-09-22,INV-2877,Challenger Retail,Electric Kettle 1.5L,Home Appliances,Central,1,145,0.07
+2026-09-22,INV-2878,Courts Megastore,Realme 12 Pro,Mobiles,Central,1,1466,0.06
+2026-09-22,INV-2879,Sim Lim Traders,Soundbar 5.1,Audio,Central,3,325,0.03
+2026-09-22,INV-2880,JB Electronics Mart,HP Pavilion 15,Laptops,North,2,826,0.06
+2026-09-23,INV-2881,Courts Megastore,Soundbar 2.1,Audio,Central,2,492,0.04
+2026-09-23,INV-2882,Penang Tech Hub,ThinkPad E14,Laptops,North-East,3,1915,0.02
+2026-09-23,INV-2883,Courts Megastore,HP Pavilion 15,Laptops,Central,3,2892,0.01
+2026-09-23,INV-2884,Gain City,Party Speaker,Audio,North,5,134,0.08
+2026-09-23,INV-2885,Courts Megastore,Party Speaker,Audio,Central,4,432,0.07
+2026-09-23,INV-2886,JB Electronics Mart,Wired Headphones,Audio,North,2,73,0.08
+2026-09-23,INV-2887,JB Electronics Mart,Realme 12 Pro,Mobiles,North,6,489,0.07
+2026-09-24,INV-2888,Courts Megastore,Lenovo IdeaPad 5,Laptops,Central,1,1110,0.01
+2026-09-24,INV-2889,Courts Megastore,Wireless Mouse,Accessories,Central,7,63,0.02
+2026-09-24,INV-2890,Challenger Retail,Dell Inspiron 15,Laptops,Central,3,2535,0.05
+2026-09-24,INV-2891,Best Denki,ThinkPad E14,Laptops,East,3,1777,0.04
+2026-09-24,INV-2892,Tampines Mobile Point,Realme 12 Pro,Mobiles,East,5,1112,0.06
+2026-09-24,INV-2893,Penang Tech Hub,Pixel 8a,Mobiles,North-East,5,575,0.08
+2026-09-25,INV-2894,Mustafa Centre,Bluetooth Speaker,Audio,Central,7,180,0.07
+2026-09-25,INV-2895,Best Denki,Party Speaker,Audio,East,7,422,0.04
+2026-09-25,INV-2896,Courts Megastore,Induction Cooktop,Home Appliances,Central,3,211,0.03
+2026-09-25,INV-2897,Best Denki,Soundbar 2.1,Audio,East,1,293,0.03
+2026-09-25,INV-2898,Mustafa Centre,Mixer Grinder 750W,Home Appliances,Central,3,900,0.03
+2026-09-26,INV-2899,Best Denki,ASUS Vivobook 16,Laptops,East,3,1910,0.09
+2026-09-26,INV-2900,Audio House,Realme 12 Pro,Mobiles,Central,6,531,0.06
+2026-09-26,INV-2901,Challenger Retail,Laptop Sleeve 15in,Accessories,Central,9,44,0.02
+2026-09-26,INV-2902,Tampines Mobile Point,Ceiling Fan 1200mm,Home Appliances,East,1,806,0.02
+2026-09-26,INV-2903,JB Electronics Mart,Oppo Reno 12,Mobiles,North,3,1446,0.0
+2026-09-26,INV-2904,Harvey Norman SG,Wired Headphones,Audio,West,4,298,0.02
+2026-09-26,INV-2905,Challenger Retail,65W GaN Charger,Accessories,Central,15,34,0.05
+2026-09-26,INV-2906,Courts Megastore,Soundbar 5.1,Audio,Central,3,25,0.07
+2026-09-27,INV-2907,Courts Megastore,Soundbar 5.1,Audio,Central,7,78,0.05
+2026-09-27,INV-2908,Sim Lim Traders,Induction Cooktop,Home Appliances,Central,2,957,0.02
+2026-09-27,INV-2909,Penang Tech Hub,OnePlus Nord 4,Mobiles,North-East,5,978,0.07
+2026-09-27,INV-2910,Penang Tech Hub,Air Cooler 90L,Home Appliances,North-East,4,505,0.1
+2026-09-27,INV-2911,Harvey Norman SG,Soundbar 5.1,Audio,West,6,472,0.03
+2026-09-27,INV-2912,Courts Megastore,Wired Headphones,Audio,Central,7,165,0.09
+2026-09-27,INV-2913,Gain City,Realme 12 Pro,Mobiles,North,5,501,0.03
+2026-09-27,INV-2914,Audio House,Soundbar 5.1,Audio,Central,2,334,0.07
+2026-09-28,INV-2915,Challenger Retail,Soundbar 2.1,Audio,Central,7,326,0.03
+2026-09-28,INV-2916,Harvey Norman SG,Party Speaker,Audio,West,4,384,0.01
+2026-09-28,INV-2917,Audio House,Lenovo IdeaPad 5,Laptops,Central,1,2458,0.02
+2026-09-28,INV-2918,Gain City,HDMI Cable 2m,Accessories,North,19,85,0.05
+2026-09-28,INV-2919,Sim Lim Traders,HDMI Cable 2m,Accessories,Central,18,91,0.01
+2026-09-29,INV-2920,Challenger Retail,Ceiling Fan 1200mm,Home Appliances,Central,3,834,0.09
+2026-09-29,INV-2921,Harvey Norman SG,Mixer Grinder 750W,Home Appliances,West,4,957,0.02
+2026-09-29,INV-2922,KL Gadget World,MacBook Air M3,Laptops,North-East,1,1808,0.09
+2026-09-29,INV-2923,KL Gadget World,Home Theatre 5.1,Audio,North-East,7,298,0.05
+2026-09-29,INV-2924,Harvey Norman SG,Wired Headphones,Audio,West,1,175,0.09
+2026-09-29,INV-2925,Sim Lim Traders,Induction Cooktop,Home Appliances,Central,2,352,0.0
+2026-09-29,INV-2926,Sim Lim Traders,Induction Cooktop,Home Appliances,Central,1,929,0.01
+2026-09-30,INV-2927,Penang Tech Hub,MacBook Air M3,Laptops,North-East,1,1504,0.06
+2026-09-30,INV-2928,KL Gadget World,USB-C Cable 1m,Accessories,North-East,19,13,0.02
+2026-09-30,INV-2929,Tampines Mobile Point,Dell Inspiron 15,Laptops,East,3,2232,0.03
+2026-09-30,INV-2930,Harvey Norman SG,Galaxy A55,Mobiles,West,6,1316,0.07
+2026-09-30,INV-2931,Harvey Norman SG,OnePlus Nord 4,Mobiles,West,4,1395,0.02
+2026-09-30,INV-2932,Courts Megastore,Mixer Grinder 750W,Home Appliances,Central,4,176,0.05
+2026-07-15,INV-2933,Courts Megastore,ThinkPad E14,Laptops,Central,300,1299,0.05
