@@ -1,0 +1,11 @@
+txn_id,partner,date,type,amount_aed
+T001,Partner A,2026-04-01,Capital,500000
+T002,Partner B,2026-04-01,Capital,300000
+T003,Partner C,2026-04-01,Capital,200000
+T004,Partner A,2026-05-08,Drawing,8000
+T005,Partner C,2026-05-19,Drawing,8000
+T006,Partner C,2026-07-20,Drawing,5000
+T007,Partner A,2026-08-06,Drawing,8000
+T008,Partner C,2026-08-05,Drawing,8000
+T009,Partner A,2026-09-11,Drawing,5000
+T010,Partner B,2026-09-20,Drawing,5000
