@@ -1,0 +1,25 @@
+unit_id,property,unit_no,type,tenant,monthly_rent_aed,status,lease_start
+U01,Marina Heights,MA-01,2BR,Ahmed S.,4500,Occupied,2026-01-01
+U02,Marina Heights,MA-02,Studio,Priya N.,4500,Occupied,2026-01-01
+U03,Marina Heights,MA-03,3BR,John M.,4000,Occupied,2026-01-01
+U04,Marina Heights,MA-04,Studio,Fatima K.,6000,Occupied,2026-01-01
+U05,Marina Heights,MA-05,1BR,Ravi T.,3500,Occupied,2026-01-01
+U06,Marina Heights,MA-06,3BR,Sara L.,4500,Occupied,2026-01-01
+U07,Marina Heights,MA-07,3BR,,4000,Vacant,
+U08,Marina Heights,MA-08,3BR,Meena D.,7500,Occupied,2026-01-01
+U09,Al Noor Residency,AL-01,Studio,Khalid R.,4500,Occupied,2026-01-01
+U10,Al Noor Residency,AL-02,3BR,Anita P.,5500,Occupied,2026-01-01
+U11,Al Noor Residency,AL-03,3BR,George V.,5500,Occupied,2026-01-01
+U12,Al Noor Residency,AL-04,2BR,Layla A.,5000,Occupied,2026-01-01
+U13,Al Noor Residency,AL-05,2BR,Vikram S.,7500,Occupied,2026-01-01
+U14,Al Noor Residency,AL-06,Studio,Noura B.,4500,Occupied,2026-01-01
+U15,Al Noor Residency,AL-07,1BR,,3500,Vacant,
+U16,Al Noor Residency,AL-08,2BR,Hana Y.,3500,Occupied,2026-01-01
+U17,Palm Court Villas,PA-01,1BR,Sunil K.,5000,Occupied,2026-01-01
+U18,Palm Court Villas,PA-02,1BR,Mariam F.,4000,Occupied,2026-01-01
+U19,Palm Court Villas,PA-03,Studio,Arjun R.,3500,Occupied,2026-01-01
+U20,Palm Court Villas,PA-04,Studio,Dina S.,3500,Occupied,2026-01-01
+U21,Palm Court Villas,PA-05,Studio,Ahmed S.,4500,Occupied,2026-01-01
+U22,Palm Court Villas,PA-06,3BR,,4000,Vacant,
+U23,Palm Court Villas,PA-07,2BR,John M.,5000,Occupied,2026-01-01
+U24,Palm Court Villas,PA-08,Studio,Fatima K.,6000,Occupied,2026-01-01
