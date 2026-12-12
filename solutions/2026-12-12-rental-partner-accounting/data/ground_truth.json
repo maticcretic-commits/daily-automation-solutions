@@ -1,0 +1,64 @@
+{
+ "units": 24,
+ "occupied": 21,
+ "vacant": 3,
+ "due_rows": 126,
+ "collections": 117,
+ "expenses": 36,
+ "total_due": 612000,
+ "total_collected": 551400,
+ "total_outstanding": 60600,
+ "total_expenses": 62731,
+ "net_profit": 488669,
+ "collection_pct": 0.90098,
+ "monthly": {
+  "2026-04": {
+   "due": 102000,
+   "collected": 94650,
+   "expenses": 10944
+  },
+  "2026-05": {
+   "due": 102000,
+   "collected": 92825,
+   "expenses": 13488
+  },
+  "2026-06": {
+   "due": 102000,
+   "collected": 89750,
+   "expenses": 9615
+  },
+  "2026-07": {
+   "due": 102000,
+   "collected": 94450,
+   "expenses": 9773
+  },
+  "2026-08": {
+   "due": 102000,
+   "collected": 89875,
+   "expenses": 9493
+  },
+  "2026-09": {
+   "due": 102000,
+   "collected": 89850,
+   "expenses": 9418
+  }
+ },
+ "partners": {
+  "Partner A": {
+   "share": 0.5,
+   "capital": 500000,
+   "drawings": 21000
+  },
+  "Partner B": {
+   "share": 0.3,
+   "capital": 300000,
+   "drawings": 5000
+  },
+  "Partner C": {
+   "share": 0.2,
+   "capital": 200000,
+   "drawings": 21000
+  }
+ },
+ "arrears_units": 12
+}
