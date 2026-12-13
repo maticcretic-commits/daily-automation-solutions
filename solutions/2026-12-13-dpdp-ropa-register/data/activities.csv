@@ -1,0 +1,19 @@
+id,activity,department,purpose,data_categories,subjects,lawful_basis,sensitivity,volume_band,retention_months,system,owner,review_due,cross_border
+PA-01,Loan application & KYC,Credit,"Onboard borrowers, verify identity","Name, PAN, Aadhaar last-4, address, photo",Borrowers,Consent,3,10k-100k,96,LOS,Credit Head,2027-03-31,No
+PA-02,Credit bureau enquiry,Credit,Assess creditworthiness,"PAN, loan history, bureau score",Borrowers,Consent,3,10k-100k,96,LOS,Credit Head,2027-03-31,No
+PA-03,Loan disbursement,Operations,Pay sanctioned loans to bank accounts,"Name, bank account, IFSC",Borrowers,Contract,3,10k-100k,96,Core lending,Ops Head,2027-06-30,No
+PA-04,EMI collection & NACH mandates,Collections,Collect repayments,"Bank account, mandate, payment history",Borrowers,Contract,3,10k-100k,96,Collections app,Collections Head,2026-11-30,No
+PA-05,Collections calling & field visits,Collections,Follow up overdue accounts,"Phone, address, overdue amount, visit notes",Borrowers,Legitimate use,2,1k-10k,60,Collections app,Collections Head,2027-01-31,No
+PA-06,WhatsApp/SMS payment reminders,Collections,Send due-date reminders,"Phone, name, EMI amount",Borrowers,Consent,2,10k-100k,36,Messaging gateway,Collections Head,2027-02-28,No
+PA-07,Employee payroll,HR,"Pay salaries, PF/ESI, TDS","PAN, bank account, salary, PF number",Employees,Legal obligation,3,<1k,96,HRMS,HR Head,2027-04-30,No
+PA-08,Recruitment,HR,Hire staff,"CV, phone, email, interview notes",Candidates,Consent,1,<1k,12,HRMS,HR Head,2026-10-31,No
+PA-09,CCTV at branches,Admin,Premises security,Video footage,"Visitors, employees",Legitimate use,2,1k-10k,3,NVR,Admin Head,2027-05-31,No
+PA-10,Website & lead forms,Marketing,Capture enquiries,"Name, phone, email, loan interest",Prospects,Consent,1,1k-10k,24,CRM,Marketing Head,2027-03-31,Yes
+PA-11,Marketing campaigns,Marketing,Promote loan products,"Phone, email, product holdings",Customers,Consent,1,10k-100k,24,CRM,Marketing Head,2026-12-31,Yes
+PA-12,Customer grievances,Customer Care,Resolve complaints,"Name, account, complaint text, call recording",Customers,Legal obligation,2,1k-10k,96,CRM,CC Head,2027-06-30,No
+PA-13,Fraud monitoring,Risk,Detect application fraud,"Device ID, IP, PAN, velocity signals",Applicants,Legitimate use,3,10k-100k,60,Fraud tool,Risk Head,2027-01-31,Yes
+PA-14,Regulatory reporting (RBI returns),Compliance,File statutory returns,"Portfolio aggregates, borrower identifiers",Borrowers,Legal obligation,3,10k-100k,120,Reporting tool,Compliance Officer,2027-03-31,No
+PA-15,Vendor & DSA onboarding,Operations,Appoint sourcing agents,"PAN, GST, bank account, agreement",Vendors,Contract,2,<1k,96,Vendor portal,Ops Head,2027-06-30,No
+PA-16,Insurance cross-sell referrals,Marketing,Refer borrowers to insurer,"Name, phone, loan amount",,,2,1k-10k,24,CRM,Marketing Head,2026-09-30,No
+PA-17,Data analytics & MIS,Finance,Portfolio dashboards,"Aggregated portfolio, branch KPIs",Borrowers,Legitimate use,1,10k-100k,60,BI tool,Finance Head,2027-04-30,Yes
+PA-18,Archived closed-loan records,Operations,Retain closed files for audit,Full loan file,Ex-borrowers,Legal obligation,3,10k-100k,96,Archive,Ops Head,2026-08-31,No
