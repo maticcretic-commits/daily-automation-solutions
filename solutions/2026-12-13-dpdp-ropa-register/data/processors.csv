@@ -1,0 +1,9 @@
+name,service,data_shared,dpa_signed,dpa_expiry,sub_processors,location
+BureauCo,Credit bureau,"PAN, loan history",Yes,2027-06-30,No,India
+MsgGateway,WhatsApp/SMS gateway,"Phone, EMI amount",Yes,2027-01-31,Yes,India
+CloudCRM,CRM hosting,"Leads, complaints",Yes,2026-12-31,Yes,Overseas
+FraudTool Inc,Fraud scoring,"Device, IP, PAN hash",No,,Yes,Overseas
+Insurer Partner,Insurance referrals,"Name, phone, loan amount",No,,No,India
+HRMS Vendor,HR & payroll SaaS,Employee records,Yes,2027-09-30,Yes,India
+BI Cloud,Dashboards,Portfolio aggregates,Yes,2027-03-31,Yes,Overseas
+ArchiveCo,Records storage,Closed loan files,Yes,2026-10-31,No,India
