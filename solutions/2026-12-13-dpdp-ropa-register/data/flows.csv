@@ -1,0 +1,15 @@
+id,from,to,data,channel,frequency,encrypted,activity_ref
+DF-01,Borrower,Branch / LOS,KYC documents,In person / upload,Per application,Yes,PA-01
+DF-02,LOS,Credit bureau,"PAN, enquiry request",API (TLS),Per application,Yes,PA-02
+DF-03,Credit bureau,LOS,Bureau report & score,API (TLS),Per application,Yes,PA-02
+DF-04,Core lending,Bank / NACH sponsor,Mandate & debit files,SFTP,Daily,Yes,PA-04
+DF-05,Collections app,Messaging gateway,"Phone, EMI amount",API (TLS),Daily,Yes,PA-06
+DF-06,Messaging gateway,Borrower,Reminder message,WhatsApp/SMS,Daily,Yes,PA-06
+DF-07,Website form,"CRM (cloud, overseas region)",Lead details,HTTPS,Real-time,Yes,PA-10
+DF-08,LOS,Fraud tool (cloud),"Device, IP, PAN hash",API (TLS),Real-time,Yes,PA-13
+DF-09,Core lending,Reporting tool,Portfolio extract,SFTP,Monthly,Yes,PA-14
+DF-10,CRM,Insurer partner,"Name, phone, loan amount",Email attachment,Weekly,No,PA-16
+DF-11,HRMS,Payroll bank file,Salary credits,SFTP,Monthly,Yes,PA-07
+DF-12,Branch NVR,Admin office,CCTV footage,LAN,Continuous,No,PA-09
+DF-13,Core lending,BI tool (cloud),Portfolio aggregates,API (TLS),Daily,Yes,PA-17
+DF-14,Collections app,Field agent phone,"Borrower address, overdue",Mobile app sync,Daily,Yes,PA-05
