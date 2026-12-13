@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-12-13",
+  "activities": 18,
+  "high_risk": 8,
+  "missing_basis": 1,
+  "review_overdue": 4,
+  "cross_border": 4,
+  "flows": 14,
+  "flows_unencrypted": 2,
+  "processors": 8,
+  "processors_no_dpa": 2,
+  "processors_dpa_expired": 1,
+  "rights_total": 10,
+  "rights_open": 5,
+  "rights_overdue": 1
+}
