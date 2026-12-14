@@ -1,0 +1,630 @@
+date,customer,product,qty,unit_price
+2026-04-01,City Mart,Tea 500g,14,240
+2026-04-01,Sharma Traders,Sugar 1kg,26,45
+2026-04-02,City Mart,Biscuits Carton,12,680
+2026-04-02,Sharma Traders,Wheat Flour 10kg,19,420
+2026-04-03,Anand Distributors,Mustard Oil 1L,13,185
+2026-04-03,Ganga Stores,Wheat Flour 10kg,28,420
+2026-04-04,Sharma Traders,Sugar 1kg,30,45
+2026-04-04,Patna Retail Co,Tea 500g,62,240
+2026-04-05,Ganga Stores,Dal Arhar 1kg,11,165
+2026-04-05,City Mart,Detergent 1kg,31,120
+2026-04-05,FreshKart,Milk Powder 400g,27,310
+2026-04-06,Kumar Enterprises,Biscuits Carton,56,680
+2026-04-06,Patna Retail Co,Biscuits Carton,38,680
+2026-04-06,Ganga Stores,Tea 500g,49,240
+2026-04-07,Kumar Enterprises,Biscuits Carton,48,680
+2026-04-07,Ganga Stores,Tea 500g,16,240
+2026-04-08,Sharma Traders,Biscuits Carton,46,680
+2026-04-08,FreshKart,Dal Arhar 1kg,80,165
+2026-04-08,City Mart,Detergent 1kg,34,120
+2026-04-09,Kumar Enterprises,Wheat Flour 10kg,50,420
+2026-04-09,City Mart,Dal Arhar 1kg,37,165
+2026-04-09,Anand Distributors,Milk Powder 400g,57,310
+2026-04-09,Ganga Stores,Soap Pack,19,95
+2026-04-10,Anand Distributors,Sugar 1kg,10,45
+2026-04-10,City Mart,Dal Arhar 1kg,54,165
+2026-04-10,Ganga Stores,Mustard Oil 1L,40,185
+2026-04-10,Metro Wholesale,Detergent 1kg,61,120
+2026-04-10,City Mart,Milk Powder 400g,43,310
+2026-04-11,FreshKart,Milk Powder 400g,53,310
+2026-04-11,Anand Distributors,Wheat Flour 10kg,48,420
+2026-04-11,FreshKart,Dal Arhar 1kg,59,165
+2026-04-11,Ganga Stores,Biscuits Carton,26,680
+2026-04-12,Kumar Enterprises,Biscuits Carton,8,680
+2026-04-12,Ganga Stores,Sugar 1kg,36,45
+2026-04-12,Kumar Enterprises,Soap Pack,34,95
+2026-04-13,Kumar Enterprises,Mustard Oil 1L,59,185
+2026-04-13,Metro Wholesale,Tea 500g,40,240
+2026-04-13,City Mart,Sugar 1kg,63,45
+2026-04-14,Metro Wholesale,Milk Powder 400g,7,310
+2026-04-14,Anand Distributors,Wheat Flour 10kg,79,420
+2026-04-15,Sharma Traders,Soap Pack,76,95
+2026-04-15,Patna Retail Co,Mustard Oil 1L,49,185
+2026-04-16,FreshKart,Mustard Oil 1L,13,185
+2026-04-16,Metro Wholesale,Tea 500g,45,240
+2026-04-16,Metro Wholesale,Detergent 1kg,11,120
+2026-04-16,Ganga Stores,Milk Powder 400g,60,310
+2026-04-17,Ganga Stores,Biscuits Carton,33,680
+2026-04-17,Patna Retail Co,Sugar 1kg,22,45
+2026-04-17,FreshKart,Detergent 1kg,16,120
+2026-04-17,City Mart,Milk Powder 400g,6,310
+2026-04-17,FreshKart,Wheat Flour 10kg,16,420
+2026-04-18,Patna Retail Co,Mustard Oil 1L,40,185
+2026-04-18,Ganga Stores,Dal Arhar 1kg,57,165
+2026-04-18,FreshKart,Rice 25kg,27,1450
+2026-04-19,City Mart,Wheat Flour 10kg,31,420
+2026-04-19,Patna Retail Co,Detergent 1kg,51,120
+2026-04-19,Metro Wholesale,Tea 500g,66,240
+2026-04-19,Kumar Enterprises,Rice 25kg,11,1450
+2026-04-19,Patna Retail Co,Dal Arhar 1kg,31,165
+2026-04-20,City Mart,Mustard Oil 1L,59,185
+2026-04-20,Metro Wholesale,Dal Arhar 1kg,15,165
+2026-04-20,City Mart,Soap Pack,76,95
+2026-04-20,Metro Wholesale,Milk Powder 400g,21,310
+2026-04-21,Kumar Enterprises,Wheat Flour 10kg,48,420
+2026-04-21,Patna Retail Co,Sugar 1kg,58,45
+2026-04-21,Patna Retail Co,Sugar 1kg,40,45
+2026-04-21,Patna Retail Co,Dal Arhar 1kg,13,165
+2026-04-22,FreshKart,Dal Arhar 1kg,51,165
+2026-04-22,City Mart,Dal Arhar 1kg,32,165
+2026-04-22,Sharma Traders,Wheat Flour 10kg,36,420
+2026-04-22,FreshKart,Tea 500g,13,240
+2026-04-22,Sharma Traders,Detergent 1kg,66,120
+2026-04-23,Kumar Enterprises,Mustard Oil 1L,64,185
+2026-04-23,Kumar Enterprises,Tea 500g,5,240
+2026-04-23,Ganga Stores,Rice 25kg,13,1450
+2026-04-23,Sharma Traders,Milk Powder 400g,12,310
+2026-04-24,Kumar Enterprises,Rice 25kg,41,1450
+2026-04-24,Sharma Traders,Sugar 1kg,41,45
+2026-04-24,Sharma Traders,Sugar 1kg,50,45
+2026-04-24,Metro Wholesale,Biscuits Carton,42,680
+2026-04-25,Patna Retail Co,Mustard Oil 1L,63,185
+2026-04-25,FreshKart,Soap Pack,16,95
+2026-04-26,Patna Retail Co,Milk Powder 400g,65,310
+2026-04-26,Anand Distributors,Mustard Oil 1L,36,185
+2026-04-27,Metro Wholesale,Milk Powder 400g,12,310
+2026-04-27,Anand Distributors,Soap Pack,28,95
+2026-04-27,Kumar Enterprises,Tea 500g,25,240
+2026-04-28,Metro Wholesale,Detergent 1kg,25,120
+2026-04-28,Metro Wholesale,Biscuits Carton,55,680
+2026-04-29,FreshKart,Soap Pack,38,95
+2026-04-29,Metro Wholesale,Wheat Flour 10kg,80,420
+2026-04-30,Patna Retail Co,Rice 25kg,26,1450
+2026-04-30,Kumar Enterprises,Biscuits Carton,9,680
+2026-05-01,Sharma Traders,Milk Powder 400g,59,310
+2026-05-01,Metro Wholesale,Detergent 1kg,16,120
+2026-05-01,Sharma Traders,Soap Pack,59,95
+2026-05-02,FreshKart,Dal Arhar 1kg,15,165
+2026-05-02,Patna Retail Co,Dal Arhar 1kg,43,165
+2026-05-02,Anand Distributors,Mustard Oil 1L,40,185
+2026-05-03,Metro Wholesale,Sugar 1kg,5,45
+2026-05-03,Kumar Enterprises,Sugar 1kg,13,45
+2026-05-03,Sharma Traders,Sugar 1kg,68,45
+2026-05-03,Patna Retail Co,Tea 500g,54,240
+2026-05-04,Ganga Stores,Milk Powder 400g,70,310
+2026-05-04,FreshKart,Soap Pack,70,95
+2026-05-04,Kumar Enterprises,Wheat Flour 10kg,51,420
+2026-05-04,City Mart,Rice 25kg,42,1450
+2026-05-04,Metro Wholesale,Tea 500g,52,240
+2026-05-05,Sharma Traders,Sugar 1kg,50,45
+2026-05-05,Ganga Stores,Mustard Oil 1L,57,185
+2026-05-05,FreshKart,Rice 25kg,38,1450
+2026-05-06,FreshKart,Mustard Oil 1L,16,185
+2026-05-06,Ganga Stores,Milk Powder 400g,15,310
+2026-05-07,Patna Retail Co,Detergent 1kg,45,120
+2026-05-07,Patna Retail Co,Detergent 1kg,77,120
+2026-05-07,City Mart,Tea 500g,23,240
+2026-05-07,Ganga Stores,Wheat Flour 10kg,35,420
+2026-05-07,Sharma Traders,Biscuits Carton,59,680
+2026-05-08,Patna Retail Co,Detergent 1kg,44,120
+2026-05-08,Anand Distributors,Mustard Oil 1L,63,185
+2026-05-09,Ganga Stores,Soap Pack,20,95
+2026-05-09,Patna Retail Co,Mustard Oil 1L,58,185
+2026-05-09,FreshKart,Wheat Flour 10kg,62,420
+2026-05-10,Metro Wholesale,Rice 25kg,51,1450
+2026-05-10,Kumar Enterprises,Dal Arhar 1kg,67,165
+2026-05-10,Anand Distributors,Wheat Flour 10kg,48,420
+2026-05-10,Ganga Stores,Biscuits Carton,30,680
+2026-05-10,City Mart,Mustard Oil 1L,14,185
+2026-05-11,City Mart,Mustard Oil 1L,52,185
+2026-05-11,Patna Retail Co,Sugar 1kg,31,45
+2026-05-12,FreshKart,Soap Pack,47,95
+2026-05-12,Kumar Enterprises,Rice 25kg,59,1450
+2026-05-12,Sharma Traders,Sugar 1kg,26,45
+2026-05-12,City Mart,Soap Pack,46,95
+2026-05-13,Metro Wholesale,Tea 500g,39,240
+2026-05-13,Kumar Enterprises,Sugar 1kg,5,45
+2026-05-13,Kumar Enterprises,Wheat Flour 10kg,59,420
+2026-05-14,FreshKart,Rice 25kg,27,1450
+2026-05-14,City Mart,Milk Powder 400g,8,310
+2026-05-15,Ganga Stores,Wheat Flour 10kg,7,420
+2026-05-15,City Mart,Soap Pack,64,95
+2026-05-15,Patna Retail Co,Soap Pack,27,95
+2026-05-15,FreshKart,Rice 25kg,33,1450
+2026-05-16,Ganga Stores,Tea 500g,42,240
+2026-05-16,FreshKart,Rice 25kg,78,1450
+2026-05-16,FreshKart,Wheat Flour 10kg,78,420
+2026-05-16,Anand Distributors,Mustard Oil 1L,34,185
+2026-05-17,Metro Wholesale,Milk Powder 400g,26,310
+2026-05-17,Patna Retail Co,Sugar 1kg,57,45
+2026-05-17,Ganga Stores,Soap Pack,39,95
+2026-05-17,Sharma Traders,Dal Arhar 1kg,30,165
+2026-05-17,Patna Retail Co,Milk Powder 400g,63,310
+2026-05-18,Ganga Stores,Mustard Oil 1L,33,185
+2026-05-18,Anand Distributors,Rice 25kg,58,1450
+2026-05-18,City Mart,Wheat Flour 10kg,34,420
+2026-05-19,Metro Wholesale,Biscuits Carton,69,680
+2026-05-19,City Mart,Detergent 1kg,48,120
+2026-05-19,FreshKart,Rice 25kg,60,1450
+2026-05-20,Metro Wholesale,Dal Arhar 1kg,67,165
+2026-05-20,Metro Wholesale,Detergent 1kg,31,120
+2026-05-20,Anand Distributors,Mustard Oil 1L,19,185
+2026-05-21,Sharma Traders,Sugar 1kg,53,45
+2026-05-21,FreshKart,Milk Powder 400g,17,310
+2026-05-21,Patna Retail Co,Wheat Flour 10kg,48,420
+2026-05-21,Metro Wholesale,Sugar 1kg,51,45
+2026-05-21,Sharma Traders,Soap Pack,48,95
+2026-05-22,Ganga Stores,Milk Powder 400g,46,310
+2026-05-22,City Mart,Milk Powder 400g,54,310
+2026-05-22,Patna Retail Co,Wheat Flour 10kg,74,420
+2026-05-22,Sharma Traders,Milk Powder 400g,55,310
+2026-05-23,Patna Retail Co,Wheat Flour 10kg,32,420
+2026-05-23,Kumar Enterprises,Sugar 1kg,68,45
+2026-05-23,Patna Retail Co,Detergent 1kg,14,120
+2026-05-23,Anand Distributors,Dal Arhar 1kg,31,165
+2026-05-23,Metro Wholesale,Mustard Oil 1L,45,185
+2026-05-24,Patna Retail Co,Milk Powder 400g,28,310
+2026-05-24,Kumar Enterprises,Milk Powder 400g,75,310
+2026-05-25,FreshKart,Tea 500g,47,240
+2026-05-25,Metro Wholesale,Milk Powder 400g,43,310
+2026-05-25,Sharma Traders,Mustard Oil 1L,24,185
+2026-05-25,City Mart,Mustard Oil 1L,40,185
+2026-05-25,Anand Distributors,Detergent 1kg,22,120
+2026-05-26,FreshKart,Dal Arhar 1kg,69,165
+2026-05-26,Kumar Enterprises,Detergent 1kg,51,120
+2026-05-26,Sharma Traders,Mustard Oil 1L,62,185
+2026-05-26,Sharma Traders,Sugar 1kg,43,45
+2026-05-26,Sharma Traders,Dal Arhar 1kg,36,165
+2026-05-27,Anand Distributors,Dal Arhar 1kg,66,165
+2026-05-27,Kumar Enterprises,Wheat Flour 10kg,45,420
+2026-05-28,Sharma Traders,Tea 500g,37,240
+2026-05-28,Sharma Traders,Dal Arhar 1kg,19,165
+2026-05-28,Kumar Enterprises,Detergent 1kg,19,120
+2026-05-29,Metro Wholesale,Tea 500g,14,240
+2026-05-29,Kumar Enterprises,Dal Arhar 1kg,26,165
+2026-05-30,Ganga Stores,Soap Pack,14,95
+2026-05-30,Anand Distributors,Wheat Flour 10kg,14,420
+2026-05-30,Ganga Stores,Sugar 1kg,18,45
+2026-05-30,City Mart,Mustard Oil 1L,62,185
+2026-05-30,Kumar Enterprises,Soap Pack,72,95
+2026-05-31,Sharma Traders,Tea 500g,16,240
+2026-05-31,Anand Distributors,Detergent 1kg,54,120
+2026-05-31,Ganga Stores,Detergent 1kg,76,120
+2026-05-31,FreshKart,Mustard Oil 1L,36,185
+2026-06-01,FreshKart,Tea 500g,51,240
+2026-06-01,Anand Distributors,Wheat Flour 10kg,57,420
+2026-06-01,City Mart,Tea 500g,43,240
+2026-06-02,Sharma Traders,Sugar 1kg,14,45
+2026-06-02,Kumar Enterprises,Milk Powder 400g,42,310
+2026-06-02,FreshKart,Sugar 1kg,62,45
+2026-06-02,Patna Retail Co,Tea 500g,75,240
+2026-06-03,Kumar Enterprises,Biscuits Carton,40,680
+2026-06-03,Metro Wholesale,Sugar 1kg,39,45
+2026-06-03,Patna Retail Co,Wheat Flour 10kg,71,420
+2026-06-03,City Mart,Tea 500g,13,240
+2026-06-03,Anand Distributors,Tea 500g,43,240
+2026-06-04,Kumar Enterprises,Biscuits Carton,73,680
+2026-06-04,City Mart,Tea 500g,53,240
+2026-06-04,Anand Distributors,Detergent 1kg,80,120
+2026-06-05,Patna Retail Co,Rice 25kg,32,1450
+2026-06-05,City Mart,Dal Arhar 1kg,80,165
+2026-06-05,City Mart,Mustard Oil 1L,10,185
+2026-06-06,Anand Distributors,Tea 500g,59,240
+2026-06-06,Metro Wholesale,Wheat Flour 10kg,26,420
+2026-06-06,Anand Distributors,Dal Arhar 1kg,24,165
+2026-06-06,Patna Retail Co,Rice 25kg,33,1450
+2026-06-07,Anand Distributors,Sugar 1kg,53,45
+2026-06-07,Metro Wholesale,Biscuits Carton,63,680
+2026-06-08,Sharma Traders,Rice 25kg,23,1450
+2026-06-08,Sharma Traders,Wheat Flour 10kg,68,420
+2026-06-08,FreshKart,Wheat Flour 10kg,76,420
+2026-06-08,Metro Wholesale,Mustard Oil 1L,17,185
+2026-06-08,City Mart,Dal Arhar 1kg,59,165
+2026-06-09,Kumar Enterprises,Biscuits Carton,45,680
+2026-06-09,Sharma Traders,Soap Pack,64,95
+2026-06-09,Ganga Stores,Soap Pack,10,95
+2026-06-10,Ganga Stores,Mustard Oil 1L,77,185
+2026-06-10,Anand Distributors,Mustard Oil 1L,10,185
+2026-06-10,City Mart,Wheat Flour 10kg,9,420
+2026-06-10,Kumar Enterprises,Biscuits Carton,58,680
+2026-06-10,City Mart,Mustard Oil 1L,51,185
+2026-06-11,Metro Wholesale,Sugar 1kg,76,45
+2026-06-11,Kumar Enterprises,Sugar 1kg,62,45
+2026-06-11,Sharma Traders,Detergent 1kg,15,120
+2026-06-12,Kumar Enterprises,Detergent 1kg,59,120
+2026-06-12,Ganga Stores,Tea 500g,47,240
+2026-06-12,Anand Distributors,Biscuits Carton,42,680
+2026-06-12,Anand Distributors,Milk Powder 400g,41,310
+2026-06-13,Metro Wholesale,Mustard Oil 1L,31,185
+2026-06-13,FreshKart,Tea 500g,43,240
+2026-06-13,Sharma Traders,Rice 25kg,61,1450
+2026-06-14,Ganga Stores,Wheat Flour 10kg,66,420
+2026-06-14,Anand Distributors,Biscuits Carton,63,680
+2026-06-14,Sharma Traders,Detergent 1kg,27,120
+2026-06-15,Anand Distributors,Mustard Oil 1L,7,185
+2026-06-15,Patna Retail Co,Dal Arhar 1kg,68,165
+2026-06-15,City Mart,Wheat Flour 10kg,55,420
+2026-06-16,City Mart,Soap Pack,69,95
+2026-06-16,Patna Retail Co,Soap Pack,46,95
+2026-06-17,Patna Retail Co,Dal Arhar 1kg,69,165
+2026-06-17,Ganga Stores,Mustard Oil 1L,52,185
+2026-06-17,Kumar Enterprises,Sugar 1kg,28,45
+2026-06-17,Anand Distributors,Mustard Oil 1L,20,185
+2026-06-17,Kumar Enterprises,Sugar 1kg,61,45
+2026-06-18,Anand Distributors,Biscuits Carton,79,680
+2026-06-18,Kumar Enterprises,Soap Pack,71,95
+2026-06-18,Patna Retail Co,Detergent 1kg,43,120
+2026-06-18,Patna Retail Co,Detergent 1kg,44,120
+2026-06-18,Sharma Traders,Soap Pack,53,95
+2026-06-19,City Mart,Soap Pack,25,95
+2026-06-19,City Mart,Soap Pack,44,95
+2026-06-19,Patna Retail Co,Dal Arhar 1kg,46,165
+2026-06-19,FreshKart,Detergent 1kg,49,120
+2026-06-19,Metro Wholesale,Tea 500g,73,240
+2026-06-20,Patna Retail Co,Dal Arhar 1kg,73,165
+2026-06-20,Patna Retail Co,Mustard Oil 1L,65,185
+2026-06-20,FreshKart,Rice 25kg,32,1450
+2026-06-21,Sharma Traders,Detergent 1kg,65,120
+2026-06-21,FreshKart,Soap Pack,67,95
+2026-06-22,Patna Retail Co,Soap Pack,56,95
+2026-06-22,Ganga Stores,Biscuits Carton,37,680
+2026-06-23,Patna Retail Co,Biscuits Carton,55,680
+2026-06-23,FreshKart,Mustard Oil 1L,42,185
+2026-06-24,Ganga Stores,Dal Arhar 1kg,50,165
+2026-06-24,FreshKart,Sugar 1kg,44,45
+2026-06-24,Anand Distributors,Tea 500g,6,240
+2026-06-24,Ganga Stores,Detergent 1kg,5,120
+2026-06-24,Metro Wholesale,Detergent 1kg,20,120
+2026-06-25,FreshKart,Rice 25kg,54,1450
+2026-06-25,City Mart,Detergent 1kg,7,120
+2026-06-26,Kumar Enterprises,Soap Pack,15,95
+2026-06-26,Kumar Enterprises,Soap Pack,64,95
+2026-06-26,City Mart,Detergent 1kg,12,120
+2026-06-26,Kumar Enterprises,Dal Arhar 1kg,16,165
+2026-06-27,Metro Wholesale,Tea 500g,48,240
+2026-06-27,Kumar Enterprises,Tea 500g,75,240
+2026-06-27,Patna Retail Co,Tea 500g,35,240
+2026-06-27,Ganga Stores,Tea 500g,11,240
+2026-06-28,FreshKart,Milk Powder 400g,23,310
+2026-06-28,Anand Distributors,Wheat Flour 10kg,26,420
+2026-06-29,Kumar Enterprises,Tea 500g,47,240
+2026-06-29,City Mart,Tea 500g,57,240
+2026-06-30,City Mart,Wheat Flour 10kg,12,420
+2026-06-30,Patna Retail Co,Milk Powder 400g,51,310
+2026-07-01,Sharma Traders,Sugar 1kg,43,45
+2026-07-01,Kumar Enterprises,Dal Arhar 1kg,27,165
+2026-07-01,Metro Wholesale,Milk Powder 400g,35,310
+2026-07-01,Kumar Enterprises,Rice 25kg,61,1450
+2026-07-01,Ganga Stores,Soap Pack,49,95
+2026-07-02,Anand Distributors,Soap Pack,16,95
+2026-07-02,City Mart,Milk Powder 400g,52,310
+2026-07-02,City Mart,Dal Arhar 1kg,63,165
+2026-07-03,Metro Wholesale,Tea 500g,9,240
+2026-07-03,FreshKart,Mustard Oil 1L,5,185
+2026-07-04,FreshKart,Mustard Oil 1L,24,185
+2026-07-04,Metro Wholesale,Rice 25kg,6,1450
+2026-07-04,Sharma Traders,Wheat Flour 10kg,68,420
+2026-07-05,Sharma Traders,Tea 500g,71,240
+2026-07-05,FreshKart,Wheat Flour 10kg,33,420
+2026-07-05,Anand Distributors,Milk Powder 400g,8,310
+2026-07-05,Patna Retail Co,Rice 25kg,38,1450
+2026-07-05,Kumar Enterprises,Detergent 1kg,45,120
+2026-07-06,Metro Wholesale,Soap Pack,59,95
+2026-07-06,Ganga Stores,Detergent 1kg,11,120
+2026-07-06,Kumar Enterprises,Sugar 1kg,75,45
+2026-07-06,FreshKart,Rice 25kg,23,1450
+2026-07-07,Kumar Enterprises,Detergent 1kg,30,120
+2026-07-07,Patna Retail Co,Wheat Flour 10kg,64,420
+2026-07-07,City Mart,Tea 500g,10,240
+2026-07-07,FreshKart,Dal Arhar 1kg,78,165
+2026-07-08,Metro Wholesale,Wheat Flour 10kg,51,420
+2026-07-08,Ganga Stores,Sugar 1kg,34,45
+2026-07-08,Patna Retail Co,Mustard Oil 1L,71,185
+2026-07-08,Anand Distributors,Tea 500g,73,240
+2026-07-08,Metro Wholesale,Tea 500g,12,240
+2026-07-09,Sharma Traders,Rice 25kg,40,1450
+2026-07-09,Anand Distributors,Sugar 1kg,76,45
+2026-07-09,City Mart,Sugar 1kg,7,45
+2026-07-10,Kumar Enterprises,Wheat Flour 10kg,63,420
+2026-07-10,FreshKart,Rice 25kg,27,1450
+2026-07-10,FreshKart,Sugar 1kg,80,45
+2026-07-10,Anand Distributors,Milk Powder 400g,73,310
+2026-07-11,Metro Wholesale,Wheat Flour 10kg,54,420
+2026-07-11,FreshKart,Milk Powder 400g,31,310
+2026-07-11,Patna Retail Co,Detergent 1kg,64,120
+2026-07-12,City Mart,Wheat Flour 10kg,53,420
+2026-07-12,Metro Wholesale,Soap Pack,22,95
+2026-07-12,City Mart,Milk Powder 400g,22,310
+2026-07-12,Patna Retail Co,Biscuits Carton,77,680
+2026-07-12,Sharma Traders,Biscuits Carton,72,680
+2026-07-13,Metro Wholesale,Mustard Oil 1L,10,185
+2026-07-13,City Mart,Milk Powder 400g,24,310
+2026-07-13,Metro Wholesale,Tea 500g,53,240
+2026-07-14,Sharma Traders,Milk Powder 400g,72,310
+2026-07-14,City Mart,Milk Powder 400g,38,310
+2026-07-14,FreshKart,Wheat Flour 10kg,79,420
+2026-07-14,Sharma Traders,Tea 500g,5,240
+2026-07-14,Sharma Traders,Tea 500g,57,240
+2026-07-15,Patna Retail Co,Mustard Oil 1L,40,185
+2026-07-15,Metro Wholesale,Mustard Oil 1L,5,185
+2026-07-15,City Mart,Detergent 1kg,79,120
+2026-07-16,Sharma Traders,Detergent 1kg,26,120
+2026-07-16,FreshKart,Sugar 1kg,5,45
+2026-07-16,Sharma Traders,Mustard Oil 1L,8,185
+2026-07-16,Metro Wholesale,Rice 25kg,80,1450
+2026-07-16,Sharma Traders,Tea 500g,54,240
+2026-07-17,Ganga Stores,Detergent 1kg,46,120
+2026-07-17,Anand Distributors,Mustard Oil 1L,36,185
+2026-07-18,Kumar Enterprises,Milk Powder 400g,36,310
+2026-07-18,Kumar Enterprises,Biscuits Carton,12,680
+2026-07-18,Kumar Enterprises,Soap Pack,7,95
+2026-07-18,Metro Wholesale,Tea 500g,38,240
+2026-07-19,Kumar Enterprises,Soap Pack,42,95
+2026-07-19,Patna Retail Co,Dal Arhar 1kg,45,165
+2026-07-20,Ganga Stores,Biscuits Carton,10,680
+2026-07-20,Anand Distributors,Wheat Flour 10kg,69,420
+2026-07-20,Kumar Enterprises,Milk Powder 400g,18,310
+2026-07-21,Patna Retail Co,Dal Arhar 1kg,45,165
+2026-07-21,Anand Distributors,Mustard Oil 1L,21,185
+2026-07-21,Metro Wholesale,Rice 25kg,55,1450
+2026-07-22,Metro Wholesale,Soap Pack,60,95
+2026-07-22,Metro Wholesale,Dal Arhar 1kg,42,165
+2026-07-22,Anand Distributors,Mustard Oil 1L,43,185
+2026-07-23,Sharma Traders,Biscuits Carton,37,680
+2026-07-23,Anand Distributors,Tea 500g,73,240
+2026-07-23,Anand Distributors,Tea 500g,14,240
+2026-07-24,FreshKart,Sugar 1kg,7,45
+2026-07-24,City Mart,Wheat Flour 10kg,33,420
+2026-07-24,Anand Distributors,Soap Pack,43,95
+2026-07-24,Anand Distributors,Rice 25kg,80,1450
+2026-07-24,Anand Distributors,Milk Powder 400g,59,310
+2026-07-25,FreshKart,Mustard Oil 1L,28,185
+2026-07-25,Sharma Traders,Dal Arhar 1kg,77,165
+2026-07-25,Metro Wholesale,Biscuits Carton,73,680
+2026-07-25,FreshKart,Milk Powder 400g,38,310
+2026-07-26,Ganga Stores,Rice 25kg,35,1450
+2026-07-26,Metro Wholesale,Soap Pack,34,95
+2026-07-27,Ganga Stores,Wheat Flour 10kg,20,420
+2026-07-27,Metro Wholesale,Biscuits Carton,54,680
+2026-07-27,Kumar Enterprises,Milk Powder 400g,31,310
+2026-07-27,Sharma Traders,Mustard Oil 1L,57,185
+2026-07-28,Kumar Enterprises,Wheat Flour 10kg,56,420
+2026-07-28,Sharma Traders,Tea 500g,32,240
+2026-07-28,Metro Wholesale,Wheat Flour 10kg,43,420
+2026-07-28,Ganga Stores,Milk Powder 400g,38,310
+2026-07-29,Sharma Traders,Biscuits Carton,71,680
+2026-07-29,City Mart,Wheat Flour 10kg,69,420
+2026-07-29,FreshKart,Sugar 1kg,44,45
+2026-07-29,Kumar Enterprises,Rice 25kg,33,1450
+2026-07-30,City Mart,Wheat Flour 10kg,37,420
+2026-07-30,Metro Wholesale,Tea 500g,21,240
+2026-07-30,Metro Wholesale,Biscuits Carton,38,680
+2026-07-30,FreshKart,Soap Pack,33,95
+2026-07-30,FreshKart,Detergent 1kg,78,120
+2026-07-31,City Mart,Biscuits Carton,27,680
+2026-07-31,Anand Distributors,Soap Pack,26,95
+2026-07-31,City Mart,Detergent 1kg,21,120
+2026-07-31,Patna Retail Co,Sugar 1kg,50,45
+2026-08-01,FreshKart,Wheat Flour 10kg,50,420
+2026-08-01,Metro Wholesale,Mustard Oil 1L,30,185
+2026-08-01,Sharma Traders,Wheat Flour 10kg,79,420
+2026-08-01,Patna Retail Co,Rice 25kg,56,1450
+2026-08-02,FreshKart,Soap Pack,62,95
+2026-08-02,Patna Retail Co,Milk Powder 400g,77,310
+2026-08-02,Ganga Stores,Soap Pack,53,95
+2026-08-03,City Mart,Sugar 1kg,43,45
+2026-08-03,Ganga Stores,Rice 25kg,56,1450
+2026-08-03,Sharma Traders,Mustard Oil 1L,16,185
+2026-08-03,Anand Distributors,Soap Pack,61,95
+2026-08-04,FreshKart,Biscuits Carton,24,680
+2026-08-04,FreshKart,Milk Powder 400g,17,310
+2026-08-04,Sharma Traders,Tea 500g,77,240
+2026-08-05,Patna Retail Co,Rice 25kg,45,1450
+2026-08-05,Sharma Traders,Rice 25kg,25,1450
+2026-08-06,Kumar Enterprises,Mustard Oil 1L,42,185
+2026-08-06,Metro Wholesale,Mustard Oil 1L,24,185
+2026-08-06,City Mart,Dal Arhar 1kg,61,165
+2026-08-07,City Mart,Sugar 1kg,5,45
+2026-08-07,Anand Distributors,Tea 500g,46,240
+2026-08-07,Anand Distributors,Detergent 1kg,56,120
+2026-08-07,Metro Wholesale,Sugar 1kg,77,45
+2026-08-07,Patna Retail Co,Sugar 1kg,47,45
+2026-08-08,Metro Wholesale,Detergent 1kg,62,120
+2026-08-08,Kumar Enterprises,Wheat Flour 10kg,20,420
+2026-08-08,FreshKart,Soap Pack,27,95
+2026-08-08,Sharma Traders,Soap Pack,22,95
+2026-08-09,FreshKart,Wheat Flour 10kg,7,420
+2026-08-09,Anand Distributors,Soap Pack,20,95
+2026-08-09,Anand Distributors,Milk Powder 400g,74,310
+2026-08-09,City Mart,Detergent 1kg,57,120
+2026-08-10,Metro Wholesale,Tea 500g,76,240
+2026-08-10,Anand Distributors,Milk Powder 400g,41,310
+2026-08-10,City Mart,Dal Arhar 1kg,77,165
+2026-08-10,Sharma Traders,Rice 25kg,49,1450
+2026-08-11,Patna Retail Co,Mustard Oil 1L,36,185
+2026-08-11,Ganga Stores,Biscuits Carton,14,680
+2026-08-12,Metro Wholesale,Rice 25kg,69,1450
+2026-08-12,City Mart,Dal Arhar 1kg,65,165
+2026-08-12,City Mart,Milk Powder 400g,36,310
+2026-08-12,Kumar Enterprises,Detergent 1kg,59,120
+2026-08-12,Kumar Enterprises,Detergent 1kg,29,120
+2026-08-13,Ganga Stores,Sugar 1kg,77,45
+2026-08-13,Sharma Traders,Mustard Oil 1L,52,185
+2026-08-13,Patna Retail Co,Biscuits Carton,57,680
+2026-08-13,Anand Distributors,Rice 25kg,55,1450
+2026-08-13,City Mart,Milk Powder 400g,68,310
+2026-08-14,Sharma Traders,Sugar 1kg,5,45
+2026-08-14,City Mart,Wheat Flour 10kg,69,420
+2026-08-15,City Mart,Sugar 1kg,66,45
+2026-08-15,Anand Distributors,Rice 25kg,39,1450
+2026-08-15,FreshKart,Detergent 1kg,15,120
+2026-08-15,Metro Wholesale,Wheat Flour 10kg,24,420
+2026-08-16,City Mart,Biscuits Carton,74,680
+2026-08-16,Ganga Stores,Milk Powder 400g,67,310
+2026-08-17,Anand Distributors,Rice 25kg,21,1450
+2026-08-17,Metro Wholesale,Rice 25kg,58,1450
+2026-08-17,Metro Wholesale,Biscuits Carton,67,680
+2026-08-17,FreshKart,Milk Powder 400g,40,310
+2026-08-17,Patna Retail Co,Dal Arhar 1kg,68,165
+2026-08-18,City Mart,Dal Arhar 1kg,72,165
+2026-08-18,FreshKart,Mustard Oil 1L,70,185
+2026-08-19,FreshKart,Sugar 1kg,46,45
+2026-08-19,FreshKart,Rice 25kg,36,1450
+2026-08-19,Patna Retail Co,Sugar 1kg,10,45
+2026-08-19,City Mart,Detergent 1kg,72,120
+2026-08-20,City Mart,Rice 25kg,58,1450
+2026-08-20,Ganga Stores,Tea 500g,39,240
+2026-08-21,Sharma Traders,Detergent 1kg,12,120
+2026-08-21,Sharma Traders,Tea 500g,57,240
+2026-08-21,Kumar Enterprises,Rice 25kg,27,1450
+2026-08-22,Sharma Traders,Tea 500g,61,240
+2026-08-22,City Mart,Milk Powder 400g,68,310
+2026-08-22,Kumar Enterprises,Soap Pack,49,95
+2026-08-22,Anand Distributors,Wheat Flour 10kg,78,420
+2026-08-23,Ganga Stores,Biscuits Carton,43,680
+2026-08-23,Kumar Enterprises,Milk Powder 400g,21,310
+2026-08-24,City Mart,Tea 500g,5,240
+2026-08-24,City Mart,Wheat Flour 10kg,18,420
+2026-08-24,Sharma Traders,Detergent 1kg,64,120
+2026-08-25,Sharma Traders,Biscuits Carton,47,680
+2026-08-25,FreshKart,Dal Arhar 1kg,18,165
+2026-08-25,Kumar Enterprises,Mustard Oil 1L,78,185
+2026-08-25,Metro Wholesale,Milk Powder 400g,63,310
+2026-08-26,Patna Retail Co,Tea 500g,17,240
+2026-08-26,Kumar Enterprises,Soap Pack,9,95
+2026-08-27,Metro Wholesale,Detergent 1kg,6,120
+2026-08-27,Ganga Stores,Mustard Oil 1L,19,185
+2026-08-28,Sharma Traders,Rice 25kg,14,1450
+2026-08-28,Sharma Traders,Detergent 1kg,72,120
+2026-08-28,Ganga Stores,Wheat Flour 10kg,34,420
+2026-08-29,City Mart,Detergent 1kg,59,120
+2026-08-29,Metro Wholesale,Mustard Oil 1L,19,185
+2026-08-29,Sharma Traders,Mustard Oil 1L,52,185
+2026-08-30,Patna Retail Co,Wheat Flour 10kg,40,420
+2026-08-30,Ganga Stores,Detergent 1kg,65,120
+2026-08-30,Metro Wholesale,Rice 25kg,29,1450
+2026-08-31,Patna Retail Co,Wheat Flour 10kg,73,420
+2026-08-31,Ganga Stores,Mustard Oil 1L,37,185
+2026-08-31,Ganga Stores,Wheat Flour 10kg,18,420
+2026-09-01,Sharma Traders,Dal Arhar 1kg,47,165
+2026-09-01,Anand Distributors,Biscuits Carton,23,680
+2026-09-01,FreshKart,Mustard Oil 1L,21,185
+2026-09-01,Ganga Stores,Sugar 1kg,43,45
+2026-09-01,Ganga Stores,Mustard Oil 1L,44,185
+2026-09-02,Metro Wholesale,Detergent 1kg,25,120
+2026-09-02,City Mart,Tea 500g,46,240
+2026-09-03,Patna Retail Co,Rice 25kg,72,1450
+2026-09-03,Ganga Stores,Soap Pack,73,95
+2026-09-03,Ganga Stores,Mustard Oil 1L,20,185
+2026-09-03,Kumar Enterprises,Sugar 1kg,45,45
+2026-09-03,Patna Retail Co,Dal Arhar 1kg,70,165
+2026-09-04,Sharma Traders,Wheat Flour 10kg,65,420
+2026-09-04,Ganga Stores,Mustard Oil 1L,75,185
+2026-09-04,FreshKart,Tea 500g,41,240
+2026-09-04,Metro Wholesale,Sugar 1kg,24,45
+2026-09-04,Anand Distributors,Biscuits Carton,7,680
+2026-09-05,Kumar Enterprises,Tea 500g,37,240
+2026-09-05,Metro Wholesale,Wheat Flour 10kg,54,420
+2026-09-05,Anand Distributors,Dal Arhar 1kg,12,165
+2026-09-05,FreshKart,Rice 25kg,35,1450
+2026-09-05,FreshKart,Tea 500g,41,240
+2026-09-06,Anand Distributors,Sugar 1kg,26,45
+2026-09-06,Anand Distributors,Wheat Flour 10kg,70,420
+2026-09-06,Ganga Stores,Soap Pack,52,95
+2026-09-06,Metro Wholesale,Dal Arhar 1kg,75,165
+2026-09-07,Sharma Traders,Wheat Flour 10kg,35,420
+2026-09-07,Patna Retail Co,Soap Pack,5,95
+2026-09-08,City Mart,Rice 25kg,45,1450
+2026-09-08,Anand Distributors,Rice 25kg,29,1450
+2026-09-09,Patna Retail Co,Soap Pack,62,95
+2026-09-09,Anand Distributors,Milk Powder 400g,35,310
+2026-09-09,City Mart,Milk Powder 400g,37,310
+2026-09-09,Anand Distributors,Mustard Oil 1L,45,185
+2026-09-10,Ganga Stores,Dal Arhar 1kg,59,165
+2026-09-10,FreshKart,Biscuits Carton,73,680
+2026-09-10,Anand Distributors,Mustard Oil 1L,36,185
+2026-09-10,Metro Wholesale,Detergent 1kg,42,120
+2026-09-10,FreshKart,Rice 25kg,27,1450
+2026-09-11,Sharma Traders,Biscuits Carton,64,680
+2026-09-11,Patna Retail Co,Wheat Flour 10kg,14,420
+2026-09-11,Kumar Enterprises,Sugar 1kg,41,45
+2026-09-12,FreshKart,Biscuits Carton,34,680
+2026-09-12,Patna Retail Co,Tea 500g,23,240
+2026-09-13,Patna Retail Co,Biscuits Carton,34,680
+2026-09-13,Ganga Stores,Tea 500g,45,240
+2026-09-13,Kumar Enterprises,Biscuits Carton,39,680
+2026-09-13,FreshKart,Mustard Oil 1L,21,185
+2026-09-14,City Mart,Wheat Flour 10kg,61,420
+2026-09-14,Ganga Stores,Dal Arhar 1kg,74,165
+2026-09-14,Kumar Enterprises,Dal Arhar 1kg,6,165
+2026-09-14,Anand Distributors,Milk Powder 400g,64,310
+2026-09-14,Anand Distributors,Mustard Oil 1L,6,185
+2026-09-15,FreshKart,Mustard Oil 1L,28,185
+2026-09-15,Kumar Enterprises,Soap Pack,59,95
+2026-09-15,Sharma Traders,Soap Pack,71,95
+2026-09-15,Patna Retail Co,Wheat Flour 10kg,23,420
+2026-09-16,Metro Wholesale,Detergent 1kg,27,120
+2026-09-16,Ganga Stores,Mustard Oil 1L,14,185
+2026-09-16,Sharma Traders,Wheat Flour 10kg,14,420
+2026-09-16,Metro Wholesale,Wheat Flour 10kg,57,420
+2026-09-16,City Mart,Detergent 1kg,28,120
+2026-09-17,Anand Distributors,Biscuits Carton,69,680
+2026-09-17,Patna Retail Co,Mustard Oil 1L,21,185
+2026-09-17,Ganga Stores,Soap Pack,74,95
+2026-09-17,Metro Wholesale,Mustard Oil 1L,10,185
+2026-09-17,Sharma Traders,Rice 25kg,64,1450
+2026-09-18,Ganga Stores,Milk Powder 400g,28,310
+2026-09-18,Sharma Traders,Mustard Oil 1L,13,185
+2026-09-19,City Mart,Biscuits Carton,40,680
+2026-09-19,Patna Retail Co,Sugar 1kg,35,45
+2026-09-20,Patna Retail Co,Milk Powder 400g,75,310
+2026-09-20,Metro Wholesale,Rice 25kg,49,1450
+2026-09-20,Patna Retail Co,Tea 500g,23,240
+2026-09-20,FreshKart,Rice 25kg,47,1450
+2026-09-20,Metro Wholesale,Milk Powder 400g,24,310
+2026-09-21,City Mart,Detergent 1kg,34,120
+2026-09-21,Sharma Traders,Wheat Flour 10kg,49,420
+2026-09-21,Metro Wholesale,Soap Pack,10,95
+2026-09-22,City Mart,Biscuits Carton,14,680
+2026-09-22,Sharma Traders,Soap Pack,18,95
+2026-09-23,Kumar Enterprises,Tea 500g,42,240
+2026-09-23,Patna Retail Co,Soap Pack,32,95
+2026-09-23,Ganga Stores,Tea 500g,58,240
+2026-09-24,City Mart,Mustard Oil 1L,71,185
+2026-09-24,Ganga Stores,Wheat Flour 10kg,14,420
+2026-09-24,Kumar Enterprises,Milk Powder 400g,32,310
+2026-09-24,City Mart,Biscuits Carton,50,680
+2026-09-25,Sharma Traders,Detergent 1kg,60,120
+2026-09-25,Kumar Enterprises,Dal Arhar 1kg,21,165
+2026-09-26,Kumar Enterprises,Milk Powder 400g,24,310
+2026-09-26,City Mart,Biscuits Carton,46,680
+2026-09-26,Patna Retail Co,Milk Powder 400g,15,310
+2026-09-26,Anand Distributors,Tea 500g,43,240
+2026-09-26,Ganga Stores,Mustard Oil 1L,50,185
+2026-09-27,Ganga Stores,Wheat Flour 10kg,71,420
+2026-09-27,Anand Distributors,Sugar 1kg,11,45
+2026-09-27,Anand Distributors,Mustard Oil 1L,21,185
+2026-09-28,Ganga Stores,Wheat Flour 10kg,39,420
+2026-09-28,Sharma Traders,Mustard Oil 1L,68,185
+2026-09-28,Anand Distributors,Biscuits Carton,38,680
+2026-09-28,Metro Wholesale,Dal Arhar 1kg,11,165
+2026-09-28,Ganga Stores,Wheat Flour 10kg,44,420
+2026-09-29,Anand Distributors,Mustard Oil 1L,13,185
+2026-09-29,Patna Retail Co,Detergent 1kg,46,120
+2026-09-29,Patna Retail Co,Dal Arhar 1kg,27,165
+2026-09-29,Sharma Traders,Soap Pack,72,95
+2026-09-30,Kumar Enterprises,Tea 500g,41,240
+2026-09-30,Anand Distributors,Dal Arhar 1kg,38,165
+2026-09-30,Kumar Enterprises,Milk Powder 400g,56,310
+2026-09-30,Kumar Enterprises,Biscuits Carton,79,680
