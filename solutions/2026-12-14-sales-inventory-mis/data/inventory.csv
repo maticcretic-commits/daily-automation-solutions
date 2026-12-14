@@ -1,0 +1,11 @@
+product,stock_qty,reorder_level,unit_cost
+Rice 25kg,35,60,1200
+Wheat Flour 10kg,420,60,340
+Mustard Oil 1L,150,60,150
+Sugar 1kg,12,60,38
+Dal Arhar 1kg,260,60,135
+Tea 500g,260,60,195
+Detergent 1kg,80,60,92
+Soap Pack,12,60,70
+Biscuits Carton,150,60,540
+Milk Powder 400g,150,60,255
