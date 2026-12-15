@@ -1,0 +1,163 @@
+date,category,department,vendor,amount,mode
+2026-04-01,Logistics,Admin,AWS,3554,Card
+2026-04-01,Office Supplies,Finance,Microsoft 365,252,UPI
+2026-04-03,Marketing,Admin,Patna Estates,13601,Card
+2026-04-05,Marketing,Admin,Blue Dart,21264,Card
+2026-04-05,Utilities,Finance,Microsoft 365,3314,Bank
+2026-04-09,Rent,Finance,AWS,63587,UPI
+2026-04-10,Marketing,Finance,Google Ads,22844,Card
+2026-04-11,Utilities,Operations,Blue Dart,1770,Cash
+2026-04-12,Utilities,Operations,Blue Dart,4742,UPI
+2026-04-13,Office Supplies,Sales,PrintWorks,1370,Card
+2026-04-15,Salaries,Finance,Microsoft 365,243601,Bank
+2026-04-16,Utilities,Operations,Local Cab Co,4324,Bank
+2026-04-17,Logistics,Sales,BSNL,758,Bank
+2026-04-17,Salaries,Operations,PrintWorks,52127,UPI
+2026-04-18,Salaries,Operations,AWS,23735,Cash
+2026-04-18,Utilities,Sales,Google Ads,8041,UPI
+2026-04-20,Office Supplies,Admin,AWS,5966,Cash
+2026-04-21,Software,Operations,Google Ads,14260,UPI
+2026-04-23,Software,Sales,Local Cab Co,11297,UPI
+2026-04-24,Marketing,Operations,IndiGo,10753,Cash
+2026-04-24,Office Supplies,Admin,AWS,1779,Card
+2026-04-25,Logistics,Admin,IndiGo,24092,Cash
+2026-04-25,Rent,Sales,BSNL,21413,Card
+2026-04-25,Travel,Admin,IndiGo,9175,Bank
+2026-04-26,Salaries,Admin,PrintWorks,106626,UPI
+2026-04-27,Logistics,Operations,Microsoft 365,4764,Cash
+2026-04-27,Travel,Finance,Local Cab Co,16070,Bank
+2026-05-03,Utilities,Sales,Stationery Hub,3140,Cash
+2026-05-04,Logistics,Sales,IndiGo,10260,UPI
+2026-05-04,Marketing,Sales,Microsoft 365,27042,Card
+2026-05-05,Marketing,Sales,Patna Estates,23986,Cash
+2026-05-05,Office Supplies,Sales,Google Ads,3032,Cash
+2026-05-05,Software,Sales,Microsoft 365,9750,Bank
+2026-05-07,Logistics,Admin,Google Ads,21446,Card
+2026-05-08,Rent,Finance,BSNL,33715,Bank
+2026-05-10,Salaries,Finance,Blue Dart,55950,Bank
+2026-05-11,Utilities,Sales,Microsoft 365,2882,Cash
+2026-05-13,Marketing,Sales,Google Ads,16073,Bank
+2026-05-17,Travel,Operations,IndiGo,31780,Card
+2026-05-17,Travel,Sales,Stationery Hub,537,Bank
+2026-05-17,Utilities,Sales,IndiGo,4576,Bank
+2026-05-19,Marketing,Finance,Blue Dart,5218,Cash
+2026-05-19,Rent,Sales,Microsoft 365,51285,Bank
+2026-05-19,Software,Operations,AWS,2401,Cash
+2026-05-19,Software,Operations,AWS,6244,Cash
+2026-05-24,Marketing,Admin,Local Cab Co,6683,Card
+2026-05-26,Office Supplies,Operations,Local Cab Co,794,Cash
+2026-05-26,Utilities,Sales,Patna Estates,13743,Bank
+2026-05-27,Salaries,Finance,Stationery Hub,381003,Cash
+2026-05-27,Utilities,Sales,Patna Estates,6215,Card
+2026-05-28,Office Supplies,Operations,BSNL,176,Card
+2026-06-02,Logistics,Finance,Microsoft 365,10308,UPI
+2026-06-02,Marketing,Finance,Google Ads,77261,Cash
+2026-06-02,Office Supplies,Finance,Patna Estates,391,Cash
+2026-06-02,Office Supplies,Sales,Stationery Hub,4913,Bank
+2026-06-04,Marketing,Finance,Blue Dart,4127,Bank
+2026-06-05,Salaries,Operations,Blue Dart,7160,Card
+2026-06-05,Utilities,Admin,Blue Dart,1553,Bank
+2026-06-07,Software,Sales,Blue Dart,774,Card
+2026-06-11,Logistics,Admin,IndiGo,1970,Card
+2026-06-12,Software,Operations,Patna Estates,5373,Cash
+2026-06-12,Travel,Sales,Blue Dart,8945,Card
+2026-06-12,Travel,Sales,IndiGo,4290,Cash
+2026-06-13,Office Supplies,Admin,Local Cab Co,1208,Bank
+2026-06-14,Software,Operations,Patna Estates,2082,UPI
+2026-06-16,Software,Finance,Blue Dart,10681,Cash
+2026-06-17,Logistics,Admin,Google Ads,2048,Cash
+2026-06-20,Salaries,Operations,Stationery Hub,241169,Bank
+2026-06-22,Logistics,Operations,AWS,13814,Cash
+2026-06-23,Travel,Admin,PrintWorks,12721,UPI
+2026-06-24,Utilities,Operations,Google Ads,17024,Cash
+2026-06-25,Salaries,Finance,Patna Estates,16398,UPI
+2026-06-25,Salaries,Operations,PrintWorks,178695,Card
+2026-06-26,Software,Finance,Local Cab Co,1688,Bank
+2026-06-27,Logistics,Finance,Stationery Hub,99,Bank
+2026-06-27,Rent,Finance,Local Cab Co,56601,Card
+2026-06-27,Rent,Finance,Patna Estates,28399,UPI
+2026-07-04,Logistics,Finance,Google Ads,6160,Card
+2026-07-06,Salaries,Operations,IndiGo,77801,Cash
+2026-07-06,Software,Finance,Blue Dart,7139,UPI
+2026-07-07,Software,Admin,PrintWorks,1104,Cash
+2026-07-07,Travel,Sales,PrintWorks,630,Cash
+2026-07-08,Marketing,Finance,Stationery Hub,7569,UPI
+2026-07-09,Marketing,Sales,Patna Estates,16446,Card
+2026-07-09,Software,Admin,BSNL,4406,UPI
+2026-07-10,Marketing,Admin,Blue Dart,14314,UPI
+2026-07-11,Travel,Finance,Microsoft 365,5298,Card
+2026-07-12,Marketing,Finance,IndiGo,7676,Bank
+2026-07-12,Travel,Admin,AWS,6743,Bank
+2026-07-14,Logistics,Admin,BSNL,23227,Card
+2026-07-14,Logistics,Finance,Patna Estates,1894,UPI
+2026-07-14,Salaries,Admin,BSNL,14860,Bank
+2026-07-15,Office Supplies,Finance,Google Ads,3845,UPI
+2026-07-18,Office Supplies,Finance,Google Ads,2710,UPI
+2026-07-18,Utilities,Finance,Patna Estates,16560,UPI
+2026-07-20,Utilities,Operations,AWS,1905,Bank
+2026-07-22,Travel,Admin,BSNL,17553,Bank
+2026-07-23,Rent,Sales,Patna Estates,32238,Bank
+2026-07-24,Salaries,Admin,PrintWorks,210855,UPI
+2026-07-24,Salaries,Operations,Local Cab Co,124824,UPI
+2026-07-26,Rent,Admin,Stationery Hub,51970,Card
+2026-07-26,Software,Admin,Stationery Hub,189,UPI
+2026-07-26,Software,Sales,Stationery Hub,4027,Cash
+2026-07-28,Rent,Admin,Stationery Hub,792,Cash
+2026-08-02,Salaries,Sales,Microsoft 365,200757,Card
+2026-08-02,Utilities,Finance,Patna Estates,10052,Bank
+2026-08-05,Marketing,Finance,Microsoft 365,6513,Card
+2026-08-05,Software,Operations,BSNL,21320,UPI
+2026-08-07,Logistics,Finance,Google Ads,8123,Card
+2026-08-08,Marketing,Operations,Local Cab Co,3737,UPI
+2026-08-10,Marketing,Finance,IndiGo,2102,Card
+2026-08-10,Travel,Operations,Local Cab Co,14240,Card
+2026-08-12,Rent,Admin,Stationery Hub,8676,UPI
+2026-08-13,Logistics,Finance,IndiGo,9525,Cash
+2026-08-14,Office Supplies,Sales,AWS,3384,UPI
+2026-08-14,Rent,Admin,AWS,1663,Card
+2026-08-15,Travel,Operations,Blue Dart,7799,Bank
+2026-08-16,Logistics,Operations,Blue Dart,2025,Bank
+2026-08-17,Rent,Operations,PrintWorks,33287,UPI
+2026-08-17,Travel,Operations,IndiGo,17633,Cash
+2026-08-19,Logistics,Sales,Google Ads,15043,UPI
+2026-08-19,Office Supplies,Finance,PrintWorks,2365,Cash
+2026-08-19,Salaries,Operations,Blue Dart,197304,Card
+2026-08-19,Utilities,Finance,Stationery Hub,4233,UPI
+2026-08-20,Marketing,Admin,Stationery Hub,17214,Cash
+2026-08-21,Software,Sales,Stationery Hub,2258,Cash
+2026-08-21,Travel,Finance,PrintWorks,13534,UPI
+2026-08-23,Marketing,Finance,Local Cab Co,1581,UPI
+2026-08-23,Salaries,Admin,Blue Dart,25944,UPI
+2026-08-24,Rent,Operations,PrintWorks,41374,Cash
+2026-08-25,Utilities,Sales,BSNL,8129,Cash
+2026-08-27,Travel,Finance,BSNL,930,Bank
+2026-08-27,Utilities,Admin,AWS,4406,Cash
+2026-09-01,Travel,Sales,IndiGo,1439,Bank
+2026-09-02,Rent,Finance,Local Cab Co,26516,Bank
+2026-09-03,Software,Finance,Patna Estates,1151,Bank
+2026-09-05,Office Supplies,Sales,Google Ads,942,Card
+2026-09-06,Rent,Sales,Local Cab Co,9333,UPI
+2026-09-07,Rent,Finance,PrintWorks,35692,UPI
+2026-09-07,Salaries,Operations,AWS,394918,Card
+2026-09-07,Travel,Finance,Local Cab Co,28769,Bank
+2026-09-09,Software,Admin,Patna Estates,3639,Card
+2026-09-10,Salaries,Operations,Blue Dart,37981,Card
+2026-09-10,Travel,Operations,BSNL,311,Bank
+2026-09-10,Utilities,Finance,Stationery Hub,11475,UPI
+2026-09-12,Logistics,Finance,BSNL,9936,Cash
+2026-09-13,Logistics,Operations,Local Cab Co,3050,Card
+2026-09-15,Marketing,Operations,Local Cab Co,16164,Cash
+2026-09-16,Software,Finance,PrintWorks,7913,Bank
+2026-09-17,Marketing,Finance,Patna Estates,11952,Card
+2026-09-17,Rent,Finance,Local Cab Co,1888,Bank
+2026-09-17,Travel,Finance,IndiGo,123,Cash
+2026-09-21,Logistics,Sales,Stationery Hub,25834,Card
+2026-09-22,Marketing,Operations,PrintWorks,16166,UPI
+2026-09-22,Office Supplies,Finance,BSNL,2270,Card
+2026-09-24,Software,Finance,Stationery Hub,203,Card
+2026-09-25,Marketing,Admin,PrintWorks,4856,UPI
+2026-09-25,Office Supplies,Finance,BSNL,805,Card
+2026-09-25,Software,Admin,PrintWorks,5972,Bank
+2026-09-26,Travel,Admin,Google Ads,17492,Cash
+2026-09-26,Utilities,Finance,BSNL,8234,Cash
+2026-09-28,Rent,Admin,Google Ads,11571,Card
