@@ -1,0 +1,8 @@
+{
+  "banks": 36,
+  "top_bank": "Krishna Bank",
+  "bottom_bank": "Mandovi Bank",
+  "mean_index": 70.55,
+  "var_explained": 0.5801,
+  "weights_norm": 1.0
+}
