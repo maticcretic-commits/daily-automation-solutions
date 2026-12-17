@@ -1,0 +1,55 @@
+unit,property,tenant,status,area_sqm,rent_per_sqm,cam_per_sqm,deposit_held,lease_start,lease_end
+A02-1,Menara Arunika,PT Laras Logistik,Occupied,420,17.34,6.16,21848.4,2025-08-27,2028-08-26
+A02-2,Menara Arunika,PT Hasta Teknologi,Occupied,180,20.46,5.59,11048.4,2024-12-12,2027-12-12
+A02-3,Menara Arunika,PT Bintang Logistik,Occupied,240,20.28,6.17,29203.2,2026-11-08,2028-11-07
+A03-1,Menara Arunika,,Vacant,240,30.5,3.75,0,,
+A03-2,Menara Arunika,,Vacant,75,25.69,4.15,0,,
+A03-3,Menara Arunika,PT Fajar Media,Occupied,320,17.32,4.35,33254.4,2026-01-03,2029-01-02
+A04-1,Menara Arunika,PT Zahra Digital,Occupied,320,23.12,3.57,22195.2,2025-02-26,2028-02-26
+A04-2,Menara Arunika,PT Arunika Farmanusa,Occupied,150,28.41,3.55,8523.0,2023-12-30,2026-12-29
+A04-3,Menara Arunika,PT Hasta Farmanusa,Occupied,75,23.01,4.99,5177.25,2024-02-21,2027-02-20
+A05-1,Menara Arunika,PT Tirta Konstruksi,Occupied,150,22.89,5.47,10300.5,2024-08-05,2027-08-05
+A05-2,Menara Arunika,PT Jaya Global,Occupied,240,23.07,4.98,16610.4,2024-04-23,2027-04-23
+A05-3,Menara Arunika,,Vacant,150,24.11,3.63,0,,
+A06-1,Menara Arunika,PT Daya Konsultan,Occupied,180,30.65,3.94,16551.0,2028-06-01,2029-06-01
+A06-2,Menara Arunika,PT Jaya Properti,Occupied,150,24.6,3.96,22140.0,2024-12-27,2026-12-27
+A06-3,Menara Arunika,PT Bintang Properti,Occupied,420,21.2,5.76,17808.0,2026-06-02,2028-06-01
+A07-1,Menara Arunika,PT Zahra Konstruksi,Occupied,150,24.8,6.21,7440.0,2025-06-29,2027-06-29
+A07-2,Menara Arunika,PT Nusa Distribusi,Occupied,180,29.34,4.53,10562.4,2023-11-06,2026-11-05
+A07-3,Menara Arunika,PT Mega Farmanusa,Occupied,75,30.95,4.19,4642.5,2025-11-16,2027-11-16
+B02-1,Graha Cendana,PT Arunika Digital,Occupied,60,25.3,5.4,3036.0,2026-01-23,2027-01-23
+B02-2,Graha Cendana,,Vacant,240,24.47,4.01,0,,
+B02-3,Graha Cendana,PT Fajar Mandiri,Occupied,150,17.22,6.2,7749.0,2025-10-14,2027-10-14
+B03-1,Graha Cendana,PT Ombak Konsultan,Occupied,120,22.14,4.77,5313.6,2028-02-15,2029-02-14
+B03-2,Graha Cendana,PT Jaya Digital,Occupied,240,18.26,4.37,13147.2,2024-12-06,2026-12-06
+B03-3,Graha Cendana,PT Cakra Teknologi,Occupied,45,20.05,4.14,2706.75,2027-12-19,2028-12-18
+B04-1,Graha Cendana,PT Utama Distribusi,Occupied,240,29.69,5.16,21376.8,2025-02-18,2028-02-18
+B04-2,Graha Cendana,,Vacant,75,31.13,5.04,0,,
+B04-3,Graha Cendana,PT Cakra Distribusi,Occupied,120,20.45,6.02,14724.0,2026-09-05,2027-09-05
+B05-1,Graha Cendana,PT Mega Global,Occupied,240,18.62,3.66,26812.8,2023-11-08,2026-11-07
+B05-2,Graha Cendana,PT Saka Teknologi,Occupied,320,24.25,4.34,15520.0,2026-10-18,2028-10-17
+B05-3,Graha Cendana,PT Tirta Konsultan,Occupied,120,17.72,4.15,12758.4,2025-05-03,2027-05-03
+B06-1,Graha Cendana,PT Arunika Logistik,Occupied,90,29.51,5.04,5311.8,2026-02-27,2027-02-27
+B06-2,Graha Cendana,PT Utama Sejahtera,Occupied,90,25.96,4.64,7009.2,2027-03-12,2029-03-11
+B06-3,Graha Cendana,PT Jaya Distribusi,Occupied,45,25.07,3.7,3384.45,2027-08-21,2028-08-20
+B07-1,Graha Cendana,,Vacant,75,20.84,4.27,0,,
+B07-2,Graha Cendana,PT Saka Global,Occupied,75,31.51,5.11,7089.75,2025-02-25,2027-02-25
+B07-3,Graha Cendana,PT Hasta Digital,Occupied,120,22.65,5.44,16308.0,2024-04-02,2027-04-02
+C02-1,Wisma Lestari,,Vacant,180,18.31,4.84,0,,
+C02-2,Wisma Lestari,PT Eka Mandiri,Occupied,45,29.85,3.96,4029.75,2026-09-11,2027-09-11
+C02-3,Wisma Lestari,PT Yasa Mandiri,Occupied,60,20.11,4.78,3619.8,2025-08-07,2027-08-07
+C03-1,Wisma Lestari,PT Arunika Mandiri,Occupied,75,31.04,4.97,13968.0,2027-05-06,2029-05-05
+C03-2,Wisma Lestari,PT Hasta Konsultan,Occupied,45,30.25,3.98,8167.5,2023-12-28,2026-12-27
+C03-3,Wisma Lestari,,Vacant,90,17.6,4.04,0,,
+C04-1,Wisma Lestari,PT Saka Digital,Occupied,60,19.17,4.99,2300.4,2025-04-26,2027-04-26
+C04-2,Wisma Lestari,PT Jaya Mandiri,Occupied,150,21.2,4.37,9540.0,2025-12-04,2027-12-04
+C04-3,Wisma Lestari,PT Cakra Mandiri,Occupied,180,20.78,5.33,11221.2,2027-02-10,2028-02-10
+C05-1,Wisma Lestari,PT Cakra Digital,Occupied,320,20.12,4.45,19315.2,2025-09-16,2028-09-15
+C05-2,Wisma Lestari,PT Bumi Distribusi,Occupied,180,31.06,6.49,16772.4,2026-04-09,2028-04-08
+C05-3,Wisma Lestari,,Vacant,75,31.52,4.6,0,,
+C06-1,Wisma Lestari,PT Prima Farmanusa,Occupied,75,20.13,3.72,3019.5,2026-02-15,2027-02-15
+C06-2,Wisma Lestari,PT Zahra Media,Occupied,90,17.88,4.37,4827.6,2025-01-08,2027-01-08
+C06-3,Wisma Lestari,PT Utama Konstruksi,Occupied,120,19.0,6.28,6840.0,2025-02-23,2028-02-23
+C07-1,Wisma Lestari,PT Karya Sejahtera,Occupied,45,19.72,4.93,2662.2,2026-04-30,2029-04-29
+C07-2,Wisma Lestari,PT Utama Farmanusa,Occupied,150,20.88,5.07,6264.0,2026-01-03,2027-01-03
+C07-3,Wisma Lestari,PT Laras Konsultan,Occupied,420,31.82,3.73,40093.2,2027-04-05,2028-04-04
