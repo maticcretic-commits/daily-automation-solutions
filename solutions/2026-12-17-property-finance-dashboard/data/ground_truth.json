@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-17",
+  "units": 54,
+  "occupied": 45,
+  "occupancy": 0.8333333333333334,
+  "monthly_rent": 169465.2,
+  "monthly_cam": 35674.05,
+  "deposits": 552193.15,
+  "billed": 1230835.5,
+  "paid": 1024075.2,
+  "outstanding": 206760.3,
+  "collection_rate": 0.832016,
+  "buckets": {
+    "0-30": 80604.2,
+    "31-60": 59809.05,
+    "61-90": 43291.45,
+    "90+": 23055.6
+  },
+  "expiring_90": 10,
+  "rent_at_risk_90": 23826.6,
+  "expired": 3,
+  "invoices": 270
+}
