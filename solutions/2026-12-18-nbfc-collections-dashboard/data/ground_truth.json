@@ -1,0 +1,39 @@
+{
+ "accounts": 240,
+ "outstanding": 104970893.0,
+ "overdue": 5603442.0,
+ "delinquent": 100,
+ "npa_accounts": 22,
+ "npa_outstanding": 9203846.0,
+ "broken_ptp": 30,
+ "buckets": {
+  "Current": {
+   "accounts": 140,
+   "outstanding": 63777956.0,
+   "overdue": 0.0
+  },
+  "1-30": {
+   "accounts": 31,
+   "outstanding": 13344897.0,
+   "overdue": 596802.0
+  },
+  "31-60": {
+   "accounts": 18,
+   "outstanding": 7233871.0,
+   "overdue": 541785.0
+  },
+  "61-90": {
+   "accounts": 29,
+   "outstanding": 11410323.0,
+   "overdue": 1480725.0
+  },
+  "90+": {
+   "accounts": 22,
+   "outstanding": 9203846.0,
+   "overdue": 2984130.0
+  }
+ },
+ "par30_outstanding": 27848040.0,
+ "par30_pct": 0.2652929703093981,
+ "gnpa_pct": 0.0876799819165109
+}
