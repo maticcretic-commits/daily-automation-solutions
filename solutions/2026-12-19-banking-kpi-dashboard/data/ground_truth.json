@@ -1,0 +1,79 @@
+{
+  "branches": [
+    [
+      "BR01",
+      "Patna Central",
+      "Bihar"
+    ],
+    [
+      "BR02",
+      "Gaya",
+      "Bihar"
+    ],
+    [
+      "BR03",
+      "Muzaffarpur",
+      "Bihar"
+    ],
+    [
+      "BR04",
+      "Bengaluru North",
+      "Karnataka"
+    ],
+    [
+      "BR05",
+      "Mysuru",
+      "Karnataka"
+    ],
+    [
+      "BR06",
+      "Pune West",
+      "Maharashtra"
+    ],
+    [
+      "BR07",
+      "Nagpur",
+      "Maharashtra"
+    ],
+    [
+      "BR08",
+      "Lucknow",
+      "Uttar Pradesh"
+    ],
+    [
+      "BR09",
+      "Kanpur",
+      "Uttar Pradesh"
+    ],
+    [
+      "BR10",
+      "Indore",
+      "Madhya Pradesh"
+    ],
+    [
+      "BR11",
+      "Jaipur",
+      "Rajasthan"
+    ],
+    [
+      "BR12",
+      "Surat",
+      "Gujarat"
+    ]
+  ],
+  "loan_count": 360,
+  "deposit_count": 600,
+  "advances": 497775314,
+  "deposits": 766387156,
+  "casa": 417778988,
+  "casa_ratio": 54.51,
+  "cd_ratio": 64.95,
+  "gnpa_amount": 30398219,
+  "gnpa_ratio": 6.11,
+  "par30_amount": 78201688,
+  "par30_ratio": 15.71,
+  "npa_accounts": 31,
+  "wtd_loan_rate": 10.34,
+  "wtd_dep_rate": 4.23,
+  "nim_proxy": 6.11
+}
