@@ -1,0 +1,17 @@
+type,number,date,customer,taxable,tax,in_gstr1
+Credit Note,CN-001,2026-03-09,Customer 07 Traders,28700,5166,Yes
+Credit Note,CN-002,2026-03-08,Customer 28 Traders,43500,7830,Yes
+Credit Note,CN-003,2025-10-02,Customer 03 Traders,55800,10044,Yes
+Credit Note,CN-004,2025-11-06,Customer 13 Traders,24800,4464,Yes
+Credit Note,CN-005,2025-07-03,Customer 05 Traders,15600,2808,Yes
+Credit Note,CN-006,2025-12-26,Customer 24 Traders,37500,6750,Yes
+Credit Note,CN-007,2025-10-14,Customer 24 Traders,24400,4392,Yes
+Credit Note,CN-008,2025-05-09,Customer 28 Traders,45400,8172,Yes
+Credit Note,CN-009,2025-04-27,Customer 29 Traders,3100,558,Yes
+Credit Note,CN-010,2025-07-23,Customer 28 Traders,16900,3042,Yes
+Credit Note,CN-011,2025-07-18,Customer 16 Traders,21600,3888,No
+Credit Note,CN-012,2026-02-13,Customer 08 Traders,41900,7542,No
+Debit Note,DN-001,2025-07-14,Customer 20 Traders,22600,4068,Yes
+Debit Note,DN-002,2025-07-28,Customer 27 Traders,20800,3744,Yes
+Debit Note,DN-003,2025-06-18,Customer 24 Traders,30100,5418,Yes
+Debit Note,DN-004,2026-01-13,Customer 03 Traders,16500,2970,Yes
