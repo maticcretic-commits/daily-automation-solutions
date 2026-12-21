@@ -1,0 +1,18 @@
+{
+ "books_invoices": 240,
+ "gstr1_invoices": 237,
+ "matched": 226,
+ "missing_in_gstr1": 8,
+ "amount_mismatch": 6,
+ "only_in_gstr1": 5,
+ "books_taxable": 48900300,
+ "gstr1_taxable": 48263100,
+ "books_tax": 7066012,
+ "gstr1_tax": 6975753,
+ "credit_notes": 12,
+ "credit_notes_missing": 2,
+ "debit_notes": 4,
+ "advances_received": 3178000,
+ "advances_adjusted": 2301000,
+ "advances_open": 877000
+}
