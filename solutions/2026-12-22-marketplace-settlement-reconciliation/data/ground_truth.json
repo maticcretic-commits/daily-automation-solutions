@@ -1,0 +1,16 @@
+{
+  "orders": 320,
+  "settlements": 313,
+  "gross": 1707045,
+  "expected": 1538383,
+  "received": 1499664,
+  "deductions": 10352,
+  "matched": 286,
+  "missing": 12,
+  "explained": 10,
+  "unexplained": 8,
+  "overpaid": 4,
+  "only_settlement": 5,
+  "unexplained_amount": 3670,
+  "missing_amount": 39779
+}
