@@ -1,0 +1,90 @@
+{
+ "orders": 600,
+ "units": 3677,
+ "revenue": 997874.55,
+ "profit": 216846.55,
+ "margin": 0.217308428198715,
+ "aov": 1663.1242499999998,
+ "discount_leakage": 75373.45,
+ "top_product": "Basmati Rice 5kg",
+ "top_revenue": 246035.9,
+ "abc_counts": {
+  "A": 6,
+  "B": 4,
+  "C": 2
+ },
+ "by_product": {
+  "Basmati Rice 5kg": {
+   "revenue": 246035.9,
+   "profit": 35435.9,
+   "units": 405,
+   "orders": 67
+  },
+  "Atta 10kg": {
+   "revenue": 160472.6,
+   "profit": 17688.6,
+   "units": 388,
+   "orders": 63
+  },
+  "Detergent 2kg": {
+   "revenue": 154938.0,
+   "profit": 38556.0,
+   "units": 489,
+   "orders": 74
+  },
+  "Mustard Oil 1L": {
+   "revenue": 76617.75,
+   "profit": 7913.75,
+   "units": 452,
+   "orders": 70
+  },
+  "Masala Combo Pack": {
+   "revenue": 68351.4,
+   "profit": 19643.4,
+   "units": 246,
+   "orders": 39
+  },
+  "Shampoo 340ml": {
+   "revenue": 64452.75,
+   "profit": 23412.75,
+   "units": 240,
+   "orders": 38
+  },
+  "Soap Pack of 4": {
+   "revenue": 51066.6,
+   "profit": 18542.6,
+   "units": 346,
+   "orders": 54
+  },
+  "Dishwash Gel 750ml": {
+   "revenue": 48695.3,
+   "profit": 14519.3,
+   "units": 267,
+   "orders": 51
+  },
+  "Biscuits Family Pack": {
+   "revenue": 40866.0,
+   "profit": 12006.0,
+   "units": 370,
+   "orders": 63
+  },
+  "Floor Cleaner 975ml": {
+   "revenue": 36135.0,
+   "profit": 11037.0,
+   "units": 178,
+   "orders": 29
+  },
+  "Roasted Makhana 200g": {
+   "revenue": 35046.75,
+   "profit": 12398.75,
+   "units": 152,
+   "orders": 27
+  },
+  "Toothpaste 150g": {
+   "revenue": 15196.5,
+   "profit": 5692.5,
+   "units": 144,
+   "orders": 25
+  }
+ }
+}
