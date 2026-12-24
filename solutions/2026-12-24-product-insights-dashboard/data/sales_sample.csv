@@ -1,0 +1,601 @@
+date,order_id,product,category,region,segment,units,list_price,unit_cost,discount_pct
+2026-07-01,ORD-10003,Detergent 2kg,Home Care,Jaipur,Kirana Wholesale,7,340,238,0.05
+2026-07-01,ORD-10221,Detergent 2kg,Home Care,Patna,Retail,11,340,238,0.1
+2026-07-01,ORD-10309,Dishwash Gel 750ml,Home Care,Patna,Online,6,199,128,0.05
+2026-07-02,ORD-10588,Dishwash Gel 750ml,Home Care,Patna,Online,8,199,128,0.05
+2026-07-02,ORD-10593,Biscuits Family Pack,Snacks,Lucknow,Online,1,120,78,0.1
+2026-07-03,ORD-10016,Soap Pack of 4,Personal Care,Patna,Online,10,156,94,0.05
+2026-07-03,ORD-10480,Masala Combo Pack,Staples,Indore,Online,6,299,198,0
+2026-07-03,ORD-10523,Masala Combo Pack,Staples,Jaipur,Retail,13,299,198,0
+2026-07-04,ORD-10242,Mustard Oil 1L,Staples,Indore,Retail,5,185,152,0.1
+2026-07-04,ORD-10471,Soap Pack of 4,Personal Care,Patna,Kirana Wholesale,8,156,94,0
+2026-07-05,ORD-10141,Masala Combo Pack,Staples,Patna,Kirana Wholesale,5,299,198,0.1
+2026-07-05,ORD-10158,Detergent 2kg,Home Care,Lucknow,Online,1,340,238,0.2
+2026-07-05,ORD-10265,Roasted Makhana 200g,Snacks,Indore,Retail,6,249,149,0.05
+2026-07-05,ORD-10454,Soap Pack of 4,Personal Care,Indore,Online,7,156,94,0
+2026-07-05,ORD-10514,Masala Combo Pack,Staples,Jaipur,Kirana Wholesale,2,299,198,0.2
+2026-07-06,ORD-10027,Mustard Oil 1L,Staples,Jaipur,Retail,7,185,152,0
+2026-07-06,ORD-10099,Floor Cleaner 975ml,Home Care,Jaipur,Retail,9,220,141,0.05
+2026-07-06,ORD-10362,Dishwash Gel 750ml,Home Care,Patna,Online,2,199,128,0.15
+2026-07-06,ORD-10500,Mustard Oil 1L,Staples,Indore,Kirana Wholesale,9,185,152,0.1
+2026-07-07,ORD-10048,Shampoo 340ml,Personal Care,Jaipur,Retail,6,285,171,0
+2026-07-07,ORD-10066,Detergent 2kg,Home Care,Patna,Retail,5,340,238,0.1
+2026-07-07,ORD-10260,Mustard Oil 1L,Staples,Jaipur,Retail,8,185,152,0.2
+2026-07-08,ORD-10146,Masala Combo Pack,Staples,Patna,Kirana Wholesale,6,299,198,0
+2026-07-08,ORD-10435,Soap Pack of 4,Personal Care,Patna,Retail,2,156,94,0.1
+2026-07-08,ORD-10440,Masala Combo Pack,Staples,Indore,Kirana Wholesale,1,299,198,0.05
+2026-07-08,ORD-10590,Atta 10kg,Staples,Jaipur,Retail,11,449,368,0
+2026-07-09,ORD-10071,Soap Pack of 4,Personal Care,Patna,Kirana Wholesale,8,156,94,0
+2026-07-09,ORD-10183,Shampoo 340ml,Personal Care,Patna,Online,3,285,171,0.05
+2026-07-09,ORD-10340,Dishwash Gel 750ml,Home Care,Lucknow,Online,5,199,128,0.1
+2026-07-09,ORD-10437,Biscuits Family Pack,Snacks,Lucknow,Online,7,120,78,0
+2026-07-10,ORD-10110,Detergent 2kg,Home Care,Lucknow,Kirana Wholesale,7,340,238,0.2
+2026-07-10,ORD-10282,Dishwash Gel 750ml,Home Care,Jaipur,Retail,4,199,128,0.05
+2026-07-10,ORD-10350,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,6,649,520,0
+2026-07-10,ORD-10392,Detergent 2kg,Home Care,Patna,Kirana Wholesale,8,340,238,0
+2026-07-10,ORD-10429,Floor Cleaner 975ml,Home Care,Indore,Retail,8,220,141,0.1
+2026-07-10,ORD-10474,Roasted Makhana 200g,Snacks,Lucknow,Retail,7,249,149,0
+2026-07-10,ORD-10495,Biscuits Family Pack,Snacks,Patna,Retail,7,120,78,0.15
+2026-07-13,ORD-10341,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,6,156,94,0
+2026-07-14,ORD-10345,Dishwash Gel 750ml,Home Care,Patna,Online,5,199,128,0.05
+2026-07-14,ORD-10365,Detergent 2kg,Home Care,Jaipur,Retail,5,340,238,0
+2026-07-14,ORD-10542,Atta 10kg,Staples,Patna,Kirana Wholesale,3,449,368,0.05
+2026-07-15,ORD-10041,Detergent 2kg,Home Care,Patna,Retail,11,340,238,0.15
+2026-07-15,ORD-10060,Atta 10kg,Staples,Lucknow,Retail,5,449,368,0
+2026-07-15,ORD-10142,Shampoo 340ml,Personal Care,Jaipur,Retail,3,285,171,0.15
+2026-07-15,ORD-10185,Masala Combo Pack,Staples,Indore,Online,5,299,198,0.15
+2026-07-15,ORD-10352,Roasted Makhana 200g,Snacks,Patna,Retail,10,249,149,0.05
+2026-07-15,ORD-10370,Floor Cleaner 975ml,Home Care,Patna,Online,6,220,141,0.1
+2026-07-15,ORD-10383,Toothpaste 150g,Personal Care,Patna,Kirana Wholesale,5,110,66,0
+2026-07-15,ORD-10434,Atta 10kg,Staples,Indore,Retail,10,449,368,0.1
+2026-07-15,ORD-10541,Atta 10kg,Staples,Jaipur,Kirana Wholesale,3,449,368,0.2
+2026-07-16,ORD-10112,Basmati Rice 5kg,Staples,Jaipur,Kirana Wholesale,4,649,520,0.15
+2026-07-16,ORD-10240,Shampoo 340ml,Personal Care,Jaipur,Retail,4,285,171,0.1
+2026-07-16,ORD-10475,Dishwash Gel 750ml,Home Care,Lucknow,Online,6,199,128,0.05
+2026-07-16,ORD-10543,Masala Combo Pack,Staples,Patna,Retail,1,299,198,0
+2026-07-17,ORD-10180,Mustard Oil 1L,Staples,Patna,Online,6,185,152,0
+2026-07-18,ORD-10484,Roasted Makhana 200g,Snacks,Patna,Online,4,249,149,0
+2026-07-19,ORD-10015,Mustard Oil 1L,Staples,Indore,Online,7,185,152,0.2
+2026-07-19,ORD-10032,Basmati Rice 5kg,Staples,Jaipur,Retail,3,649,520,0.05
+2026-07-19,ORD-10117,Toothpaste 150g,Personal Care,Lucknow,Online,6,110,66,0.1
+2026-07-20,ORD-10174,Atta 10kg,Staples,Lucknow,Retail,4,449,368,0.05
+2026-07-20,ORD-10210,Shampoo 340ml,Personal Care,Patna,Online,7,285,171,0.1
+2026-07-20,ORD-10286,Detergent 2kg,Home Care,Patna,Kirana Wholesale,2,340,238,0
+2026-07-20,ORD-10558,Basmati Rice 5kg,Staples,Jaipur,Kirana Wholesale,3,649,520,0.05
+2026-07-21,ORD-10155,Detergent 2kg,Home Care,Jaipur,Online,2,340,238,0.1
+2026-07-21,ORD-10262,Shampoo 340ml,Personal Care,Indore,Retail,3,285,171,0.1
+2026-07-21,ORD-10426,Detergent 2kg,Home Care,Patna,Retail,9,340,238,0
+2026-07-21,ORD-10517,Toothpaste 150g,Personal Care,Jaipur,Kirana Wholesale,6,110,66,0
+2026-07-21,ORD-10564,Mustard Oil 1L,Staples,Patna,Kirana Wholesale,4,185,152,0.05
+2026-07-22,ORD-10033,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,3,120,78,0
+2026-07-22,ORD-10173,Detergent 2kg,Home Care,Jaipur,Retail,5,340,238,0.05
+2026-07-22,ORD-10591,Basmati Rice 5kg,Staples,Lucknow,Retail,5,649,520,0.05
+2026-07-23,ORD-10245,Biscuits Family Pack,Snacks,Indore,Online,8,120,78,0.05
+2026-07-23,ORD-10336,Mustard Oil 1L,Staples,Patna,Kirana Wholesale,1,185,152,0.1
+2026-07-23,ORD-10380,Mustard Oil 1L,Staples,Indore,Online,4,185,152,0.05
+2026-07-23,ORD-10515,Atta 10kg,Staples,Patna,Retail,5,449,368,0.05
+2026-07-24,ORD-10026,Shampoo 340ml,Personal Care,Patna,Kirana Wholesale,1,285,171,0.05
+2026-07-24,ORD-10058,Shampoo 340ml,Personal Care,Patna,Online,7,285,171,0
+2026-07-24,ORD-10165,Detergent 2kg,Home Care,Jaipur,Kirana Wholesale,3,340,238,0.1
+2026-07-24,ORD-10267,Dishwash Gel 750ml,Home Care,Patna,Kirana Wholesale,9,199,128,0.2
+2026-07-24,ORD-10331,Roasted Makhana 200g,Snacks,Jaipur,Retail,6,249,149,0
+2026-07-24,ORD-10394,Shampoo 340ml,Personal Care,Indore,Online,10,285,171,0.05
+2026-07-24,ORD-10571,Biscuits Family Pack,Snacks,Indore,Retail,6,120,78,0.1
+2026-07-25,ORD-10079,Detergent 2kg,Home Care,Patna,Online,1,340,238,0
+2026-07-25,ORD-10090,Basmati Rice 5kg,Staples,Jaipur,Kirana Wholesale,9,649,520,0.05
+2026-07-25,ORD-10160,Atta 10kg,Staples,Patna,Retail,3,449,368,0.15
+2026-07-26,ORD-10102,Floor Cleaner 975ml,Home Care,Jaipur,Retail,2,220,141,0
+2026-07-26,ORD-10280,Dishwash Gel 750ml,Home Care,Patna,Kirana Wholesale,2,199,128,0
+2026-07-26,ORD-10389,Detergent 2kg,Home Care,Jaipur,Kirana Wholesale,5,340,238,0.1
+2026-07-27,ORD-10223,Detergent 2kg,Home Care,Jaipur,Retail,4,340,238,0.2
+2026-07-27,ORD-10279,Biscuits Family Pack,Snacks,Lucknow,Kirana Wholesale,9,120,78,0.05
+2026-07-27,ORD-10323,Detergent 2kg,Home Care,Jaipur,Retail,5,340,238,0.15
+2026-07-27,ORD-10457,Basmati Rice 5kg,Staples,Lucknow,Kirana Wholesale,7,649,520,0
+2026-07-28,ORD-10202,Biscuits Family Pack,Snacks,Patna,Online,8,120,78,0.15
+2026-07-28,ORD-10299,Basmati Rice 5kg,Staples,Patna,Online,7,649,520,0.15
+2026-07-28,ORD-10455,Biscuits Family Pack,Snacks,Indore,Online,3,120,78,0
+2026-07-28,ORD-10477,Detergent 2kg,Home Care,Jaipur,Retail,6,340,238,0.2
+2026-07-30,ORD-10050,Dishwash Gel 750ml,Home Care,Indore,Online,4,199,128,0.1
+2026-07-30,ORD-10197,Soap Pack of 4,Personal Care,Jaipur,Kirana Wholesale,7,156,94,0.05
+2026-07-30,ORD-10246,Masala Combo Pack,Staples,Jaipur,Kirana Wholesale,6,299,198,0.1
+2026-07-30,ORD-10472,Roasted Makhana 200g,Snacks,Jaipur,Online,1,249,149,0
+2026-07-30,ORD-10481,Basmati Rice 5kg,Staples,Lucknow,Retail,9,649,520,0.15
+2026-07-30,ORD-10490,Shampoo 340ml,Personal Care,Lucknow,Kirana Wholesale,8,285,171,0
+2026-07-31,ORD-10177,Detergent 2kg,Home Care,Lucknow,Kirana Wholesale,6,340,238,0
+2026-07-31,ORD-10396,Basmati Rice 5kg,Staples,Lucknow,Kirana Wholesale,5,649,520,0.15
+2026-08-01,ORD-10303,Mustard Oil 1L,Staples,Indore,Online,5,185,152,0
+2026-08-01,ORD-10334,Detergent 2kg,Home Care,Indore,Online,6,340,238,0.2
+2026-08-01,ORD-10413,Toothpaste 150g,Personal Care,Lucknow,Kirana Wholesale,4,110,66,0.15
+2026-08-02,ORD-10534,Atta 10kg,Staples,Patna,Online,6,449,368,0.1
+2026-08-03,ORD-10018,Roasted Makhana 200g,Snacks,Patna,Kirana Wholesale,2,249,149,0.1
+2026-08-03,ORD-10064,Biscuits Family Pack,Snacks,Patna,Retail,4,120,78,0.2
+2026-08-03,ORD-10116,Atta 10kg,Staples,Indore,Online,6,449,368,0
+2026-08-03,ORD-10308,Atta 10kg,Staples,Indore,Retail,8,449,368,0.1
+2026-08-04,ORD-10216,Mustard Oil 1L,Staples,Lucknow,Online,3,185,152,0.2
+2026-08-04,ORD-10468,Biscuits Family Pack,Snacks,Indore,Retail,7,120,78,0
+2026-08-04,ORD-10566,Dishwash Gel 750ml,Home Care,Patna,Kirana Wholesale,6,199,128,0
+2026-08-04,ORD-10592,Basmati Rice 5kg,Staples,Jaipur,Online,1,649,520,0.05
+2026-08-05,ORD-10013,Biscuits Family Pack,Snacks,Patna,Online,10,120,78,0.2
+2026-08-06,ORD-10150,Basmati Rice 5kg,Staples,Jaipur,Retail,3,649,520,0
+2026-08-06,ORD-10414,Roasted Makhana 200g,Snacks,Jaipur,Online,3,249,149,0
+2026-08-06,ORD-10462,Mustard Oil 1L,Staples,Jaipur,Online,2,185,152,0.1
+2026-08-07,ORD-10184,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,4,120,78,0
+2026-08-07,ORD-10196,Roasted Makhana 200g,Snacks,Jaipur,Kirana Wholesale,6,249,149,0.1
+2026-08-08,ORD-10030,Detergent 2kg,Home Care,Lucknow,Kirana Wholesale,8,340,238,0.1
+2026-08-08,ORD-10108,Shampoo 340ml,Personal Care,Patna,Kirana Wholesale,9,285,171,0
+2026-08-08,ORD-10423,Roasted Makhana 200g,Snacks,Lucknow,Online,6,249,149,0.15
+2026-08-08,ORD-10531,Mustard Oil 1L,Staples,Jaipur,Online,10,185,152,0.1
+2026-08-08,ORD-10545,Roasted Makhana 200g,Snacks,Lucknow,Retail,6,249,149,0.1
+2026-08-09,ORD-10036,Detergent 2kg,Home Care,Indore,Retail,11,340,238,0.2
+2026-08-09,ORD-10038,Floor Cleaner 975ml,Home Care,Jaipur,Kirana Wholesale,7,220,141,0
+2026-08-09,ORD-10045,Floor Cleaner 975ml,Home Care,Lucknow,Online,4,220,141,0
+2026-08-09,ORD-10448,Basmati Rice 5kg,Staples,Lucknow,Retail,6,649,520,0.2
+2026-08-09,ORD-10494,Biscuits Family Pack,Snacks,Patna,Online,10,120,78,0.1
+2026-08-09,ORD-10536,Biscuits Family Pack,Snacks,Jaipur,Online,7,120,78,0.1
+2026-08-10,ORD-10359,Roasted Makhana 200g,Snacks,Jaipur,Online,7,249,149,0
+2026-08-10,ORD-10516,Dishwash Gel 750ml,Home Care,Indore,Online,4,199,128,0.15
+2026-08-10,ORD-10546,Shampoo 340ml,Personal Care,Jaipur,Retail,8,285,171,0
+2026-08-12,ORD-10326,Detergent 2kg,Home Care,Lucknow,Kirana Wholesale,7,340,238,0.05
+2026-08-12,ORD-10504,Masala Combo Pack,Staples,Patna,Online,1,299,198,0.2
+2026-08-13,ORD-10170,Detergent 2kg,Home Care,Patna,Retail,4,340,238,0
+2026-08-13,ORD-10198,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,4,649,520,0.2
+2026-08-13,ORD-10233,Mustard Oil 1L,Staples,Lucknow,Retail,1,185,152,0.15
+2026-08-14,ORD-10083,Biscuits Family Pack,Snacks,Jaipur,Online,4,120,78,0.2
+2026-08-14,ORD-10104,Biscuits Family Pack,Snacks,Jaipur,Retail,7,120,78,0
+2026-08-15,ORD-10046,Mustard Oil 1L,Staples,Indore,Retail,1,185,152,0
+2026-08-15,ORD-10111,Mustard Oil 1L,Staples,Patna,Retail,9,185,152,0.05
+2026-08-15,ORD-10148,Mustard Oil 1L,Staples,Lucknow,Online,7,185,152,0
+2026-08-15,ORD-10335,Biscuits Family Pack,Snacks,Indore,Retail,6,120,78,0.15
+2026-08-15,ORD-10371,Shampoo 340ml,Personal Care,Lucknow,Retail,4,285,171,0
+2026-08-15,ORD-10497,Dishwash Gel 750ml,Home Care,Patna,Online,4,199,128,0.15
+2026-08-15,ORD-10529,Shampoo 340ml,Personal Care,Indore,Kirana Wholesale,8,285,171,0.05
+2026-08-15,ORD-10555,Masala Combo Pack,Staples,Lucknow,Kirana Wholesale,5,299,198,0.05
+2026-08-16,ORD-10008,Basmati Rice 5kg,Staples,Jaipur,Kirana Wholesale,7,649,520,0.2
+2026-08-16,ORD-10498,Atta 10kg,Staples,Indore,Kirana Wholesale,2,449,368,0.05
+2026-08-16,ORD-10533,Soap Pack of 4,Personal Care,Lucknow,Retail,5,156,94,0.05
+2026-08-16,ORD-10575,Detergent 2kg,Home Care,Patna,Online,9,340,238,0
+2026-08-16,ORD-10580,Mustard Oil 1L,Staples,Jaipur,Online,4,185,152,0.15
+2026-08-18,ORD-10261,Toothpaste 150g,Personal Care,Indore,Retail,6,110,66,0.05
+2026-08-18,ORD-10376,Detergent 2kg,Home Care,Indore,Retail,2,340,238,0.2
+2026-08-18,ORD-10507,Dishwash Gel 750ml,Home Care,Patna,Kirana Wholesale,1,199,128,0.05
+2026-08-19,ORD-10288,Soap Pack of 4,Personal Care,Patna,Kirana Wholesale,10,156,94,0.05
+2026-08-20,ORD-10234,Atta 10kg,Staples,Jaipur,Retail,2,449,368,0.1
+2026-08-20,ORD-10320,Detergent 2kg,Home Care,Indore,Retail,9,340,238,0.05
+2026-08-20,ORD-10416,Soap Pack of 4,Personal Care,Patna,Kirana Wholesale,5,156,94,0.05
+2026-08-20,ORD-10499,Mustard Oil 1L,Staples,Jaipur,Kirana Wholesale,1,185,152,0.05
+2026-08-20,ORD-10520,Atta 10kg,Staples,Indore,Online,3,449,368,0.1
+2026-08-21,ORD-10125,Masala Combo Pack,Staples,Patna,Retail,6,299,198,0.1
+2026-08-21,ORD-10353,Dishwash Gel 750ml,Home Care,Indore,Retail,2,199,128,0.05
+2026-08-21,ORD-10596,Shampoo 340ml,Personal Care,Patna,Online,4,285,171,0.05
+2026-08-22,ORD-10023,Basmati Rice 5kg,Staples,Jaipur,Retail,3,649,520,0
+2026-08-22,ORD-10599,Atta 10kg,Staples,Jaipur,Kirana Wholesale,8,449,368,0.05
+2026-08-23,ORD-10157,Roasted Makhana 200g,Snacks,Jaipur,Online,7,249,149,0
+2026-08-23,ORD-10296,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,7,156,94,0.05
+2026-08-23,ORD-10458,Mustard Oil 1L,Staples,Indore,Retail,5,185,152,0.2
+2026-08-23,ORD-10518,Shampoo 340ml,Personal Care,Patna,Retail,3,285,171,0.2
+2026-08-23,ORD-10530,Floor Cleaner 975ml,Home Care,Lucknow,Online,5,220,141,0.05
+2026-08-23,ORD-10584,Mustard Oil 1L,Staples,Jaipur,Online,4,185,152,0.05
+2026-08-24,ORD-10029,Basmati Rice 5kg,Staples,Indore,Kirana Wholesale,4,649,520,0
+2026-08-24,ORD-10224,Detergent 2kg,Home Care,Patna,Online,8,340,238,0.05
+2026-08-24,ORD-10446,Detergent 2kg,Home Care,Patna,Online,1,340,238,0
+2026-08-24,ORD-10489,Dishwash Gel 750ml,Home Care,Lucknow,Online,1,199,128,0
+2026-08-24,ORD-10547,Basmati Rice 5kg,Staples,Patna,Online,12,649,520,0
+2026-08-24,ORD-10597,Atta 10kg,Staples,Patna,Retail,7,449,368,0.15
+2026-08-24,ORD-10598,Biscuits Family Pack,Snacks,Indore,Retail,3,120,78,0.15
+2026-08-24,ORD-10600,Toothpaste 150g,Personal Care,Jaipur,Kirana Wholesale,4,110,66,0.1
+2026-08-25,ORD-10200,Detergent 2kg,Home Care,Jaipur,Online,1,340,238,0.05
+2026-08-26,ORD-10356,Soap Pack of 4,Personal Care,Lucknow,Retail,7,156,94,0.15
+2026-08-27,ORD-10469,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,2,649,520,0.1
+2026-08-28,ORD-10532,Soap Pack of 4,Personal Care,Patna,Online,9,156,94,0
+2026-08-29,ORD-10298,Dishwash Gel 750ml,Home Care,Patna,Online,1,199,128,0.1
+2026-08-29,ORD-10436,Detergent 2kg,Home Care,Jaipur,Retail,5,340,238,0
+2026-08-29,ORD-10559,Soap Pack of 4,Personal Care,Jaipur,Retail,6,156,94,0.15
+2026-08-30,ORD-10092,Mustard Oil 1L,Staples,Patna,Retail,7,185,152,0.2
+2026-08-31,ORD-10291,Basmati Rice 5kg,Staples,Indore,Retail,7,649,520,0
+2026-08-31,ORD-10524,Basmati Rice 5kg,Staples,Patna,Online,8,649,520,0.05
+2026-09-01,ORD-10557,Basmati Rice 5kg,Staples,Lucknow,Online,3,649,520,0
+2026-09-02,ORD-10132,Soap Pack of 4,Personal Care,Indore,Online,5,156,94,0
+2026-09-02,ORD-10143,Roasted Makhana 200g,Snacks,Jaipur,Kirana Wholesale,3,249,149,0.15
+2026-09-02,ORD-10247,Detergent 2kg,Home Care,Lucknow,Kirana Wholesale,9,340,238,0.1
+2026-09-02,ORD-10577,Detergent 2kg,Home Care,Patna,Retail,7,340,238,0
+2026-09-03,ORD-10220,Atta 10kg,Staples,Indore,Online,6,449,368,0.15
+2026-09-03,ORD-10313,Atta 10kg,Staples,Indore,Kirana Wholesale,6,449,368,0
+2026-09-03,ORD-10419,Masala Combo Pack,Staples,Patna,Online,9,299,198,0.15
+2026-09-04,ORD-10131,Mustard Oil 1L,Staples,Indore,Kirana Wholesale,6,185,152,0
+2026-09-04,ORD-10203,Masala Combo Pack,Staples,Jaipur,Online,8,299,198,0.15
+2026-09-04,ORD-10337,Floor Cleaner 975ml,Home Care,Lucknow,Online,6,220,141,0.2
+2026-09-04,ORD-10363,Soap Pack of 4,Personal Care,Lucknow,Kirana Wholesale,3,156,94,0.05
+2026-09-05,ORD-10159,Basmati Rice 5kg,Staples,Jaipur,Online,8,649,520,0
+2026-09-05,ORD-10166,Basmati Rice 5kg,Staples,Patna,Retail,5,649,520,0.05
+2026-09-06,ORD-10305,Detergent 2kg,Home Care,Indore,Online,1,340,238,0
+2026-09-06,ORD-10456,Soap Pack of 4,Personal Care,Jaipur,Online,7,156,94,0.15
+2026-09-07,ORD-10121,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,4,156,94,0
+2026-09-07,ORD-10225,Floor Cleaner 975ml,Home Care,Lucknow,Kirana Wholesale,5,220,141,0.1
+2026-09-07,ORD-10567,Roasted Makhana 200g,Snacks,Jaipur,Retail,1,249,149,0.1
+2026-09-08,ORD-10513,Biscuits Family Pack,Snacks,Indore,Online,7,120,78,0.1
+2026-09-08,ORD-10552,Detergent 2kg,Home Care,Jaipur,Online,7,340,238,0.1
+2026-09-08,ORD-10563,Floor Cleaner 975ml,Home Care,Jaipur,Kirana Wholesale,8,220,141,0.2
+2026-09-09,ORD-10072,Masala Combo Pack,Staples,Lucknow,Kirana Wholesale,4,299,198,0
+2026-09-09,ORD-10093,Dishwash Gel 750ml,Home Care,Lucknow,Retail,3,199,128,0.1
+2026-09-09,ORD-10428,Dishwash Gel 750ml,Home Care,Patna,Online,6,199,128,0.1
+2026-09-10,ORD-10144,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,1,120,78,0.15
+2026-09-10,ORD-10284,Mustard Oil 1L,Staples,Lucknow,Online,4,185,152,0.1
+2026-09-10,ORD-10565,Roasted Makhana 200g,Snacks,Jaipur,Kirana Wholesale,4,249,149,0.2
+2026-09-11,ORD-10410,Mustard Oil 1L,Staples,Indore,Online,7,185,152,0
+2026-09-11,ORD-10581,Mustard Oil 1L,Staples,Jaipur,Online,7,185,152,0.05
+2026-09-12,ORD-10243,Detergent 2kg,Home Care,Jaipur,Online,8,340,238,0
+2026-09-12,ORD-10404,Masala Combo Pack,Staples,Patna,Retail,6,299,198,0.2
+2026-09-12,ORD-10433,Shampoo 340ml,Personal Care,Jaipur,Kirana Wholesale,9,285,171,0
+2026-09-12,ORD-10447,Detergent 2kg,Home Care,Jaipur,Kirana Wholesale,6,340,238,0
+2026-09-12,ORD-10556,Atta 10kg,Staples,Patna,Retail,4,449,368,0.05
+2026-09-12,ORD-10579,Toothpaste 150g,Personal Care,Lucknow,Retail,4,110,66,0.1
+2026-09-13,ORD-10088,Basmati Rice 5kg,Staples,Indore,Retail,3,649,520,0.1
+2026-09-13,ORD-10153,Biscuits Family Pack,Snacks,Patna,Retail,5,120,78,0.1
+2026-09-13,ORD-10360,Atta 10kg,Staples,Patna,Kirana Wholesale,4,449,368,0.05
+2026-09-13,ORD-10425,Dishwash Gel 750ml,Home Care,Patna,Kirana Wholesale,7,199,128,0
+2026-09-14,ORD-10021,Shampoo 340ml,Personal Care,Indore,Kirana Wholesale,2,285,171,0.2
+2026-09-14,ORD-10176,Toothpaste 150g,Personal Care,Jaipur,Retail,9,110,66,0
+2026-09-14,ORD-10244,Dishwash Gel 750ml,Home Care,Lucknow,Online,5,199,128,0.1
+2026-09-15,ORD-10266,Masala Combo Pack,Staples,Jaipur,Online,6,299,198,0
+2026-09-15,ORD-10373,Atta 10kg,Staples,Patna,Online,4,449,368,0
+2026-09-16,ORD-10024,Atta 10kg,Staples,Lucknow,Retail,3,449,368,0.1
+2026-09-16,ORD-10100,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,4,120,78,0.2
+2026-09-16,ORD-10161,Detergent 2kg,Home Care,Indore,Retail,2,340,238,0.05
+2026-09-17,ORD-10188,Toothpaste 150g,Personal Care,Patna,Kirana Wholesale,10,110,66,0
+2026-09-17,ORD-10255,Masala Combo Pack,Staples,Indore,Retail,6,299,198,0.05
+2026-09-17,ORD-10293,Toothpaste 150g,Personal Care,Patna,Online,7,110,66,0
+2026-09-17,ORD-10587,Soap Pack of 4,Personal Care,Indore,Online,6,156,94,0.05
+2026-09-17,ORD-10589,Masala Combo Pack,Staples,Patna,Kirana Wholesale,1,299,198,0
+2026-09-18,ORD-10583,Detergent 2kg,Home Care,Jaipur,Online,10,340,238,0.05
+2026-09-19,ORD-10012,Biscuits Family Pack,Snacks,Jaipur,Online,4,120,78,0.05
+2026-09-19,ORD-10208,Detergent 2kg,Home Care,Patna,Online,10,340,238,0
+2026-09-19,ORD-10257,Basmati Rice 5kg,Staples,Lucknow,Online,7,649,520,0
+2026-09-19,ORD-10322,Toothpaste 150g,Personal Care,Lucknow,Retail,4,110,66,0.15
+2026-09-20,ORD-10358,Masala Combo Pack,Staples,Lucknow,Kirana Wholesale,4,299,198,0
+2026-09-20,ORD-10403,Mustard Oil 1L,Staples,Jaipur,Retail,4,185,152,0.2
+2026-09-21,ORD-10005,Atta 10kg,Staples,Patna,Retail,7,449,368,0.2
+2026-09-21,ORD-10007,Shampoo 340ml,Personal Care,Patna,Kirana Wholesale,4,285,171,0.05
+2026-09-21,ORD-10053,Dishwash Gel 750ml,Home Care,Lucknow,Online,6,199,128,0.15
+2026-09-21,ORD-10465,Basmati Rice 5kg,Staples,Jaipur,Online,2,649,520,0.1
+2026-09-21,ORD-10522,Mustard Oil 1L,Staples,Indore,Kirana Wholesale,8,185,152,0
+2026-09-22,ORD-10302,Mustard Oil 1L,Staples,Indore,Online,5,185,152,0.1
+2026-09-23,ORD-10063,Soap Pack of 4,Personal Care,Patna,Online,1,156,94,0.1
+2026-09-23,ORD-10562,Basmati Rice 5kg,Staples,Lucknow,Online,2,649,520,0.2
+2026-09-24,ORD-10460,Biscuits Family Pack,Snacks,Lucknow,Retail,4,120,78,0.1
+2026-09-24,ORD-10594,Roasted Makhana 200g,Snacks,Jaipur,Kirana Wholesale,7,249,149,0
+2026-09-25,ORD-10235,Basmati Rice 5kg,Staples,Jaipur,Retail,10,649,520,0.05
+2026-09-25,ORD-10283,Atta 10kg,Staples,Patna,Retail,4,449,368,0
+2026-09-25,ORD-10397,Basmati Rice 5kg,Staples,Lucknow,Kirana Wholesale,8,649,520,0.1
+2026-09-27,ORD-10171,Atta 10kg,Staples,Lucknow,Online,5,449,368,0.15
+2026-09-27,ORD-10190,Basmati Rice 5kg,Staples,Patna,Retail,4,649,520,0.05
+2026-09-27,ORD-10294,Soap Pack of 4,Personal Care,Lucknow,Kirana Wholesale,6,156,94,0
+2026-09-27,ORD-10549,Biscuits Family Pack,Snacks,Lucknow,Online,3,120,78,0.05
+2026-09-28,ORD-10042,Mustard Oil 1L,Staples,Indore,Retail,8,185,152,0
+2026-09-28,ORD-10139,Basmati Rice 5kg,Staples,Indore,Kirana Wholesale,1,649,520,0.1
+2026-09-28,ORD-10357,Floor Cleaner 975ml,Home Care,Lucknow,Online,7,220,141,0
+2026-09-28,ORD-10449,Roasted Makhana 200g,Snacks,Jaipur,Online,5,249,149,0.15
+2026-09-29,ORD-10078,Dishwash Gel 750ml,Home Care,Jaipur,Kirana Wholesale,7,199,128,0.05
+2026-09-29,ORD-10133,Mustard Oil 1L,Staples,Lucknow,Retail,10,185,152,0.1
+2026-09-29,ORD-10169,Mustard Oil 1L,Staples,Patna,Retail,4,185,152,0
+2026-09-29,ORD-10238,Biscuits Family Pack,Snacks,Jaipur,Online,7,120,78,0.1
+2026-09-29,ORD-10412,Biscuits Family Pack,Snacks,Indore,Retail,2,120,78,0
+2026-09-29,ORD-10554,Biscuits Family Pack,Snacks,Indore,Retail,10,120,78,0.2
+2026-09-30,ORD-10037,Atta 10kg,Staples,Lucknow,Online,7,449,368,0.05
+2026-09-30,ORD-10044,Biscuits Family Pack,Snacks,Jaipur,Kirana Wholesale,4,120,78,0.1
+2026-09-30,ORD-10118,Detergent 2kg,Home Care,Indore,Kirana Wholesale,1,340,238,0.1
+2026-09-30,ORD-10134,Shampoo 340ml,Personal Care,Patna,Kirana Wholesale,6,285,171,0.1
+2026-09-30,ORD-10178,Biscuits Family Pack,Snacks,Patna,Kirana Wholesale,4,120,78,0
+2026-09-30,ORD-10230,Basmati Rice 5kg,Staples,Patna,Retail,8,649,520,0
+2026-09-30,ORD-10374,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,5,649,520,0
+2026-09-30,ORD-10382,Masala Combo Pack,Staples,Jaipur,Kirana Wholesale,8,299,198,0.1
+2026-10-01,ORD-10014,Detergent 2kg,Home Care,Lucknow,Kirana Wholesale,8,340,238,0.05
+2026-10-01,ORD-10122,Mustard Oil 1L,Staples,Indore,Retail,6,185,152,0.1
+2026-10-01,ORD-10431,Floor Cleaner 975ml,Home Care,Lucknow,Kirana Wholesale,7,220,141,0.1
+2026-10-01,ORD-10492,Toothpaste 150g,Personal Care,Indore,Kirana Wholesale,5,110,66,0
+2026-10-02,ORD-10084,Dishwash Gel 750ml,Home Care,Indore,Kirana Wholesale,9,199,128,0.05
+2026-10-02,ORD-10094,Mustard Oil 1L,Staples,Jaipur,Online,3,185,152,0
+2026-10-02,ORD-10113,Basmati Rice 5kg,Staples,Lucknow,Retail,8,649,520,0
+2026-10-02,ORD-10277,Toothpaste 150g,Personal Care,Lucknow,Online,8,110,66,0
+2026-10-02,ORD-10442,Atta 10kg,Staples,Lucknow,Online,9,449,368,0
+2026-10-03,ORD-10372,Shampoo 340ml,Personal Care,Indore,Online,11,285,171,0.15
+2026-10-04,ORD-10152,Detergent 2kg,Home Care,Patna,Kirana Wholesale,9,340,238,0.15
+2026-10-04,ORD-10226,Shampoo 340ml,Personal Care,Indore,Kirana Wholesale,5,285,171,0.15
+2026-10-05,ORD-10256,Biscuits Family Pack,Snacks,Patna,Online,11,120,78,0.15
+2026-10-05,ORD-10375,Biscuits Family Pack,Snacks,Jaipur,Retail,5,120,78,0.2
+2026-10-05,ORD-10493,Mustard Oil 1L,Staples,Jaipur,Retail,12,185,152,0.05
+2026-10-06,ORD-10049,Masala Combo Pack,Staples,Lucknow,Retail,9,299,198,0.05
+2026-10-06,ORD-10445,Dishwash Gel 750ml,Home Care,Lucknow,Online,7,199,128,0
+2026-10-06,ORD-10482,Atta 10kg,Staples,Jaipur,Online,7,449,368,0.1
+2026-10-06,ORD-10491,Atta 10kg,Staples,Indore,Kirana Wholesale,6,449,368,0.1
+2026-10-07,ORD-10387,Biscuits Family Pack,Snacks,Indore,Retail,8,120,78,0.15
+2026-10-08,ORD-10106,Atta 10kg,Staples,Lucknow,Kirana Wholesale,14,449,368,0.05
+2026-10-08,ORD-10194,Basmati Rice 5kg,Staples,Lucknow,Kirana Wholesale,5,649,520,0
+2026-10-08,ORD-10252,Mustard Oil 1L,Staples,Jaipur,Kirana Wholesale,13,185,152,0.2
+2026-10-09,ORD-10001,Basmati Rice 5kg,Staples,Jaipur,Retail,11,649,520,0.2
+2026-10-09,ORD-10214,Atta 10kg,Staples,Jaipur,Kirana Wholesale,11,449,368,0.1
+2026-10-09,ORD-10236,Basmati Rice 5kg,Staples,Lucknow,Retail,11,649,520,0.15
+2026-10-09,ORD-10306,Biscuits Family Pack,Snacks,Lucknow,Retail,11,120,78,0
+2026-10-09,ORD-10574,Dishwash Gel 750ml,Home Care,Lucknow,Kirana Wholesale,3,199,128,0.1
+2026-10-11,ORD-10105,Soap Pack of 4,Personal Care,Patna,Retail,10,156,94,0
+2026-10-11,ORD-10162,Soap Pack of 4,Personal Care,Jaipur,Online,9,156,94,0
+2026-10-11,ORD-10241,Mustard Oil 1L,Staples,Lucknow,Kirana Wholesale,6,185,152,0
+2026-10-11,ORD-10251,Roasted Makhana 200g,Snacks,Indore,Kirana Wholesale,11,249,149,0
+2026-10-12,ORD-10073,Basmati Rice 5kg,Staples,Jaipur,Online,3,649,520,0.15
+2026-10-12,ORD-10195,Detergent 2kg,Home Care,Patna,Kirana Wholesale,9,340,238,0.05
+2026-10-12,ORD-10486,Mustard Oil 1L,Staples,Patna,Online,13,185,152,0.15
+2026-10-13,ORD-10189,Biscuits Family Pack,Snacks,Lucknow,Retail,5,120,78,0
+2026-10-13,ORD-10192,Atta 10kg,Staples,Lucknow,Kirana Wholesale,4,449,368,0.05
+2026-10-13,ORD-10254,Mustard Oil 1L,Staples,Indore,Kirana Wholesale,4,185,152,0
+2026-10-13,ORD-10415,Dishwash Gel 750ml,Home Care,Indore,Retail,6,199,128,0.2
+2026-10-13,ORD-10528,Soap Pack of 4,Personal Care,Patna,Online,6,156,94,0.15
+2026-10-14,ORD-10388,Mustard Oil 1L,Staples,Lucknow,Online,7,185,152,0.05
+2026-10-14,ORD-10572,Detergent 2kg,Home Care,Patna,Online,10,340,238,0.1
+2026-10-15,ORD-10075,Dishwash Gel 750ml,Home Care,Patna,Online,5,199,128,0.1
+2026-10-16,ORD-10010,Biscuits Family Pack,Snacks,Lucknow,Retail,10,120,78,0.1
+2026-10-16,ORD-10011,Toothpaste 150g,Personal Care,Indore,Kirana Wholesale,6,110,66,0.1
+2026-10-16,ORD-10074,Atta 10kg,Staples,Jaipur,Kirana Wholesale,8,449,368,0.2
+2026-10-16,ORD-10269,Soap Pack of 4,Personal Care,Indore,Online,7,156,94,0
+2026-10-16,ORD-10270,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,8,649,520,0.15
+2026-10-16,ORD-10351,Detergent 2kg,Home Care,Indore,Online,4,340,238,0
+2026-10-17,ORD-10043,Biscuits Family Pack,Snacks,Patna,Retail,6,120,78,0.05
+2026-10-17,ORD-10069,Atta 10kg,Staples,Patna,Retail,8,449,368,0
+2026-10-17,ORD-10354,Shampoo 340ml,Personal Care,Jaipur,Online,10,285,171,0
+2026-10-18,ORD-10310,Floor Cleaner 975ml,Home Care,Patna,Kirana Wholesale,9,220,141,0
+2026-10-19,ORD-10096,Soap Pack of 4,Personal Care,Indore,Online,8,156,94,0.05
+2026-10-20,ORD-10107,Detergent 2kg,Home Care,Indore,Retail,3,340,238,0.05
+2026-10-20,ORD-10271,Detergent 2kg,Home Care,Indore,Kirana Wholesale,8,340,238,0.1
+2026-10-20,ORD-10329,Atta 10kg,Staples,Jaipur,Retail,6,449,368,0.05
+2026-10-20,ORD-10509,Dishwash Gel 750ml,Home Care,Lucknow,Kirana Wholesale,8,199,128,0.1
+2026-10-20,ORD-10526,Biscuits Family Pack,Snacks,Jaipur,Kirana Wholesale,8,120,78,0
+2026-10-21,ORD-10570,Biscuits Family Pack,Snacks,Indore,Retail,7,120,78,0
+2026-10-22,ORD-10229,Toothpaste 150g,Personal Care,Jaipur,Kirana Wholesale,12,110,66,0
+2026-10-22,ORD-10285,Basmati Rice 5kg,Staples,Jaipur,Kirana Wholesale,3,649,520,0.1
+2026-10-22,ORD-10297,Mustard Oil 1L,Staples,Indore,Online,8,185,152,0
+2026-10-22,ORD-10400,Biscuits Family Pack,Snacks,Jaipur,Kirana Wholesale,7,120,78,0.05
+2026-10-23,ORD-10585,Dishwash Gel 750ml,Home Care,Jaipur,Online,5,199,128,0.1
+2026-10-24,ORD-10101,Soap Pack of 4,Personal Care,Indore,Online,9,156,94,0
+2026-10-24,ORD-10231,Shampoo 340ml,Personal Care,Jaipur,Retail,5,285,171,0
+2026-10-24,ORD-10324,Masala Combo Pack,Staples,Indore,Kirana Wholesale,12,299,198,0.15
+2026-10-24,ORD-10369,Soap Pack of 4,Personal Care,Indore,Retail,4,156,94,0
+2026-10-25,ORD-10087,Dishwash Gel 750ml,Home Care,Patna,Kirana Wholesale,6,199,128,0
+2026-10-25,ORD-10199,Dishwash Gel 750ml,Home Care,Patna,Online,9,199,128,0
+2026-10-25,ORD-10211,Shampoo 340ml,Personal Care,Jaipur,Kirana Wholesale,13,285,171,0.05
+2026-10-25,ORD-10346,Floor Cleaner 975ml,Home Care,Jaipur,Online,8,220,141,0.05
+2026-10-25,ORD-10399,Dishwash Gel 750ml,Home Care,Patna,Kirana Wholesale,4,199,128,0.2
+2026-10-25,ORD-10560,Mustard Oil 1L,Staples,Lucknow,Kirana Wholesale,12,185,152,0.15
+2026-10-26,ORD-10421,Mustard Oil 1L,Staples,Lucknow,Online,10,185,152,0.05
+2026-10-26,ORD-10441,Atta 10kg,Staples,Indore,Retail,5,449,368,0.1
+2026-10-26,ORD-10487,Shampoo 340ml,Personal Care,Indore,Retail,8,285,171,0
+2026-10-26,ORD-10496,Mustard Oil 1L,Staples,Patna,Online,5,185,152,0.05
+2026-10-27,ORD-10586,Atta 10kg,Staples,Jaipur,Kirana Wholesale,9,449,368,0
+2026-10-28,ORD-10569,Roasted Makhana 200g,Snacks,Indore,Kirana Wholesale,6,249,149,0.15
+2026-10-29,ORD-10025,Roasted Makhana 200g,Snacks,Lucknow,Kirana Wholesale,9,249,149,0.1
+2026-10-29,ORD-10136,Shampoo 340ml,Personal Care,Indore,Online,5,285,171,0.1
+2026-10-29,ORD-10317,Mustard Oil 1L,Staples,Indore,Retail,8,185,152,0.2
+2026-10-29,ORD-10417,Soap Pack of 4,Personal Care,Patna,Online,5,156,94,0
+2026-10-30,ORD-10022,Detergent 2kg,Home Care,Lucknow,Retail,8,340,238,0.1
+2026-10-30,ORD-10179,Atta 10kg,Staples,Jaipur,Online,13,449,368,0
+2026-10-30,ORD-10215,Mustard Oil 1L,Staples,Indore,Kirana Wholesale,10,185,152,0.1
+2026-10-30,ORD-10250,Dishwash Gel 750ml,Home Care,Patna,Retail,5,199,128,0.05
+2026-10-30,ORD-10311,Atta 10kg,Staples,Lucknow,Online,4,449,368,0.1
+2026-10-30,ORD-10327,Detergent 2kg,Home Care,Indore,Online,9,340,238,0
+2026-10-30,ORD-10343,Detergent 2kg,Home Care,Lucknow,Online,9,340,238,0.05
+2026-10-30,ORD-10501,Masala Combo Pack,Staples,Lucknow,Retail,10,299,198,0.1
+2026-10-31,ORD-10402,Mustard Oil 1L,Staples,Jaipur,Kirana Wholesale,6,185,152,0.1
+2026-11-01,ORD-10239,Shampoo 340ml,Personal Care,Jaipur,Kirana Wholesale,7,285,171,0.15
+2026-11-01,ORD-10319,Biscuits Family Pack,Snacks,Indore,Online,4,120,78,0.1
+2026-11-01,ORD-10443,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,9,649,520,0
+2026-11-01,ORD-10548,Biscuits Family Pack,Snacks,Jaipur,Online,2,120,78,0
+2026-11-02,ORD-10401,Biscuits Family Pack,Snacks,Patna,Online,8,120,78,0.05
+2026-11-02,ORD-10464,Roasted Makhana 200g,Snacks,Jaipur,Online,8,249,149,0.15
+2026-11-02,ORD-10466,Mustard Oil 1L,Staples,Indore,Retail,10,185,152,0
+2026-11-03,ORD-10315,Floor Cleaner 975ml,Home Care,Jaipur,Retail,8,220,141,0.05
+2026-11-03,ORD-10386,Mustard Oil 1L,Staples,Indore,Retail,2,185,152,0.2
+2026-11-03,ORD-10550,Basmati Rice 5kg,Staples,Indore,Online,5,649,520,0
+2026-11-04,ORD-10206,Dishwash Gel 750ml,Home Care,Lucknow,Online,3,199,128,0.15
+2026-11-04,ORD-10424,Basmati Rice 5kg,Staples,Lucknow,Kirana Wholesale,8,649,520,0.05
+2026-11-05,ORD-10483,Shampoo 340ml,Personal Care,Lucknow,Kirana Wholesale,6,285,171,0.05
+2026-11-06,ORD-10039,Detergent 2kg,Home Care,Indore,Online,13,340,238,0
+2026-11-06,ORD-10212,Roasted Makhana 200g,Snacks,Jaipur,Kirana Wholesale,8,249,149,0.15
+2026-11-06,ORD-10276,Shampoo 340ml,Personal Care,Indore,Online,9,285,171,0
+2026-11-07,ORD-10151,Biscuits Family Pack,Snacks,Jaipur,Online,5,120,78,0.05
+2026-11-07,ORD-10175,Detergent 2kg,Home Care,Patna,Kirana Wholesale,10,340,238,0
+2026-11-07,ORD-10411,Soap Pack of 4,Personal Care,Lucknow,Kirana Wholesale,11,156,94,0.2
+2026-11-07,ORD-10476,Soap Pack of 4,Personal Care,Lucknow,Kirana Wholesale,9,156,94,0.15
+2026-11-08,ORD-10140,Detergent 2kg,Home Care,Jaipur,Online,10,340,238,0
+2026-11-08,ORD-10149,Atta 10kg,Staples,Jaipur,Retail,8,449,368,0
+2026-11-08,ORD-10367,Biscuits Family Pack,Snacks,Jaipur,Retail,7,120,78,0.15
+2026-11-08,ORD-10427,Soap Pack of 4,Personal Care,Patna,Kirana Wholesale,9,156,94,0.1
+2026-11-09,ORD-10086,Detergent 2kg,Home Care,Lucknow,Retail,5,340,238,0.05
+2026-11-09,ORD-10089,Basmati Rice 5kg,Staples,Patna,Retail,8,649,520,0
+2026-11-09,ORD-10191,Floor Cleaner 975ml,Home Care,Indore,Kirana Wholesale,5,220,141,0
+2026-11-09,ORD-10355,Soap Pack of 4,Personal Care,Patna,Online,10,156,94,0.05
+2026-11-09,ORD-10459,Masala Combo Pack,Staples,Patna,Online,11,299,198,0.15
+2026-11-10,ORD-10156,Roasted Makhana 200g,Snacks,Indore,Online,7,249,149,0.05
+2026-11-10,ORD-10321,Dishwash Gel 750ml,Home Care,Jaipur,Retail,6,199,128,0.05
+2026-11-11,ORD-10154,Mustard Oil 1L,Staples,Patna,Kirana Wholesale,7,185,152,0
+2026-11-11,ORD-10232,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,7,156,94,0.1
+2026-11-11,ORD-10259,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,4,120,78,0
+2026-11-11,ORD-10406,Toothpaste 150g,Personal Care,Indore,Kirana Wholesale,4,110,66,0
+2026-11-11,ORD-10408,Mustard Oil 1L,Staples,Lucknow,Kirana Wholesale,4,185,152,0.2
+2026-11-12,ORD-10040,Atta 10kg,Staples,Jaipur,Kirana Wholesale,10,449,368,0
+2026-11-12,ORD-10095,Basmati Rice 5kg,Staples,Indore,Kirana Wholesale,6,649,520,0.2
+2026-11-12,ORD-10278,Detergent 2kg,Home Care,Patna,Online,13,340,238,0
+2026-11-12,ORD-10461,Floor Cleaner 975ml,Home Care,Jaipur,Kirana Wholesale,9,220,141,0.2
+2026-11-13,ORD-10119,Atta 10kg,Staples,Lucknow,Kirana Wholesale,6,449,368,0.15
+2026-11-13,ORD-10228,Shampoo 340ml,Personal Care,Indore,Retail,5,285,171,0
+2026-11-13,ORD-10405,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,9,156,94,0
+2026-11-13,ORD-10451,Basmati Rice 5kg,Staples,Lucknow,Retail,5,649,520,0.05
+2026-11-13,ORD-10503,Basmati Rice 5kg,Staples,Lucknow,Kirana Wholesale,11,649,520,0
+2026-11-14,ORD-10201,Biscuits Family Pack,Snacks,Lucknow,Kirana Wholesale,1,120,78,0.05
+2026-11-14,ORD-10227,Soap Pack of 4,Personal Care,Jaipur,Retail,7,156,94,0.2
+2026-11-14,ORD-10316,Soap Pack of 4,Personal Care,Patna,Online,10,156,94,0.05
+2026-11-14,ORD-10393,Mustard Oil 1L,Staples,Lucknow,Kirana Wholesale,8,185,152,0.05
+2026-11-14,ORD-10409,Masala Combo Pack,Staples,Jaipur,Online,9,299,198,0
+2026-11-15,ORD-10006,Mustard Oil 1L,Staples,Lucknow,Retail,9,185,152,0
+2026-11-15,ORD-10127,Floor Cleaner 975ml,Home Care,Lucknow,Online,2,220,141,0.05
+2026-11-15,ORD-10511,Detergent 2kg,Home Care,Indore,Retail,10,340,238,0.15
+2026-11-15,ORD-10561,Detergent 2kg,Home Care,Indore,Kirana Wholesale,4,340,238,0
+2026-11-16,ORD-10115,Masala Combo Pack,Staples,Lucknow,Kirana Wholesale,7,299,198,0.15
+2026-11-16,ORD-10218,Atta 10kg,Staples,Jaipur,Online,10,449,368,0.1
+2026-11-16,ORD-10222,Mustard Oil 1L,Staples,Jaipur,Kirana Wholesale,9,185,152,0.15
+2026-11-16,ORD-10263,Dishwash Gel 750ml,Home Care,Indore,Kirana Wholesale,5,199,128,0.15
+2026-11-16,ORD-10273,Masala Combo Pack,Staples,Jaipur,Kirana Wholesale,7,299,198,0
+2026-11-16,ORD-10479,Atta 10kg,Staples,Lucknow,Online,2,449,368,0
+2026-11-16,ORD-10525,Biscuits Family Pack,Snacks,Indore,Retail,10,120,78,0
+2026-11-17,ORD-10068,Basmati Rice 5kg,Staples,Jaipur,Retail,9,649,520,0.1
+2026-11-17,ORD-10381,Detergent 2kg,Home Care,Patna,Online,6,340,238,0
+2026-11-18,ORD-10193,Toothpaste 150g,Personal Care,Indore,Kirana Wholesale,4,110,66,0
+2026-11-18,ORD-10551,Basmati Rice 5kg,Staples,Indore,Kirana Wholesale,5,649,520,0.1
+2026-11-19,ORD-10091,Toothpaste 150g,Personal Care,Indore,Retail,10,110,66,0.1
+2026-11-19,ORD-10390,Shampoo 340ml,Personal Care,Indore,Retail,9,285,171,0
+2026-11-21,ORD-10028,Atta 10kg,Staples,Jaipur,Kirana Wholesale,6,449,368,0.15
+2026-11-21,ORD-10067,Detergent 2kg,Home Care,Jaipur,Retail,5,340,238,0.05
+2026-11-21,ORD-10103,Basmati Rice 5kg,Staples,Indore,Retail,10,649,520,0
+2026-11-21,ORD-10364,Detergent 2kg,Home Care,Lucknow,Kirana Wholesale,9,340,238,0
+2026-11-22,ORD-10020,Biscuits Family Pack,Snacks,Lucknow,Retail,7,120,78,0.1
+2026-11-22,ORD-10384,Masala Combo Pack,Staples,Indore,Retail,8,299,198,0
+2026-11-23,ORD-10123,Atta 10kg,Staples,Patna,Retail,4,449,368,0.1
+2026-11-23,ORD-10204,Masala Combo Pack,Staples,Indore,Kirana Wholesale,6,299,198,0.1
+2026-11-23,ORD-10290,Atta 10kg,Staples,Jaipur,Kirana Wholesale,6,449,368,0.1
+2026-11-24,ORD-10272,Shampoo 340ml,Personal Care,Lucknow,Kirana Wholesale,1,285,171,0
+2026-11-24,ORD-10325,Mustard Oil 1L,Staples,Jaipur,Retail,3,185,152,0.2
+2026-11-24,ORD-10595,Detergent 2kg,Home Care,Indore,Retail,5,340,238,0.1
+2026-11-25,ORD-10314,Shampoo 340ml,Personal Care,Jaipur,Retail,12,285,171,0.1
+2026-11-25,ORD-10444,Masala Combo Pack,Staples,Patna,Kirana Wholesale,6,299,198,0
+2026-11-25,ORD-10535,Soap Pack of 4,Personal Care,Lucknow,Online,6,156,94,0
+2026-11-26,ORD-10130,Biscuits Family Pack,Snacks,Patna,Retail,8,120,78,0.1
+2026-11-26,ORD-10348,Floor Cleaner 975ml,Home Care,Indore,Online,7,220,141,0.05
+2026-11-27,ORD-10019,Detergent 2kg,Home Care,Indore,Kirana Wholesale,4,340,238,0.05
+2026-11-27,ORD-10059,Basmati Rice 5kg,Staples,Jaipur,Online,6,649,520,0
+2026-11-27,ORD-10129,Mustard Oil 1L,Staples,Lucknow,Kirana Wholesale,13,185,152,0
+2026-11-27,ORD-10135,Detergent 2kg,Home Care,Lucknow,Online,9,340,238,0.2
+2026-11-27,ORD-10287,Detergent 2kg,Home Care,Patna,Retail,3,340,238,0.05
+2026-11-27,ORD-10485,Detergent 2kg,Home Care,Patna,Online,6,340,238,0.15
+2026-11-28,ORD-10057,Toothpaste 150g,Personal Care,Lucknow,Online,6,110,66,0.1
+2026-11-28,ORD-10213,Mustard Oil 1L,Staples,Patna,Online,6,185,152,0.1
+2026-11-28,ORD-10366,Soap Pack of 4,Personal Care,Jaipur,Retail,6,156,94,0
+2026-11-29,ORD-10209,Detergent 2kg,Home Care,Patna,Kirana Wholesale,9,340,238,0.15
+2026-11-29,ORD-10217,Masala Combo Pack,Staples,Patna,Retail,11,299,198,0
+2026-11-29,ORD-10333,Detergent 2kg,Home Care,Patna,Online,5,340,238,0.1
+2026-11-29,ORD-10576,Basmati Rice 5kg,Staples,Indore,Kirana Wholesale,6,649,520,0.1
+2026-11-30,ORD-10017,Biscuits Family Pack,Snacks,Patna,Online,6,120,78,0.05
+2026-11-30,ORD-10056,Atta 10kg,Staples,Indore,Retail,9,449,368,0.1
+2026-11-30,ORD-10114,Basmati Rice 5kg,Staples,Patna,Retail,10,649,520,0
+2026-11-30,ORD-10544,Soap Pack of 4,Personal Care,Jaipur,Kirana Wholesale,7,156,94,0
+2026-12-01,ORD-10219,Basmati Rice 5kg,Staples,Jaipur,Online,4,649,520,0.05
+2026-12-01,ORD-10275,Floor Cleaner 975ml,Home Care,Lucknow,Retail,4,220,141,0.2
+2026-12-01,ORD-10304,Basmati Rice 5kg,Staples,Indore,Online,8,649,520,0.1
+2026-12-02,ORD-10124,Soap Pack of 4,Personal Care,Jaipur,Online,1,156,94,0.15
+2026-12-02,ORD-10289,Biscuits Family Pack,Snacks,Patna,Retail,11,120,78,0
+2026-12-02,ORD-10395,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,6,120,78,0
+2026-12-03,ORD-10051,Atta 10kg,Staples,Indore,Online,6,449,368,0.05
+2026-12-03,ORD-10080,Biscuits Family Pack,Snacks,Jaipur,Kirana Wholesale,6,120,78,0
+2026-12-03,ORD-10181,Toothpaste 150g,Personal Care,Jaipur,Retail,3,110,66,0
+2026-12-03,ORD-10361,Toothpaste 150g,Personal Care,Patna,Online,9,110,66,0.05
+2026-12-03,ORD-10470,Mustard Oil 1L,Staples,Indore,Kirana Wholesale,2,185,152,0.05
+2026-12-04,ORD-10061,Floor Cleaner 975ml,Home Care,Patna,Retail,7,220,141,0.1
+2026-12-04,ORD-10182,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,1,649,520,0.05
+2026-12-04,ORD-10300,Atta 10kg,Staples,Lucknow,Online,4,449,368,0
+2026-12-04,ORD-10318,Detergent 2kg,Home Care,Lucknow,Retail,7,340,238,0
+2026-12-04,ORD-10398,Basmati Rice 5kg,Staples,Jaipur,Kirana Wholesale,6,649,520,0.1
+2026-12-04,ORD-10538,Toothpaste 150g,Personal Care,Indore,Kirana Wholesale,5,110,66,0.05
+2026-12-05,ORD-10081,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,3,120,78,0.2
+2026-12-05,ORD-10126,Masala Combo Pack,Staples,Indore,Online,6,299,198,0.1
+2026-12-05,ORD-10582,Biscuits Family Pack,Snacks,Lucknow,Kirana Wholesale,11,120,78,0.1
+2026-12-06,ORD-10172,Roasted Makhana 200g,Snacks,Lucknow,Kirana Wholesale,6,249,149,0.2
+2026-12-06,ORD-10379,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,5,156,94,0
+2026-12-06,ORD-10418,Dishwash Gel 750ml,Home Care,Indore,Kirana Wholesale,3,199,128,0.05
+2026-12-06,ORD-10420,Soap Pack of 4,Personal Care,Jaipur,Online,4,156,94,0.1
+2026-12-06,ORD-10537,Soap Pack of 4,Personal Care,Lucknow,Kirana Wholesale,5,156,94,0
+2026-12-07,ORD-10344,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,5,156,94,0.2
+2026-12-07,ORD-10349,Dishwash Gel 750ml,Home Care,Jaipur,Online,6,199,128,0.1
+2026-12-07,ORD-10539,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,4,156,94,0.1
+2026-12-08,ORD-10258,Dishwash Gel 750ml,Home Care,Indore,Retail,3,199,128,0
+2026-12-09,ORD-10009,Detergent 2kg,Home Care,Indore,Online,10,340,238,0.05
+2026-12-09,ORD-10055,Dishwash Gel 750ml,Home Care,Jaipur,Kirana Wholesale,9,199,128,0.1
+2026-12-09,ORD-10186,Biscuits Family Pack,Snacks,Jaipur,Online,3,120,78,0.05
+2026-12-09,ORD-10292,Atta 10kg,Staples,Jaipur,Online,8,449,368,0.15
+2026-12-09,ORD-10332,Mustard Oil 1L,Staples,Patna,Retail,8,185,152,0
+2026-12-09,ORD-10467,Mustard Oil 1L,Staples,Patna,Retail,8,185,152,0.15
+2026-12-10,ORD-10452,Atta 10kg,Staples,Indore,Online,7,449,368,0.2
+2026-12-11,ORD-10004,Detergent 2kg,Home Care,Lucknow,Online,11,340,238,0.2
+2026-12-11,ORD-10054,Toothpaste 150g,Personal Care,Jaipur,Retail,4,110,66,0
+2026-12-11,ORD-10167,Roasted Makhana 200g,Snacks,Jaipur,Retail,3,249,149,0.05
+2026-12-12,ORD-10034,Mustard Oil 1L,Staples,Jaipur,Online,9,185,152,0
+2026-12-12,ORD-10085,Mustard Oil 1L,Staples,Jaipur,Retail,1,185,152,0
+2026-12-12,ORD-10145,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,7,156,94,0
+2026-12-12,ORD-10164,Basmati Rice 5kg,Staples,Indore,Online,4,649,520,0.1
+2026-12-12,ORD-10338,Biscuits Family Pack,Snacks,Patna,Kirana Wholesale,10,120,78,0.1
+2026-12-12,ORD-10377,Soap Pack of 4,Personal Care,Jaipur,Kirana Wholesale,4,156,94,0.1
+2026-12-12,ORD-10578,Atta 10kg,Staples,Patna,Online,9,449,368,0.1
+2026-12-13,ORD-10065,Dishwash Gel 750ml,Home Care,Lucknow,Kirana Wholesale,6,199,128,0.1
+2026-12-13,ORD-10097,Dishwash Gel 750ml,Home Care,Jaipur,Retail,11,199,128,0.2
+2026-12-13,ORD-10237,Dishwash Gel 750ml,Home Care,Lucknow,Online,4,199,128,0.05
+2026-12-13,ORD-10430,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,1,649,520,0
+2026-12-13,ORD-10553,Masala Combo Pack,Staples,Lucknow,Retail,6,299,198,0
+2026-12-14,ORD-10031,Atta 10kg,Staples,Indore,Online,10,449,368,0
+2026-12-14,ORD-10249,Dishwash Gel 750ml,Home Care,Indore,Retail,8,199,128,0.2
+2026-12-14,ORD-10330,Biscuits Family Pack,Snacks,Indore,Retail,3,120,78,0.2
+2026-12-14,ORD-10385,Soap Pack of 4,Personal Care,Indore,Kirana Wholesale,10,156,94,0
+2026-12-14,ORD-10438,Biscuits Family Pack,Snacks,Lucknow,Kirana Wholesale,1,120,78,0.1
+2026-12-15,ORD-10109,Dishwash Gel 750ml,Home Care,Patna,Online,4,199,128,0.05
+2026-12-15,ORD-10128,Soap Pack of 4,Personal Care,Indore,Retail,5,156,94,0
+2026-12-15,ORD-10439,Soap Pack of 4,Personal Care,Lucknow,Kirana Wholesale,9,156,94,0.1
+2026-12-15,ORD-10478,Atta 10kg,Staples,Lucknow,Retail,7,449,368,0.2
+2026-12-16,ORD-10077,Floor Cleaner 975ml,Home Care,Lucknow,Online,4,220,141,0
+2026-12-16,ORD-10268,Mustard Oil 1L,Staples,Patna,Kirana Wholesale,6,185,152,0.2
+2026-12-16,ORD-10274,Floor Cleaner 975ml,Home Care,Patna,Online,6,220,141,0.2
+2026-12-16,ORD-10281,Atta 10kg,Staples,Lucknow,Retail,4,449,368,0.15
+2026-12-16,ORD-10473,Basmati Rice 5kg,Staples,Jaipur,Retail,10,649,520,0.05
+2026-12-17,ORD-10070,Mustard Oil 1L,Staples,Indore,Kirana Wholesale,10,185,152,0.05
+2026-12-17,ORD-10339,Toothpaste 150g,Personal Care,Jaipur,Kirana Wholesale,1,110,66,0.05
+2026-12-18,ORD-10207,Mustard Oil 1L,Staples,Indore,Retail,5,185,152,0.15
+2026-12-18,ORD-10264,Biscuits Family Pack,Snacks,Indore,Kirana Wholesale,4,120,78,0
+2026-12-18,ORD-10295,Shampoo 340ml,Personal Care,Patna,Online,6,285,171,0.05
+2026-12-18,ORD-10312,Floor Cleaner 975ml,Home Care,Indore,Retail,9,220,141,0
+2026-12-19,ORD-10076,Basmati Rice 5kg,Staples,Indore,Kirana Wholesale,9,649,520,0
+2026-12-19,ORD-10342,Atta 10kg,Staples,Indore,Kirana Wholesale,2,449,368,0.2
+2026-12-19,ORD-10422,Basmati Rice 5kg,Staples,Lucknow,Online,11,649,520,0.1
+2026-12-19,ORD-10502,Dishwash Gel 750ml,Home Care,Lucknow,Kirana Wholesale,5,199,128,0.1
+2026-12-20,ORD-10052,Mustard Oil 1L,Staples,Patna,Kirana Wholesale,10,185,152,0.1
+2026-12-20,ORD-10163,Biscuits Family Pack,Snacks,Lucknow,Online,3,120,78,0
+2026-12-20,ORD-10205,Floor Cleaner 975ml,Home Care,Indore,Online,6,220,141,0.05
+2026-12-20,ORD-10368,Floor Cleaner 975ml,Home Care,Patna,Kirana Wholesale,6,220,141,0.1
+2026-12-20,ORD-10453,Atta 10kg,Staples,Indore,Online,2,449,368,0
+2026-12-20,ORD-10519,Shampoo 340ml,Personal Care,Patna,Retail,8,285,171,0.2
+2026-12-20,ORD-10521,Dishwash Gel 750ml,Home Care,Lucknow,Kirana Wholesale,1,199,128,0.05
+2026-12-20,ORD-10568,Detergent 2kg,Home Care,Jaipur,Retail,9,340,238,0.05
+2026-12-22,ORD-10002,Mustard Oil 1L,Staples,Lucknow,Retail,2,185,152,0.2
+2026-12-22,ORD-10253,Mustard Oil 1L,Staples,Lucknow,Kirana Wholesale,7,185,152,0.15
+2026-12-22,ORD-10432,Dishwash Gel 750ml,Home Care,Indore,Kirana Wholesale,6,199,128,0.05
+2026-12-22,ORD-10527,Floor Cleaner 975ml,Home Care,Indore,Online,4,220,141,0.15
+2026-12-23,ORD-10168,Roasted Makhana 200g,Snacks,Indore,Online,3,249,149,0.05
+2026-12-23,ORD-10512,Floor Cleaner 975ml,Home Care,Patna,Online,6,220,141,0
+2026-12-24,ORD-10047,Mustard Oil 1L,Staples,Patna,Kirana Wholesale,7,185,152,0.15
+2026-12-24,ORD-10120,Atta 10kg,Staples,Patna,Retail,5,449,368,0.1
+2026-12-24,ORD-10248,Detergent 2kg,Home Care,Lucknow,Online,6,340,238,0
+2026-12-24,ORD-10391,Basmati Rice 5kg,Staples,Patna,Kirana Wholesale,1,649,520,0.15
+2026-12-24,ORD-10540,Atta 10kg,Staples,Indore,Kirana Wholesale,7,449,368,0.2
+2026-12-25,ORD-10378,Shampoo 340ml,Personal Care,Jaipur,Retail,5,285,171,0
+2026-12-26,ORD-10035,Masala Combo Pack,Staples,Patna,Retail,7,299,198,0.05
+2026-12-26,ORD-10062,Basmati Rice 5kg,Staples,Indore,Retail,9,649,520,0
+2026-12-26,ORD-10508,Floor Cleaner 975ml,Home Care,Jaipur,Kirana Wholesale,4,220,141,0.1
+2026-12-27,ORD-10307,Masala Combo Pack,Staples,Jaipur,Online,5,299,198,0.1
+2026-12-27,ORD-10347,Atta 10kg,Staples,Lucknow,Retail,1,449,368,0
+2026-12-27,ORD-10450,Soap Pack of 4,Personal Care,Jaipur,Retail,1,156,94,0
+2026-12-27,ORD-10463,Atta 10kg,Staples,Patna,Online,10,449,368,0.15
+2026-12-28,ORD-10187,Mustard Oil 1L,Staples,Jaipur,Retail,10,185,152,0.1
+2026-12-28,ORD-10301,Basmati Rice 5kg,Staples,Lucknow,Retail,6,649,520,0.15
+2026-12-28,ORD-10407,Soap Pack of 4,Personal Care,Patna,Online,4,156,94,0.15
+2026-12-28,ORD-10506,Dishwash Gel 750ml,Home Care,Indore,Online,3,199,128,0.05
+2026-12-29,ORD-10082,Basmati Rice 5kg,Staples,Jaipur,Retail,7,649,520,0
+2026-12-29,ORD-10137,Dishwash Gel 750ml,Home Care,Patna,Online,13,199,128,0
+2026-12-29,ORD-10138,Shampoo 340ml,Personal Care,Indore,Retail,6,285,171,0.15
+2026-12-29,ORD-10505,Detergent 2kg,Home Care,Indore,Retail,8,340,238,0
+2026-12-29,ORD-10510,Masala Combo Pack,Staples,Lucknow,Retail,8,299,198,0
+2026-12-30,ORD-10147,Masala Combo Pack,Staples,Indore,Retail,1,299,198,0
+2026-12-30,ORD-10488,Soap Pack of 4,Personal Care,Patna,Kirana Wholesale,4,156,94,0
+2026-12-31,ORD-10098,Toothpaste 150g,Personal Care,Indore,Online,2,110,66,0
+2026-12-31,ORD-10328,Atta 10kg,Staples,Lucknow,Retail,5,449,368,0
+2026-12-31,ORD-10573,Masala Combo Pack,Staples,Jaipur,Online,8,299,198,0.15
