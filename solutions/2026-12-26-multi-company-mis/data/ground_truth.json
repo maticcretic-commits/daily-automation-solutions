@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-26",
+  "receivables": {
+    "count": 180,
+    "total": 24620418.38,
+    "paid": 13175511.28,
+    "outstanding": 11444907.1,
+    "overdue": 7589060.37,
+    "gst": 3517849.86,
+    "tds": 0.0
+  },
+  "payables": {
+    "count": 140,
+    "total": 18132652.84,
+    "paid": 9450115.69,
+    "outstanding": 8682537.15,
+    "overdue": 5818536.63,
+    "gst": 2691025.83,
+    "tds": 422779.17
+  },
+  "net_position": 2762369.95,
+  "companies": [
+    "Aarav Traders Pvt Ltd",
+    "Meera Logistics LLP",
+    "Kavya Foods Pvt Ltd"
+  ]
+}
