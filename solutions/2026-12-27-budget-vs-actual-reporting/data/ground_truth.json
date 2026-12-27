@@ -1,0 +1,27 @@
+{
+  "rows": 120,
+  "revenue_actual": 25912184,
+  "revenue_budget": 25784688,
+  "revenue_var_pct": 0.0049446400127082235,
+  "cogs_actual": 12959382,
+  "gross_margin_pct": 0.4998730327015276,
+  "opex_actual": 9056040,
+  "ebitda_actual": 3896762,
+  "ebitda_budget": 3795842,
+  "ebitda_margin_pct": 0.15038338721274902,
+  "best_month": "2026-12",
+  "monthly_revenue_actual": [
+    2078060,
+    1942610,
+    1920686,
+    2173308,
+    1965359,
+    2131217,
+    2077328,
+    2211570,
+    2082063,
+    2344040,
+    2438748,
+    2547195
+  ]
+}
