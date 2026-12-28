@@ -1,0 +1,81 @@
+loan_id,borrower,branch,product,outstanding,emi,due_date,paid,last_payment
+LN0001,Rekha Mishra,Gaya,Home Improvement,460000,23070,2027-01-07,Y,2027-01-04
+LN0002,Neha Gupta,Muzaffarpur,Education,465000,33140,2026-12-14,Y,2026-12-13
+LN0003,Vikash Rao,Bhagalpur,Two Wheeler,261000,9620,2027-01-11,Y,2027-01-09
+LN0004,Sunita Verma,Darbhanga,Agri Allied,171000,12430,2026-12-14,Y,2026-12-13
+LN0005,Ramesh Singh,Patna,Micro Enterprise,66000,3470,2027-01-17,N,2026-12-11
+LN0006,Vikash Rao,Gaya,Home Improvement,78000,4650,2027-01-04,Y,2027-01-04
+LN0007,Pooja Sharma,Muzaffarpur,Education,218000,10010,2026-11-23,Y,2026-11-20
+LN0008,Manoj Sharma,Bhagalpur,Two Wheeler,200000,13050,2027-01-17,N,2026-12-04
+LN0009,Anil Singh,Darbhanga,Agri Allied,517000,32820,2026-12-25,N,2026-11-09
+LN0010,Kavita Singh,Patna,Micro Enterprise,637000,42390,2026-12-31,Y,2026-12-28
+LN0011,Neha Singh,Gaya,Home Improvement,890000,45710,2027-01-04,N,2026-11-22
+LN0012,Vikash Kumar,Muzaffarpur,Education,371000,18550,2026-11-16,Y,2026-11-13
+LN0013,Manoj Yadav,Bhagalpur,Two Wheeler,469000,22860,2026-12-22,Y,2026-12-21
+LN0014,Sunita Gupta,Darbhanga,Agri Allied,589000,39060,2026-12-29,N,2026-10-24
+LN0015,Anil Gupta,Patna,Micro Enterprise,767000,52130,2026-12-31,Y,2026-12-28
+LN0016,Shanti Yadav,Gaya,Home Improvement,791000,54820,2027-01-17,Y,2027-01-14
+LN0017,Rekha Singh,Muzaffarpur,Education,299000,21780,2026-11-16,N,2026-09-09
+LN0018,Anil Singh,Bhagalpur,Two Wheeler,434000,32540,2026-12-28,N,2026-10-25
+LN0019,Anil Sharma,Darbhanga,Agri Allied,593000,35930,2026-12-30,Y,2026-12-29
+LN0020,Pooja Yadav,Patna,Micro Enterprise,336000,15420,2026-12-27,Y,2026-12-27
+LN0021,Rajesh Mishra,Gaya,Home Improvement,82000,3130,2026-12-29,Y,2026-12-28
+LN0022,Pooja Sharma,Muzaffarpur,Education,146000,9710,2027-01-02,N,2026-10-23
+LN0023,Ramesh Yadav,Bhagalpur,Two Wheeler,754000,41760,2026-11-23,Y,2026-11-23
+LN0024,Priya Sharma,Darbhanga,Agri Allied,860000,45700,2026-12-19,Y,2026-12-16
+LN0025,Manoj Gupta,Patna,Micro Enterprise,213000,8260,2027-01-04,N,2026-11-20
+LN0026,Kavita Kumar,Gaya,Home Improvement,167000,10400,2026-11-23,Y,2026-11-23
+LN0027,Arvind Gupta,Muzaffarpur,Education,838000,39700,2026-12-22,N,2026-11-18
+LN0028,Sanjay Rao,Bhagalpur,Two Wheeler,168000,6100,2026-12-22,Y,2026-12-19
+LN0029,Vikash Singh,Darbhanga,Agri Allied,432000,19830,2026-12-28,N,2026-11-29
+LN0030,Shanti Yadav,Patna,Micro Enterprise,273000,13840,2026-11-23,N,2026-09-21
+LN0031,Shanti Verma,Gaya,Home Improvement,867000,53320,2027-01-04,N,2026-11-02
+LN0032,Anil Mishra,Muzaffarpur,Education,229000,17170,2026-12-07,Y,2026-12-06
+LN0033,Arvind Rao,Bhagalpur,Two Wheeler,598000,38700,2027-01-11,N,2026-11-30
+LN0034,Shanti Yadav,Darbhanga,Agri Allied,159000,9930,2027-01-17,N,2026-11-25
+LN0035,Sunita Das,Patna,Micro Enterprise,194000,12680,2027-01-02,N,2026-11-08
+LN0036,Manoj Verma,Gaya,Home Improvement,388000,19130,2027-01-17,N,2026-12-16
+LN0037,Rajesh Singh,Muzaffarpur,Education,44000,2280,2026-12-22,Y,2026-12-21
+LN0038,Kavita Kumar,Bhagalpur,Two Wheeler,573000,24490,2027-01-04,Y,2027-01-02
+LN0039,Sunita Devi,Darbhanga,Agri Allied,476000,23270,2026-11-23,N,2026-10-22
+LN0040,Ramesh Gupta,Patna,Micro Enterprise,443000,24780,2027-01-11,N,2026-11-05
+LN0041,Shanti Kumar,Gaya,Home Improvement,606000,41870,2026-12-27,Y,2026-12-24
+LN0042,Priya Das,Muzaffarpur,Education,866000,42440,2027-01-02,Y,2027-01-02
+LN0043,Priya Gupta,Bhagalpur,Two Wheeler,411000,29620,2026-12-31,N,2026-10-26
+LN0044,Manoj Gupta,Darbhanga,Agri Allied,207000,12120,2026-12-25,Y,2026-12-24
+LN0045,Neha Devi,Patna,Micro Enterprise,783000,50130,2026-12-14,Y,2026-12-12
+LN0046,Sunita Das,Gaya,Home Improvement,635000,25020,2027-01-02,Y,2027-01-01
+LN0047,Shanti Das,Muzaffarpur,Education,858000,48280,2026-12-25,Y,2026-12-24
+LN0048,Manoj Verma,Bhagalpur,Two Wheeler,524000,25430,2027-01-07,N,2026-11-28
+LN0049,Kavita Gupta,Darbhanga,Agri Allied,348000,15030,2027-01-04,N,2026-11-01
+LN0050,Arvind Singh,Patna,Micro Enterprise,341000,22490,2027-01-17,N,2026-11-07
+LN0051,Ramesh Singh,Gaya,Home Improvement,419000,29070,2027-01-04,Y,2027-01-03
+LN0052,Vikash Sharma,Muzaffarpur,Education,529000,21430,2026-12-25,N,2026-11-14
+LN0053,Vikash Devi,Bhagalpur,Two Wheeler,443000,23000,2026-12-27,N,2026-10-30
+LN0054,Pooja Sharma,Darbhanga,Agri Allied,468000,29380,2026-12-29,Y,2026-12-28
+LN0055,Anil Singh,Patna,Micro Enterprise,592000,37620,2027-01-11,N,2026-11-10
+LN0056,Kavita Sharma,Gaya,Home Improvement,437000,16370,2026-12-31,Y,2026-12-31
+LN0057,Ramesh Singh,Muzaffarpur,Education,730000,31020,2026-12-29,N,2026-11-30
+LN0058,Vikash Rao,Bhagalpur,Two Wheeler,260000,14510,2027-01-11,N,2026-11-11
+LN0059,Sunita Kumar,Darbhanga,Agri Allied,289000,17230,2026-12-31,N,2026-11-13
+LN0060,Neha Singh,Patna,Micro Enterprise,895000,48780,2026-12-22,N,2026-10-13
+LN0061,Pooja Devi,Gaya,Home Improvement,814000,34910,2026-11-30,N,2026-10-29
+LN0062,Arvind Devi,Muzaffarpur,Education,648000,27560,2027-01-17,N,2026-12-06
+LN0063,Asha Kumar,Bhagalpur,Two Wheeler,415000,24470,2027-01-04,N,2026-11-16
+LN0064,Rekha Kumar,Darbhanga,Agri Allied,700000,28270,2026-12-28,Y,2026-12-25
+LN0065,Vikash Verma,Patna,Micro Enterprise,311000,23260,2026-12-25,Y,2026-12-22
+LN0066,Vikash Devi,Gaya,Home Improvement,794000,49660,2026-12-31,Y,2026-12-29
+LN0067,Vikash Das,Muzaffarpur,Education,866000,43560,2026-12-31,N,2026-11-02
+LN0068,Anil Devi,Bhagalpur,Two Wheeler,120000,6280,2027-01-04,N,2026-11-17
+LN0069,Anil Sharma,Darbhanga,Agri Allied,265000,12290,2027-01-04,N,2026-11-20
+LN0070,Sanjay Rao,Patna,Micro Enterprise,765000,30590,2026-12-14,N,2026-11-04
+LN0071,Anil Kumar,Gaya,Home Improvement,404000,29470,2026-12-25,N,2026-10-14
+LN0072,Manoj Verma,Muzaffarpur,Education,758000,30170,2026-12-27,N,2026-11-21
+LN0073,Arvind Devi,Bhagalpur,Two Wheeler,771000,44400,2026-12-25,Y,2026-12-22
+LN0074,Asha Gupta,Darbhanga,Agri Allied,830000,53250,2026-12-19,Y,2026-12-17
+LN0075,Shanti Verma,Patna,Micro Enterprise,829000,50580,2026-12-28,Y,2026-12-27
+LN0076,Rajesh Das,Gaya,Home Improvement,461000,27400,2027-01-11,Y,2027-01-09
+LN0077,Rajesh Das,Muzaffarpur,Education,871000,44860,2026-12-29,Y,2026-12-29
+LN0078,Asha Gupta,Bhagalpur,Two Wheeler,88000,3610,2026-12-29,N,2026-10-16
+LN0079,Arvind Yadav,Darbhanga,Agri Allied,446000,30760,2026-12-30,Y,2026-12-30
+LN0080,Asha Rao,Patna,Micro Enterprise,117000,5380,2027-01-11,N,2026-11-10
