@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-28",
+  "loans": 80,
+  "outstanding": 38430000,
+  "emi_total": 2129200,
+  "emi_collected": 1133170,
+  "overdue_count": 12,
+  "overdue_emi": 349760,
+  "due_next_7_count": 17,
+  "due_next_7_emi": 404220,
+  "buckets": {
+    "Current": 68,
+    "1-30 DPD": 9,
+    "31-60 DPD": 3,
+    "60+ DPD": 0
+  },
+  "branch_overdue_emi": {
+    "Patna": 93210,
+    "Gaya": 64380,
+    "Muzaffarpur": 113080,
+    "Bhagalpur": 23000,
+    "Darbhanga": 56090
+  },
+  "demand_raised": 1535300,
+  "collection_efficiency": 0.738077,
+  "par_emi_share": 0.164268
+}
