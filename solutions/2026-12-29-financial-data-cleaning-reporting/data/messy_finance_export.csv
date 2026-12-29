@@ -1,0 +1,274 @@
+txn_id,date,category,branch,amount,type
+TXN0150,02/10/2026,ADMIN,Bhagalpur,"₹3,261",expense
+TXN0170,02 Nov 2026,Fee Income,Bhagalpur,"16,405.28",Income
+TXN0168,10 Nov 2026,Processing Fees,Darbhanga,"Rs. 14,171.00",income
+TXN0081,26 Sep 2026,loan interest,Patna,147993.11,Income
+TXN0202,01 Dec 2026,Interest Inc.,Patna,"97,752.82",income
+TXN0096,2026-09-28,RENT,Darbhanga,10295.43,Expense
+TXN0003,23 Jul 2026,Loan Interest Income,Bhagalpur,"₹97,930",income
+TXN0059,10-08-2026,RENT,Patna,"15,099.76",Expense
+TXN0070,26 Aug 2026,Office Exp,Patna,"₹5,500",expense
+TXN0191,07 Nov 2026,collections,Gaya,"Rs. 4,074.21",expense
+TXN0031,11 Jul 2026,admin,Muzaffarpur,"Rs. 3,581.34",Expense
+TXN0209,15 Dec 2026,fees,Muzaffarpur,"Rs. 16,051.97",income
+TXN0242,09 Dec 2026,provision,Patna,7232.82,expense
+TXN0166,19/11/2026,FEE INCOME,Bhagalpur,"12,832.19",income
+TXN0006,19 Jul 2026,FEE INCOME,Bhagalpur,24073.72,income
+TXN0147,16/10/2026,COLLECTION EXP,Bhagalpur,"5,257.42",expense
+TXN0179,13 Nov 2026,Staff,Patna,"Rs. 65,183.95",expense
+TXN0192,16/11/2026,COLLECTION EXP,Patna,"10,065.89",Expense
+TXN0024,05/07/2026,Collections Cost,Bhagalpur,"10,103.74",expense
+TXN0183,2026-11-11,rent,Darbhanga,"₹11,559",Expense
+TXN0051,24/08/2026,other inc,Bhagalpur,"₹2,734",income
+TXN0204,19/12/2026,loan interest,Gaya,"₹148,777",Income
+TXN0062,25/08/2026,it,Patna,"8,439.36",expense
+TXN0142,06-10-2026,IT & SOFTWARE,Gaya,11563.83,Expense
+TXN0203,2026-12-04,Interest Inc.,Gaya,"Rs. 92,028.64",income
+TXN0212,09 Dec 2026,OTHER INCOME,Bhagalpur,4416.47,Income
+TXN0195,2026-11-22,ADMIN,Bhagalpur,4679.91,Expense
+TXN0188,19-11-2026,Software,Bhagalpur,"₹7,343",Expense
+TXN0108,01/09/2026,collections,Gaya,"6,869.30",expense
+TXN0241,06/12/2026,Provision for NPAs,Bhagalpur,15792.24,expense
+TXN0161-R,14-11-2026,loan interest,Bhagalpur,"-115,252.96",Income
+TXN0072-R,2026-08-10,NPA PROVISION,Muzaffarpur,-7376.96,Expense
+TXN0172,2026-11-10,other inc,Darbhanga,"3,403.45",Income
+TXN0161,14-11-2026,loan interest,Bhagalpur,"115,252.96",Income
+TXN0125,02/10/2026,Other Income,Muzaffarpur,"4,617.14",income
+TXN0106,21-09-2026,collections,Muzaffarpur,"₹9,228",expense
+TXN0186,2026-11-11,Software,Bhagalpur,8283.76,Expense
+TXN0180,04/11/2026,Staff,Muzaffarpur,"₹48,587",Expense
+TXN0035,06/07/2026,NPA PROVISION,Patna,13914.69,expense
+TXN0095,15/09/2026,Rent,Gaya,18520.85,Expense
+TXN0102,13 Sep 2026,IT & Software,Gaya,10022.77,Expense
+TXN0238-R,2026-12-03,admin,Darbhanga,"-5,532.56",expense
+TXN0182,2026-11-09,Rent,Bhagalpur,"₹16,775",expense
+TXN0072,2026-08-10,NPA PROVISION,Muzaffarpur,7376.96,Expense
+TXN0193,11 Nov 2026,collections,Darbhanga,"Rs. 6,599.20",expense
+TXN0151,24/10/2026,Office Exp,Muzaffarpur,"4,908.95",Expense
+TXN9003,31-02-2026,misc,Patna,,Expense
+TXN0110,11 Sep 2026,ADMIN,Gaya,"₹5,391",expense
+TXN0236,21/12/2026,Admin & Office,Darbhanga,"₹3,912",expense
+TXN0014,07/07/2026,Staff Cost,Bhagalpur,59220.12,expense
+TXN0094,2026-09-27,Staff,Bhagalpur,68278.39,Expense
+TXN0027,2026-07-27,collections,Muzaffarpur,9768.42,expense
+TXN0075,14-08-2026,NPA PROVISION,Darbhanga,"Rs. 16,128.06",expense
+TXN0111,26/09/2026,admin,Darbhanga,"5,211.49",Expense
+TXN0100,10/09/2026,IT & SOFTWARE,Muzaffarpur,"₹7,471",Expense
+TXN0098,09 Sep 2026,Rent,Gaya,"11,391.48",Expense
+TXN0002,01 Jul 2026,loan interest,Patna,"₹153,220",Income
+TXN0240,2026-12-05,Office Exp,Bhagalpur,"₹5,936",Expense
+TXN0022,08-07-2026,IT & Software,Patna,"8,148.55",Expense
+TXN0087,19-09-2026,other inc,Muzaffarpur,"Rs. 4,710.22",income
+TXN0052,08/08/2026,Staff Cost,Gaya,"52,641.74",expense
+TXN0220,14 Dec 2026,Staff Cost,Gaya,"₹66,728",Expense
+TXN0200,16-11-2026,NPA PROVISION,Muzaffarpur,"₹9,164",Expense
+TXN0012,07-07-2026,salary,Bhagalpur,"45,536.11",Expense
+TXN0029,16 Jul 2026,ADMIN,Patna,"3,627.97",Expense
+TXN0033,13-07-2026,provision,Patna,"13,931.85",expense
+TXN0197,2026-11-25,Admin & Office,Gaya,"Rs. 5,360.13",expense
+TXN0155,12/10/2026,provision,Muzaffarpur,"12,406.10",expense
+TXN0084,12 Sep 2026,fees,Darbhanga,16674.24,Income
+TXN0048,18-08-2026,FEE INCOME,Gaya,"18,372.15",Income
+TXN0011,17/07/2026,Staff Cost,Gaya,"36,873.64",expense
+TXN0085,2026-09-22,Fee Income,Patna,"Rs. 14,148.77",income
+TXN0210,27/12/2026,Other Income,Patna,"5,932.41",Income
+TXN0067,20-08-2026,Collections Cost,Darbhanga,4161.18,expense
+TXN0156,2026-10-04,Provision for NPAs,Bhagalpur,11122.39,Expense
+TXN0138,2026-10-14,Rent,Patna,14318.64,expense
+TXN0089,27-09-2026,OTHER INCOME,Darbhanga,3622.62,Income
+TXN0066,10-08-2026,Collections Cost,Darbhanga,"Rs. 7,486.32",expense
+TXN0186,2026-11-11,Software,Bhagalpur,8283.76,Expense
+TXN0122,2026-10-24,fees,Darbhanga,"Rs. 21,886.92",income
+TXN0216,13/12/2026,STAFF COST,Gaya,"60,040.98",expense
+TXN0097,2026-09-10,Rent,Muzaffarpur,"16,078.73",expense
+TXN0007,2026-07-04,FEE INCOME,Darbhanga,"₹13,620",Income
+TXN0119,14/10/2026,FEE INCOME,Gaya,23800.46,income
+TXN0221,2026-12-24,Staff,Darbhanga,"₹71,547",expense
+TXN0036,17 Jul 2026,Provision for NPAs,Bhagalpur,"₹10,767",expense
+TXN0206,15-12-2026,Fee Income,Patna,20210.55,Income
+TXN0025,08-07-2026,collections,Patna,"6,829.73",Expense
+TXN0141,21/10/2026,it,Muzaffarpur,5396.01,Expense
+TXN0086,21 Sep 2026,OTHER INCOME,Gaya,"Rs. 5,256.12",income
+TXN0223,09 Dec 2026,rent,Bhagalpur,19475.05,Expense
+TXN0092,17 Sep 2026,Staff Cost,Gaya,"Rs. 36,495.78",expense
+TXN0180,04/11/2026,Staff,Muzaffarpur,"₹48,587",Expense
+TXN0079,25/09/2026,LOAN INTEREST INCOME,Darbhanga,108390.46,income
+TXN0148,26/10/2026,Office Exp,Gaya,"6,690.37",Expense
+TXN0004,21-07-2026,Loan Interest Income,Bhagalpur,116716.36,Income
+TXN0178,23/11/2026,salary,Darbhanga,37750.05,expense
+TXN0032,2026-07-05,ADMIN,Gaya,"Rs. 5,687.31",Expense
+TXN0105,21-09-2026,COLLECTION EXP,Patna,6291.19,expense
+TXN0038,03-07-2026,NPA PROVISION,Gaya,"₹9,777",Expense
+TXN0198,18 Nov 2026,NPA PROVISION,Bhagalpur,"₹9,972",expense
+TXN0152,17-10-2026,admin,Bhagalpur,"6,503.48",expense
+TXN0126,12 Oct 2026,OTHER INCOME,Patna,5153.43,Income
+TXN0173,04-11-2026,Other Income,Gaya,"Rs. 3,644.23",Income
+TXN9001,31-02-2026,misc,Patna,,Expense
+TXN0119,14/10/2026,FEE INCOME,Gaya,23800.46,income
+TXN0034,25-07-2026,NPA PROVISION,Patna,"15,986.67",Expense
+TXN0104,06 Sep 2026,collections,Muzaffarpur,"₹6,870",Expense
+TXN8000,15-11-2026,???,,"1,000",
+TXN0060,2026-08-12,RENT,Gaya,"Rs. 20,432.90",expense
+TXN0113,13/09/2026,provision,Bhagalpur,"9,097.99",Expense
+TXN0045-R,06/08/2026,FEE INCOME,Patna,"-14,678.12",Income
+TXN0136,03 Oct 2026,RENT,Patna,11105.61,expense
+TXN0163,06-11-2026,Interest Inc.,Muzaffarpur,"74,042.01",income
+TXN0149,10/10/2026,Admin & Office,Darbhanga,"6,971.72",expense
+TXN0214,12-12-2026,other inc,Patna,"5,009.87",Income
+TXN0082,2026-09-08,Fee Income,Gaya,"₹13,284",income
+TXN0050,2026-08-03,Other Income,Darbhanga,3327.95,income
+TXN0013,17-07-2026,Staff Cost,Gaya,"Rs. 37,109.79",expense
+TXN0224,16 Dec 2026,rent,Darbhanga,12993.96,Expense
+TXN0091,01-09-2026,salary,Patna,"Rs. 44,574.77",expense
+TXN0231,09 Dec 2026,IT & Software,Gaya,"Rs. 7,450.12",Expense
+TXN0033,13-07-2026,provision,Patna,"13,931.85",expense
+TXN0174,2026-11-01,other inc,Gaya,4383.89,income
+TXN0064,2026-08-15,it,Patna,"11,572.44",expense
+TXN0201,13 Dec 2026,Interest Inc.,Muzaffarpur,89534.92,income
+TXN0153,2026-10-09,NPA PROVISION,Patna,9631.23,Expense
+TXN0154,2026-10-23,Provision for NPAs,Gaya,"16,977.69",expense
+TXN0077,2026-09-14,Loan Interest Income,Gaya,"₹142,114",income
+TXN0171,22 Nov 2026,OTHER INCOME,Gaya,"₹6,744",Income
+TXN9002,31-02-2026,misc,Patna,,Expense
+TXN0074,08-08-2026,provision,Gaya,"Rs. 13,840.13",expense
+TXN0177,2026-11-17,Staff Cost,Darbhanga,"75,177.76",expense
+TXN0088,21/09/2026,Other Income,Bhagalpur,"Rs. 2,869.36",income
+TXN0185,14-11-2026,rent,Bhagalpur,13371.45,expense
+TXN0139,25/10/2026,RENT,Gaya,"Rs. 10,391.40",Expense
+TXN9004,31-02-2026,misc,Patna,,Expense
+TXN0053,09-08-2026,STAFF COST,Patna,"74,091.00",expense
+TXN0195-R,2026-11-22,ADMIN,Bhagalpur,-4679.91,Expense
+TXN0017,02/07/2026,RENT,Bhagalpur,"Rs. 16,951.80",expense
+TXN0196,2026-11-10,Admin & Office,Gaya,"Rs. 3,886.15",expense
+TXN0090,2026-09-16,STAFF COST,Gaya,48266.47,Expense
+TXN0023,19-07-2026,it,Gaya,"Rs. 6,759.98",Expense
+TXN0144,2026-10-06,COLLECTION EXP,Gaya,"₹4,896",Expense
+TXN0158,26-10-2026,NPA PROVISION,Darbhanga,"Rs. 15,362.85",expense
+TXN0207,06 Dec 2026,Processing Fees,Darbhanga,"₹12,543",income
+TXN0155-R,12/10/2026,provision,Muzaffarpur,"-12,406.10",expense
+TXN0140,14/10/2026,it,Gaya,"₹10,703",expense
+TXN0237,03/12/2026,Office Exp,Muzaffarpur,"Rs. 4,368.91",expense
+TXN0222,19-12-2026,RENT,Darbhanga,"19,286.26",expense
+TXN0238,2026-12-03,admin,Darbhanga,"Rs. 5,532.56",expense
+TXN0211,05-12-2026,Other Income,Gaya,"3,224.02",Income
+TXN0117,2026-10-22,Loan Interest Income,Darbhanga,"₹85,881",income
+TXN0225,25/12/2026,rent,Gaya,"Rs. 14,865.71",expense
+TXN0078,21 Sep 2026,Interest Inc.,Darbhanga,"₹113,477",Income
+TXN0188,19-11-2026,Software,Bhagalpur,"₹7,343",Expense
+TXN0049,01-08-2026,OTHER INCOME,Gaya,"₹4,804",Income
+TXN0129,2026-10-14,Staff Cost,Darbhanga,"77,382.25",expense
+TXN0063,2026-08-20,Software,Muzaffarpur,"Rs. 7,943.93",Expense
+TXN0020,22-07-2026,IT & SOFTWARE,Bhagalpur,11241.39,Expense
+TXN0137,11/10/2026,rent,Gaya,"Rs. 17,396.15",expense
+TXN0134,2026-10-26,Rent,Muzaffarpur,19600.33,Expense
+TXN0121,15 Oct 2026,Processing Fees,Darbhanga,"Rs. 21,011.04",Income
+TXN0016,28-07-2026,rent,Muzaffarpur,"₹20,419",Expense
+TXN0040,01-08-2026,Loan Interest Income,Patna,"Rs. 85,679.60",income
+TXN0112,16-09-2026,provision,Bhagalpur,9879.45,expense
+TXN8002,15-11-2026,???,,"1,000",
+TXN0145,12 Oct 2026,COLLECTION EXP,Darbhanga,"7,025.77",expense
+TXN0073,15-08-2026,Provision for NPAs,Darbhanga,7704.64,expense
+TXN0239,2026-12-25,admin,Muzaffarpur,"6,528.93",expense
+TXN0187,02/11/2026,IT & Software,Muzaffarpur,"Rs. 6,838.58",expense
+TXN0123,21 Oct 2026,Processing Fees,Patna,13290.53,income
+TXN0031,11 Jul 2026,admin,Muzaffarpur,"Rs. 3,581.34",Expense
+TXN0133,03 Oct 2026,STAFF COST,Bhagalpur,"₹49,542",expense
+TXN0218,04-12-2026,Staff,Darbhanga,"59,180.64",expense
+TXN0039,2026-08-11,LOAN INTEREST INCOME,Patna,"Rs. 84,806.08",Income
+TXN0182,2026-11-09,Rent,Bhagalpur,"₹16,775",expense
+TXN0046,08/08/2026,Processing Fees,Patna,"Rs. 21,659.66",Income
+TXN0199,19-11-2026,provision,Muzaffarpur,"16,096.89",expense
+TXN0215,2026-12-13,Other Income,Darbhanga,3730.56,income
+TXN0114,2026-09-18,Provision for NPAs,Muzaffarpur,15573.7,expense
+TXN0069,04 Aug 2026,ADMIN,Gaya,5627.56,expense
+TXN0130,26/10/2026,Staff Cost,Darbhanga,"47,253.48",Expense
+TXN0219,2026-12-13,Staff Cost,Patna,"67,564.71",expense
+TXN0068,23/08/2026,COLLECTION EXP,Bhagalpur,"8,979.88",Expense
+TXN8003,15-11-2026,???,,"1,000",
+TXN0233,2026-12-18,collections,Darbhanga,"6,392.18",expense
+TXN0093,2026-09-22,STAFF COST,Gaya,"₹50,909",Expense
+TXN0143,08-10-2026,Collections Cost,Bhagalpur,"₹4,656",Expense
+TXN0101,2026-09-08,IT & SOFTWARE,Bhagalpur,"9,806.69",expense
+TXN0229,22/12/2026,it,Gaya,"Rs. 5,645.02",Expense
+TXN0131,13/10/2026,Staff,Patna,"₹66,810",expense
+TXN0128,13/10/2026,other inc,Bhagalpur,"₹5,403",Income
+TXN0175,26-11-2026,Staff,Patna,32479.9,Expense
+TXN0065,07 Aug 2026,IT & SOFTWARE,Muzaffarpur,"7,117.61",Expense
+TXN0169,23-11-2026,FEE INCOME,Bhagalpur,"₹15,950",Income
+TXN0167,13/11/2026,Processing Fees,Patna,"13,967.31",Income
+TXN0005,03/07/2026,fees,Darbhanga,17868.03,Income
+TXN0227,21/12/2026,IT & Software,Darbhanga,"Rs. 10,865.67",Expense
+TXN0028,12 Jul 2026,admin,Gaya,"4,313.97",Expense
+TXN0164,2026-11-28,Interest Inc.,Bhagalpur,120286.92,income
+TXN0055,04 Aug 2026,Staff Cost,Muzaffarpur,"41,640.45",expense
+TXN0208,24-12-2026,Fee Income,Darbhanga,"₹11,507",income
+TXN0043,15 Aug 2026,Fee Income,Patna,"22,525.82",income
+TXN0056,09-08-2026,Rent,Gaya,"Rs. 8,494.15",expense
+TXN0205,14-12-2026,loan interest,Patna,74136.55,income
+TXN0024,05/07/2026,Collections Cost,Bhagalpur,"10,103.74",expense
+TXN0190,01/11/2026,COLLECTION EXP,Patna,"Rs. 4,384.61",expense
+TXN0083,01 Sep 2026,FEE INCOME,Gaya,15270.88,Income
+TXN0045,06/08/2026,FEE INCOME,Patna,"14,678.12",Income
+TXN0044,06/08/2026,Fee Income,Muzaffarpur,18991.02,Income
+TXN0041,08-08-2026,Interest Inc.,Bhagalpur,"₹142,178",income
+TXN0234,05-12-2026,COLLECTION EXP,Muzaffarpur,"Rs. 8,483.47",expense
+TXN0107,20 Sep 2026,COLLECTION EXP,Gaya,"7,645.45",expense
+TXN0001,12/07/2026,LOAN INTEREST INCOME,Darbhanga,"Rs. 150,015.06",Income
+TXN0124,06-10-2026,Processing Fees,Muzaffarpur,"10,829.21",income
+TXN0099,2026-09-15,IT & SOFTWARE,Bhagalpur,"₹5,589",Expense
+TXN0109,22-09-2026,Admin & Office,Darbhanga,"₹3,244",expense
+TXN0230,2026-12-15,Software,Gaya,"Rs. 6,331.24",Expense
+TXN0146,27/10/2026,COLLECTION EXP,Gaya,"₹8,371",Expense
+TXN0232,2026-12-22,Collections Cost,Muzaffarpur,"Rs. 7,507.31",Expense
+TXN0037,24-07-2026,provision,Patna,11871.79,Expense
+TXN8004,15-11-2026,???,,"1,000",
+TXN0189,09/11/2026,Collections Cost,Patna,"₹7,193",expense
+TXN0162,2026-11-09,Loan Interest Income,Bhagalpur,"124,124.40",income
+TXN0228,18 Dec 2026,IT & SOFTWARE,Patna,"Rs. 6,762.03",Expense
+TXN0184,03-11-2026,RENT,Muzaffarpur,"Rs. 12,693.53",expense
+TXN0047,24/08/2026,Fee Income,Bhagalpur,"Rs. 11,570.62",income
+TXN0213,15/12/2026,Other Income,Gaya,"Rs. 6,635.85",income
+TXN0132,22/10/2026,Staff Cost,Darbhanga,"₹32,748",expense
+TXN0110,11 Sep 2026,ADMIN,Gaya,"₹5,391",expense
+TXN0018,06-07-2026,rent,Bhagalpur,"₹13,888",Expense
+TXN0152,17-10-2026,admin,Bhagalpur,"6,503.48",expense
+TXN0080,20/09/2026,Interest Inc.,Patna,"Rs. 118,222.86",Income
+TXN0194,20/11/2026,admin,Darbhanga,"₹4,128",expense
+TXN0181,2026-11-05,rent,Bhagalpur,"14,078.81",Expense
+TXN0226,2026-12-16,rent,Gaya,20035.59,expense
+TXN9000,31-02-2026,misc,Patna,,Expense
+TXN0026,2026-07-11,collections,Bhagalpur,"₹4,683",Expense
+TXN0039,2026-08-11,LOAN INTEREST INCOME,Patna,"Rs. 84,806.08",Income
+TXN0103,15 Sep 2026,collections,Bhagalpur,"Rs. 7,103.90",Expense
+TXN0021,03-07-2026,it,Patna,"11,782.20",Expense
+TXN0015,2026-07-08,Rent,Patna,"Rs. 18,179.84",Expense
+TXN0135,05-10-2026,RENT,Gaya,"Rs. 14,283.23",expense
+TXN0057,13 Aug 2026,rent,Muzaffarpur,"Rs. 18,828.77",expense
+TXN0243,25-12-2026,NPA PROVISION,Muzaffarpur,"16,771.59",expense
+TXN0058,01 Aug 2026,RENT,Darbhanga,"₹13,480",expense
+TXN0203,2026-12-04,Interest Inc.,Gaya,"Rs. 92,028.64",income
+TXN8001,15-11-2026,???,,"1,000",
+TXN0054,2026-08-09,salary,Patna,"68,071.29",Expense
+TXN0042,12-08-2026,loan interest,Darbhanga,"₹67,089",Income
+TXN0157,23 Oct 2026,Provision for NPAs,Patna,13928.64,Expense
+TXN0200,16-11-2026,NPA PROVISION,Muzaffarpur,"₹9,164",Expense
+TXN0235,07/12/2026,Office Exp,Bhagalpur,"₹4,648",expense
+TXN0165,2026-11-11,FEE INCOME,Gaya,"Rs. 19,257.66",Income
+TXN0019,27 Jul 2026,Software,Gaya,7641.34,Expense
+TXN0159,2026-11-09,LOAN INTEREST INCOME,Darbhanga,"92,245.97",income
+TXN0010,19-07-2026,Other Income,Patna,"₹4,111",Income
+TXN0076,04 Aug 2026,Provision for NPAs,Muzaffarpur,7647.6,expense
+TXN0084,12 Sep 2026,fees,Darbhanga,16674.24,Income
+TXN0217,2026-12-01,salary,Muzaffarpur,"34,787.19",expense
+TXN0116,2026-10-25,loan interest,Muzaffarpur,"₹113,282",income
+TXN0030,21-07-2026,admin,Bhagalpur,"₹5,487",Expense
+TXN0008,27 Jul 2026,Other Income,Muzaffarpur,"₹3,369",Income
+TXN0115,06 Oct 2026,Loan Interest Income,Bhagalpur,"₹129,394",income
+TXN0009,2026-07-02,OTHER INCOME,Bhagalpur,"₹3,235",Income
+TXN0118,25 Oct 2026,LOAN INTEREST INCOME,Gaya,"Rs. 118,133.15",Income
+TXN0061,2026-08-24,Rent,Gaya,17336.74,Expense
+TXN0176,09/11/2026,STAFF COST,Bhagalpur,"₹50,681",Expense
+TXN0071,2026-08-12,Admin & Office,Patna,4177.28,Expense
+TXN0160,08-11-2026,Loan Interest Income,Darbhanga,"₹68,798",income
+TXN0120,2026-10-06,Processing Fees,Gaya,"21,244.88",income
+TXN0127,2026-10-08,Other Income,Darbhanga,"4,546.52",income
