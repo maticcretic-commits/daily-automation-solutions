@@ -1,0 +1,30 @@
+{
+  "messy_rows": 812,
+  "clean_rows": 776,
+  "reject_rows": 36,
+  "duplicates_removed": 18,
+  "stock_lines": 120,
+  "closing_units": 18430,
+  "stock_value_inr": 31198166,
+  "below_reorder_lines": 29,
+  "dead_stock_lines": 11,
+  "dead_stock_value_inr": 1470564,
+  "issues_units": 10291,
+  "receipts_units": 15769,
+  "by_warehouse_value": {
+    "Patna Central": 10046046,
+    "Gaya Depot": 9192583,
+    "Muzaffarpur Hub": 11959537
+  },
+  "by_category_value": {
+    "Electrical": 3049749,
+    "Plumbing": 7819061,
+    "Paints": 2779177,
+    "Hardware": 886783,
+    "Tools": 5831380,
+    "Sanitary": 4429223,
+    "Lighting": 5138593,
+    "Adhesives": 1264200
+  },
+  "reorder_queue_lines": 29
+}
