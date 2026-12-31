@@ -1,0 +1,712 @@
+date,line,product,shift,planned_units,produced_units,good_units,scrap_units,labour_hours,downtime_min,scrap_reason
+2026-10-01,Line 1,Gear Housing,A,1000,954,919,35,44.3,15,Material defect
+2026-10-01,Line 1,Shaft,B,800,753,742,11,39.7,15,Setup error
+2026-10-01,Line 1,Gear Housing,C,900,908,895,13,45.4,90,Handling damage
+2026-10-01,Line 2,Gear Housing,A,1100,1046,1021,25,43.8,0,Handling damage
+2026-10-01,Line 2,Bracket,B,1000,849,814,35,41.0,0,Tool wear
+2026-10-01,Line 2,Gear Housing,C,1000,924,895,29,42.3,0,Tool wear
+2026-10-01,Line 3,Gear Housing,A,900,779,735,44,44.4,90,Material defect
+2026-10-01,Line 3,Bracket,B,900,732,693,39,46.8,45,Machine fault
+2026-10-01,Line 3,Bracket,C,1000,824,784,40,39.2,60,Handling damage
+2026-10-02,Line 1,Valve Body,A,900,909,904,5,47.1,0,Tool wear
+2026-10-02,Line 1,Valve Body,B,1000,905,886,19,40.9,90,Setup error
+2026-10-02,Line 1,Shaft,C,1000,972,959,13,49.6,30,Setup error
+2026-10-02,Line 2,Shaft,A,800,761,744,17,38.3,60,Machine fault
+2026-10-02,Line 2,Shaft,B,1100,1036,1015,21,38.0,30,Setup error
+2026-10-02,Line 2,Shaft,C,800,749,734,15,47.4,45,Material defect
+2026-10-02,Line 3,Shaft,A,800,666,635,31,49.2,30,Machine fault
+2026-10-02,Line 3,Shaft,B,1100,918,878,40,51.8,60,Tool wear
+2026-10-02,Line 3,Gear Housing,C,1000,919,869,50,46.3,60,Setup error
+2026-10-03,Line 1,Bracket,A,900,912,894,18,47.7,0,Tool wear
+2026-10-03,Line 1,Valve Body,B,800,775,756,19,48.2,30,Material defect
+2026-10-03,Line 1,Shaft,C,900,908,875,33,50.7,0,Tool wear
+2026-10-03,Line 2,Gear Housing,A,1000,838,807,31,44.1,60,Tool wear
+2026-10-03,Line 2,Bracket,B,800,675,657,18,38.4,45,Setup error
+2026-10-03,Line 2,Shaft,C,800,743,721,22,42.5,60,Tool wear
+2026-10-03,Line 3,Gear Housing,A,1000,898,848,50,38.8,15,Setup error
+2026-10-03,Line 3,Valve Body,B,1100,938,881,57,41.0,45,Setup error
+2026-10-03,Line 3,Bracket,C,900,787,750,37,39.5,0,Tool wear
+2026-10-05,Line 1,Shaft,A,900,839,822,17,40.1,60,Machine fault
+2026-10-05,Line 1,Gear Housing,B,1100,1077,1063,14,48.1,60,Tool wear
+2026-10-05,Line 1,Valve Body,C,1000,992,972,20,43.3,60,Machine fault
+2026-10-05,Line 2,Bracket,A,1100,968,932,36,40.4,60,Material defect
+2026-10-05,Line 2,Valve Body,B,800,749,731,18,46.7,45,Machine fault
+2026-10-05,Line 2,Shaft,C,800,709,689,20,49.9,90,Setup error
+2026-10-05,Line 3,Valve Body,A,800,666,636,30,48.2,45,Setup error
+2026-10-05,Line 3,Shaft,B,900,744,711,33,44.7,30,Setup error
+2026-10-05,Line 3,Gear Housing,C,1100,1044,1004,40,43.8,60,Handling damage
+2026-10-06,Line 1,Valve Body,A,1000,1003,982,21,47.6,45,Handling damage
+2026-10-06,Line 1,Bracket,B,1000,1066,1046,20,46.5,45,Handling damage
+2026-10-06,Line 1,Valve Body,C,800,789,775,14,47.5,15,Tool wear
+2026-10-06,Line 2,Gear Housing,A,1100,1042,1014,28,43.0,0,Tool wear
+2026-10-06,Line 2,Bracket,B,1100,1009,993,16,51.9,15,Tool wear
+2026-10-06,Line 2,Shaft,C,900,827,799,28,51.0,90,Tool wear
+2026-10-06,Line 3,Gear Housing,A,900,800,751,49,39.0,0,Tool wear
+2026-10-06,Line 3,Shaft,B,1000,859,805,54,43.9,90,Tool wear
+2026-10-06,Line 3,Valve Body,C,800,714,677,37,50.4,30,Tool wear
+2026-10-07,Line 1,Shaft,A,1000,985,970,15,42.4,30,Setup error
+2026-10-07,Line 1,Gear Housing,B,900,832,807,25,51.3,45,Machine fault
+2026-10-07,Line 1,Bracket,C,900,854,834,20,48.2,60,Setup error
+2026-10-07,Line 2,Shaft,A,1000,862,837,25,47.5,0,Material defect
+2026-10-07,Line 2,Valve Body,B,1100,1024,991,33,45.0,45,Setup error
+2026-10-07,Line 2,Valve Body,C,1100,983,969,14,45.7,30,Tool wear
+2026-10-07,Line 3,Shaft,A,1000,759,724,35,41.9,90,Tool wear
+2026-10-07,Line 3,Shaft,B,800,672,643,29,47.4,0,Material defect
+2026-10-07,Line 3,Gear Housing,C,1100,736,698,38,47.7,90,Machine fault
+2026-10-08,Line 1,Shaft,A,1000,928,909,19,43.3,90,Material defect
+2026-10-08,Line 1,Valve Body,B,800,746,734,12,48.0,45,Material defect
+2026-10-08,Line 1,Shaft,C,1000,939,927,12,47.9,30,Tool wear
+2026-10-08,Line 2,Shaft,A,800,786,773,13,41.0,60,Tool wear
+2026-10-08,Line 2,Valve Body,B,1100,1014,978,36,38.8,45,Machine fault
+2026-10-08,Line 2,Valve Body,C,1100,1070,1036,34,39.3,45,Machine fault
+2026-10-08,Line 3,Valve Body,A,1000,781,750,31,40.6,0,Machine fault
+2026-10-08,Line 3,Valve Body,B,800,740,707,33,50.0,15,Setup error
+2026-10-08,Line 3,Shaft,C,900,773,730,43,40.9,15,Machine fault
+2026-10-09,Line 1,Gear Housing,A,800,803,797,6,39.6,15,Material defect
+2026-10-09,Line 1,Bracket,B,1100,1132,1111,21,47.6,90,Tool wear
+2026-10-09,Line 1,Gear Housing,C,1100,1122,1091,31,50.4,0,Machine fault
+2026-10-09,Line 2,Gear Housing,A,1000,987,960,27,40.3,0,Machine fault
+2026-10-09,Line 2,Shaft,B,800,714,703,11,51.1,30,Tool wear
+2026-10-09,Line 2,Gear Housing,C,800,724,698,26,40.4,60,Material defect
+2026-10-09,Line 3,Gear Housing,A,1100,922,867,55,50.2,0,Machine fault
+2026-10-09,Line 3,Valve Body,B,1100,928,873,55,40.2,30,Setup error
+2026-10-09,Line 3,Valve Body,C,1000,820,788,32,40.7,0,Material defect
+2026-10-10,Line 1,Gear Housing,A,800,799,778,21,44.5,0,Material defect
+2026-10-10,Line 1,Gear Housing,B,1100,997,977,20,39.8,15,Setup error
+2026-10-10,Line 1,Shaft,C,1000,866,852,14,51.3,90,Material defect
+2026-10-10,Line 2,Bracket,A,1000,859,845,14,47.2,90,Setup error
+2026-10-10,Line 2,Valve Body,B,900,885,864,21,39.5,45,Setup error
+2026-10-10,Line 2,Bracket,C,900,860,832,28,50.2,0,Tool wear
+2026-10-10,Line 3,Gear Housing,A,1100,885,842,43,38.9,90,Handling damage
+2026-10-10,Line 3,Gear Housing,B,800,709,671,38,40.8,0,Material defect
+2026-10-10,Line 3,Valve Body,C,1000,757,730,27,39.8,0,Tool wear
+2026-10-12,Line 1,Valve Body,A,800,767,754,13,38.2,45,Setup error
+2026-10-12,Line 1,Valve Body,B,1000,938,901,37,50.9,0,Material defect
+2026-10-12,Line 1,Gear Housing,C,1000,945,917,28,43.2,15,Machine fault
+2026-10-12,Line 2,Shaft,A,1100,983,959,24,44.1,90,Material defect
+2026-10-12,Line 2,Bracket,B,1100,1103,1076,27,40.8,15,Setup error
+2026-10-12,Line 2,Gear Housing,C,800,759,744,15,51.1,30,Handling damage
+2026-10-12,Line 3,Bracket,A,1000,887,852,35,49.9,90,Tool wear
+2026-10-12,Line 3,Gear Housing,B,1000,802,757,45,50.8,0,Machine fault
+2026-10-12,Line 3,Gear Housing,C,1100,935,893,42,46.2,0,Setup error
+2026-10-13,Line 1,Shaft,A,800,759,759,0,48.3,15,None
+2026-10-13,Line 1,Shaft,B,900,855,848,7,38.2,0,Setup error
+2026-10-13,Line 1,Valve Body,C,1100,1111,1096,15,50.7,30,Tool wear
+2026-10-13,Line 2,Bracket,A,800,819,797,22,38.8,15,Tool wear
+2026-10-13,Line 2,Valve Body,B,1100,1036,1012,24,48.1,90,Machine fault
+2026-10-13,Line 2,Valve Body,C,900,875,862,13,41.9,0,Setup error
+2026-10-13,Line 3,Gear Housing,A,800,664,630,34,42.5,45,Tool wear
+2026-10-13,Line 3,Bracket,B,1000,860,817,43,51.4,45,Material defect
+2026-10-13,Line 3,Valve Body,C,1000,897,852,45,49.2,90,Machine fault
+2026-10-14,Line 1,Bracket,A,900,914,902,12,46.6,30,Tool wear
+2026-10-14,Line 1,Valve Body,B,900,852,850,2,41.3,0,Material defect
+2026-10-14,Line 1,Valve Body,C,900,906,884,22,46.8,0,Tool wear
+2026-10-14,Line 2,Gear Housing,A,900,871,848,23,44.2,90,Handling damage
+2026-10-14,Line 2,Shaft,B,1100,1037,1013,24,51.3,90,Tool wear
+2026-10-14,Line 2,Bracket,C,800,754,733,21,43.3,60,Setup error
+2026-10-14,Line 3,Shaft,A,1000,790,745,45,44.2,90,Setup error
+2026-10-14,Line 3,Shaft,B,800,667,633,34,38.9,45,Setup error
+2026-10-14,Line 3,Bracket,C,1000,846,805,41,51.1,90,Handling damage
+2026-10-15,Line 1,Shaft,A,1000,936,923,13,44.5,15,Tool wear
+2026-10-15,Line 1,Shaft,B,800,686,676,10,38.1,30,Setup error
+2026-10-15,Line 1,Valve Body,C,900,909,901,8,51.0,15,Tool wear
+2026-10-15,Line 2,Valve Body,A,1100,1033,992,41,45.0,15,Handling damage
+2026-10-15,Line 2,Valve Body,B,1100,881,861,20,51.5,0,Material defect
+2026-10-15,Line 2,Valve Body,C,800,747,734,13,48.9,0,Material defect
+2026-10-15,Line 3,Valve Body,A,1000,886,842,44,49.0,90,Tool wear
+2026-10-15,Line 3,Bracket,B,1100,901,856,45,40.2,60,Tool wear
+2026-10-15,Line 3,Shaft,C,1100,941,897,44,45.0,0,Machine fault
+2026-10-16,Line 1,Gear Housing,A,900,956,940,16,51.1,0,Material defect
+2026-10-16,Line 1,Bracket,B,1000,994,973,21,45.5,30,Setup error
+2026-10-16,Line 1,Bracket,C,1000,901,877,24,51.5,30,Handling damage
+2026-10-16,Line 2,Shaft,A,800,704,693,11,38.5,30,Tool wear
+2026-10-16,Line 2,Gear Housing,B,900,829,804,25,43.9,30,Setup error
+2026-10-16,Line 2,Shaft,C,1000,948,923,25,44.0,45,Tool wear
+2026-10-16,Line 3,Shaft,A,1100,1012,958,54,40.5,30,Machine fault
+2026-10-16,Line 3,Shaft,B,800,591,554,37,50.8,30,Material defect
+2026-10-16,Line 3,Valve Body,C,900,794,744,50,41.2,60,Tool wear
+2026-10-17,Line 1,Gear Housing,A,800,802,796,6,38.4,15,Machine fault
+2026-10-17,Line 1,Valve Body,B,1000,991,967,24,38.3,0,Handling damage
+2026-10-17,Line 1,Gear Housing,C,1000,987,960,27,49.1,0,Tool wear
+2026-10-17,Line 2,Gear Housing,A,1100,1066,1028,38,40.3,30,Material defect
+2026-10-17,Line 2,Bracket,B,1100,939,915,24,39.8,0,Tool wear
+2026-10-17,Line 2,Gear Housing,C,1000,913,879,34,47.9,0,Material defect
+2026-10-17,Line 3,Gear Housing,A,1000,779,740,39,47.1,30,Machine fault
+2026-10-17,Line 3,Shaft,B,900,834,788,46,49.7,0,Material defect
+2026-10-17,Line 3,Valve Body,C,900,795,761,34,46.1,30,Tool wear
+2026-10-19,Line 1,Gear Housing,A,900,715,699,16,49.5,90,Tool wear
+2026-10-19,Line 1,Bracket,B,1000,941,921,20,51.6,0,Tool wear
+2026-10-19,Line 1,Bracket,C,900,891,862,29,47.0,90,Machine fault
+2026-10-19,Line 2,Bracket,A,800,844,816,28,48.2,0,Material defect
+2026-10-19,Line 2,Valve Body,B,800,704,679,25,46.7,60,Tool wear
+2026-10-19,Line 2,Gear Housing,C,800,653,636,17,49.6,0,Setup error
+2026-10-19,Line 3,Bracket,A,1100,944,892,52,41.3,15,Setup error
+2026-10-19,Line 3,Gear Housing,B,1100,1022,966,56,46.6,60,Tool wear
+2026-10-19,Line 3,Gear Housing,C,1100,969,918,51,50.6,0,Tool wear
+2026-10-20,Line 1,Shaft,A,800,768,754,14,39.0,0,Material defect
+2026-10-20,Line 1,Shaft,B,900,808,797,11,47.6,15,Material defect
+2026-10-20,Line 1,Gear Housing,C,900,793,793,0,42.5,60,None
+2026-10-20,Line 2,Gear Housing,A,1100,1119,1081,38,51.6,15,Setup error
+2026-10-20,Line 2,Valve Body,B,900,846,828,18,50.5,0,Material defect
+2026-10-20,Line 2,Shaft,C,1100,1017,991,26,48.4,15,Setup error
+2026-10-20,Line 3,Bracket,A,1000,844,802,42,38.2,45,Material defect
+2026-10-20,Line 3,Bracket,B,800,722,689,33,45.3,0,Tool wear
+2026-10-20,Line 3,Shaft,C,900,737,697,40,38.9,45,Tool wear
+2026-10-21,Line 1,Gear Housing,A,1000,1007,991,16,51.1,30,Tool wear
+2026-10-21,Line 1,Bracket,B,1000,898,882,16,52.0,45,Material defect
+2026-10-21,Line 1,Shaft,C,900,767,753,14,47.1,0,Setup error
+2026-10-21,Line 2,Valve Body,A,900,851,828,23,43.2,0,Material defect
+2026-10-21,Line 2,Valve Body,B,800,785,766,19,47.3,15,Tool wear
+2026-10-21,Line 2,Shaft,C,1100,1058,1046,12,43.1,15,Material defect
+2026-10-21,Line 3,Bracket,A,900,851,799,52,44.8,0,Material defect
+2026-10-21,Line 3,Shaft,B,800,749,717,32,51.1,15,Tool wear
+2026-10-21,Line 3,Gear Housing,C,900,778,735,43,47.1,30,Handling damage
+2026-10-22,Line 1,Valve Body,A,1000,1008,993,15,42.4,90,Handling damage
+2026-10-22,Line 1,Gear Housing,B,900,881,872,9,41.2,60,Tool wear
+2026-10-22,Line 1,Valve Body,C,1000,1045,1034,11,45.2,60,Machine fault
+2026-10-22,Line 2,Shaft,A,900,808,791,17,45.6,0,Tool wear
+2026-10-22,Line 2,Bracket,B,1000,975,954,21,46.1,45,Machine fault
+2026-10-22,Line 2,Bracket,C,800,694,672,22,41.3,60,Tool wear
+2026-10-22,Line 3,Shaft,A,1100,941,892,49,43.1,0,Setup error
+2026-10-22,Line 3,Gear Housing,B,1000,841,798,43,48.8,0,Tool wear
+2026-10-22,Line 3,Gear Housing,C,900,769,723,46,47.9,0,Material defect
+2026-10-23,Line 1,Shaft,A,1100,1081,1064,17,38.8,45,Tool wear
+2026-10-23,Line 1,Shaft,B,1000,938,924,14,40.7,60,Tool wear
+2026-10-23,Line 1,Valve Body,C,900,820,819,1,40.5,90,Machine fault
+2026-10-23,Line 2,Bracket,A,1100,1060,1023,37,40.5,15,Material defect
+2026-10-23,Line 2,Bracket,B,900,819,795,24,42.8,60,Machine fault
+2026-10-23,Line 2,Gear Housing,C,900,891,854,37,47.4,45,Handling damage
+2026-10-23,Line 3,Bracket,A,800,628,590,38,38.2,90,Tool wear
+2026-10-23,Line 3,Valve Body,B,800,656,618,38,48.0,45,Material defect
+2026-10-23,Line 3,Bracket,C,800,691,661,30,49.0,45,Handling damage
+2026-10-24,Line 1,Valve Body,A,1100,1057,1035,22,50.0,15,Machine fault
+2026-10-24,Line 1,Shaft,B,1100,1030,1016,14,47.6,0,Tool wear
+2026-10-24,Line 1,Valve Body,C,800,789,778,11,48.5,30,Tool wear
+2026-10-24,Line 2,Shaft,A,1000,902,883,19,43.3,60,Material defect
+2026-10-24,Line 2,Gear Housing,B,900,876,861,15,47.1,30,Handling damage
+2026-10-24,Line 2,Valve Body,C,1100,983,951,32,43.8,30,Tool wear
+2026-10-24,Line 3,Gear Housing,A,900,753,722,31,41.4,0,Material defect
+2026-10-24,Line 3,Valve Body,B,1000,869,815,54,46.0,15,Tool wear
+2026-10-24,Line 3,Shaft,C,800,662,618,44,45.8,30,Material defect
+2026-10-26,Line 1,Bracket,A,800,714,705,9,46.2,90,Material defect
+2026-10-26,Line 1,Shaft,B,1000,1016,993,23,39.3,15,Setup error
+2026-10-26,Line 1,Bracket,C,1000,959,954,5,49.2,45,Material defect
+2026-10-26,Line 2,Shaft,A,900,773,755,18,43.8,0,Setup error
+2026-10-26,Line 2,Bracket,B,800,752,721,31,43.3,90,Machine fault
+2026-10-26,Line 2,Gear Housing,C,900,810,794,16,48.2,90,Material defect
+2026-10-26,Line 3,Valve Body,A,800,653,615,38,39.0,15,Tool wear
+2026-10-26,Line 3,Bracket,B,900,770,730,40,49.1,60,Setup error
+2026-10-26,Line 3,Gear Housing,C,1100,952,899,53,46.4,30,Tool wear
+2026-10-27,Line 1,Bracket,A,1000,881,855,26,39.0,45,Handling damage
+2026-10-27,Line 1,Gear Housing,B,1100,1021,1011,10,43.2,90,Tool wear
+2026-10-27,Line 1,Shaft,C,1100,972,953,19,48.4,45,Tool wear
+2026-10-27,Line 2,Gear Housing,A,1000,962,940,22,38.1,15,Material defect
+2026-10-27,Line 2,Valve Body,B,1100,1029,1004,25,39.4,45,Machine fault
+2026-10-27,Line 2,Gear Housing,C,1100,1053,1025,28,51.8,0,Machine fault
+2026-10-27,Line 3,Shaft,A,1100,936,886,50,48.4,45,Material defect
+2026-10-27,Line 3,Valve Body,B,1000,893,841,52,39.7,30,Material defect
+2026-10-27,Line 3,Valve Body,C,1100,941,902,39,48.9,90,Handling damage
+2026-10-28,Line 1,Shaft,A,800,791,787,4,42.3,30,Handling damage
+2026-10-28,Line 1,Gear Housing,B,800,777,768,9,43.1,45,Setup error
+2026-10-28,Line 1,Shaft,C,1000,936,902,34,50.7,15,Tool wear
+2026-10-28,Line 2,Shaft,A,900,926,906,20,46.7,30,Tool wear
+2026-10-28,Line 2,Valve Body,B,800,719,702,17,41.6,60,Handling damage
+2026-10-28,Line 2,Gear Housing,C,1000,1005,975,30,40.2,45,Tool wear
+2026-10-28,Line 3,Gear Housing,A,1100,878,829,49,50.8,15,Material defect
+2026-10-28,Line 3,Valve Body,B,1100,1000,964,36,38.5,0,Setup error
+2026-10-28,Line 3,Shaft,C,1100,976,917,59,38.4,90,Tool wear
+2026-10-29,Line 1,Shaft,A,800,791,774,17,50.9,0,Tool wear
+2026-10-29,Line 1,Shaft,B,1100,1000,991,9,50.0,30,Material defect
+2026-10-29,Line 1,Shaft,C,900,908,903,5,39.1,0,Material defect
+2026-10-29,Line 2,Shaft,A,1100,1095,1074,21,38.0,0,Material defect
+2026-10-29,Line 2,Valve Body,B,1100,955,921,34,50.8,15,Tool wear
+2026-10-29,Line 2,Bracket,C,800,719,703,16,51.5,90,Tool wear
+2026-10-29,Line 3,Shaft,A,800,699,665,34,42.5,0,Tool wear
+2026-10-29,Line 3,Shaft,B,800,695,656,39,45.9,15,Material defect
+2026-10-29,Line 3,Valve Body,C,900,757,718,39,38.9,0,Setup error
+2026-10-30,Line 1,Shaft,A,1100,1030,1008,22,47.5,45,Material defect
+2026-10-30,Line 1,Shaft,B,1000,1002,993,9,47.5,0,Setup error
+2026-10-30,Line 1,Shaft,C,900,860,847,13,41.5,0,Handling damage
+2026-10-30,Line 2,Valve Body,A,900,811,781,30,47.7,60,Setup error
+2026-10-30,Line 2,Valve Body,B,1100,960,942,18,43.2,15,Setup error
+2026-10-30,Line 2,Bracket,C,1000,961,945,16,43.9,45,Setup error
+2026-10-30,Line 3,Gear Housing,A,900,786,743,43,41.0,15,Machine fault
+2026-10-30,Line 3,Bracket,B,900,785,747,38,40.8,0,Machine fault
+2026-10-30,Line 3,Shaft,C,900,803,763,40,38.4,0,Setup error
+2026-10-31,Line 1,Bracket,A,800,789,771,18,42.3,30,Tool wear
+2026-10-31,Line 1,Gear Housing,B,800,763,746,17,48.1,60,Handling damage
+2026-10-31,Line 1,Gear Housing,C,1100,1034,1006,28,47.9,60,Machine fault
+2026-10-31,Line 2,Shaft,A,900,844,822,22,49.9,0,Handling damage
+2026-10-31,Line 2,Valve Body,B,900,875,841,34,50.6,15,Material defect
+2026-10-31,Line 2,Shaft,C,800,745,732,13,50.5,45,Machine fault
+2026-10-31,Line 3,Bracket,A,1100,961,913,48,49.2,15,Tool wear
+2026-10-31,Line 3,Bracket,B,1100,904,867,37,39.0,15,Material defect
+2026-10-31,Line 3,Valve Body,C,800,646,607,39,38.1,0,Material defect
+2026-11-02,Line 1,Gear Housing,A,800,861,851,10,45.7,0,Material defect
+2026-11-02,Line 1,Shaft,B,800,820,813,7,38.9,90,Setup error
+2026-11-02,Line 1,Gear Housing,C,1100,989,964,25,51.5,0,Material defect
+2026-11-02,Line 2,Valve Body,A,800,783,765,18,46.2,15,Material defect
+2026-11-02,Line 2,Shaft,B,1100,1056,1011,45,42.8,45,Tool wear
+2026-11-02,Line 2,Gear Housing,C,900,855,837,18,50.6,0,Machine fault
+2026-11-02,Line 3,Bracket,A,1100,1090,1034,56,48.5,15,Handling damage
+2026-11-02,Line 3,Bracket,B,1100,978,915,63,43.5,0,Tool wear
+2026-11-02,Line 3,Valve Body,C,1100,966,919,47,51.1,30,Tool wear
+2026-11-03,Line 1,Gear Housing,A,900,877,862,15,44.0,90,Setup error
+2026-11-03,Line 1,Valve Body,B,900,818,805,13,47.5,15,Material defect
+2026-11-03,Line 1,Shaft,C,1100,1114,1088,26,43.8,30,Tool wear
+2026-11-03,Line 2,Valve Body,A,800,641,630,11,39.6,0,Machine fault
+2026-11-03,Line 2,Valve Body,B,1100,941,917,24,43.0,90,Machine fault
+2026-11-03,Line 2,Shaft,C,1000,876,850,26,43.7,0,Material defect
+2026-11-03,Line 3,Gear Housing,A,900,812,775,37,50.3,45,Tool wear
+2026-11-03,Line 3,Shaft,B,900,815,775,40,51.7,60,Material defect
+2026-11-03,Line 3,Valve Body,C,1100,939,881,58,42.0,90,Tool wear
+2026-11-04,Line 1,Valve Body,A,1000,1008,988,20,49.4,0,Material defect
+2026-11-04,Line 1,Valve Body,B,800,777,757,20,41.4,45,Setup error
+2026-11-04,Line 1,Gear Housing,C,1000,919,891,28,43.3,45,Material defect
+2026-11-04,Line 2,Valve Body,A,800,728,717,11,40.9,90,Tool wear
+2026-11-04,Line 2,Valve Body,B,1100,981,958,23,40.0,0,Material defect
+2026-11-04,Line 2,Valve Body,C,1100,974,940,34,51.3,0,Machine fault
+2026-11-04,Line 3,Valve Body,A,1100,1003,951,52,48.1,0,Tool wear
+2026-11-04,Line 3,Valve Body,B,1000,927,871,56,50.2,30,Material defect
+2026-11-04,Line 3,Gear Housing,C,1100,908,860,48,45.0,90,Tool wear
+2026-11-05,Line 1,Gear Housing,A,800,834,824,10,49.0,90,Material defect
+2026-11-05,Line 1,Gear Housing,B,1100,1071,1049,22,41.2,60,Tool wear
+2026-11-05,Line 1,Shaft,C,1100,1064,1053,11,43.3,45,Material defect
+2026-11-05,Line 2,Shaft,A,1100,1070,1055,15,47.9,0,Tool wear
+2026-11-05,Line 2,Valve Body,B,900,860,835,25,42.4,90,Handling damage
+2026-11-05,Line 2,Gear Housing,C,1100,1095,1067,28,47.4,0,Machine fault
+2026-11-05,Line 3,Bracket,A,1100,940,897,43,38.1,45,Machine fault
+2026-11-05,Line 3,Shaft,B,1100,1000,945,55,43.0,0,Handling damage
+2026-11-05,Line 3,Shaft,C,800,665,634,31,50.1,90,Material defect
+2026-11-06,Line 1,Shaft,A,900,921,908,13,44.1,30,Material defect
+2026-11-06,Line 1,Gear Housing,B,1000,899,881,18,45.4,0,Material defect
+2026-11-06,Line 1,Gear Housing,C,1100,1085,1077,8,41.2,0,Machine fault
+2026-11-06,Line 2,Bracket,A,800,729,706,23,50.9,45,Setup error
+2026-11-06,Line 2,Shaft,B,1100,1044,1017,27,49.7,30,Material defect
+2026-11-06,Line 2,Shaft,C,900,879,846,33,41.1,0,Tool wear
+2026-11-06,Line 3,Gear Housing,A,1000,814,767,47,50.0,45,Tool wear
+2026-11-06,Line 3,Valve Body,B,800,707,674,33,47.4,15,Material defect
+2026-11-06,Line 3,Bracket,C,800,745,707,38,43.5,90,Tool wear
+2026-11-07,Line 1,Bracket,A,1100,997,980,17,51.6,0,Material defect
+2026-11-07,Line 1,Gear Housing,B,800,781,770,11,47.7,0,Setup error
+2026-11-07,Line 1,Bracket,C,900,891,875,16,40.9,0,Setup error
+2026-11-07,Line 2,Shaft,A,800,717,700,17,39.0,60,Tool wear
+2026-11-07,Line 2,Gear Housing,B,800,745,723,22,39.0,90,Setup error
+2026-11-07,Line 2,Shaft,C,1100,1007,975,32,45.4,0,Handling damage
+2026-11-07,Line 3,Valve Body,A,1000,829,788,41,39.9,60,Setup error
+2026-11-07,Line 3,Valve Body,B,1100,991,944,47,49.6,15,Tool wear
+2026-11-07,Line 3,Valve Body,C,800,736,683,53,44.3,0,Tool wear
+2026-11-09,Line 1,Shaft,A,900,860,857,3,42.8,0,Material defect
+2026-11-09,Line 1,Gear Housing,B,900,891,878,13,45.9,15,Tool wear
+2026-11-09,Line 1,Valve Body,C,1100,1051,1037,14,40.9,90,Setup error
+2026-11-09,Line 2,Shaft,A,1100,1025,994,31,50.0,60,Machine fault
+2026-11-09,Line 2,Shaft,B,900,847,821,26,48.1,0,Machine fault
+2026-11-09,Line 2,Valve Body,C,1000,917,900,17,51.6,60,Setup error
+2026-11-09,Line 3,Shaft,A,900,781,744,37,39.8,0,Material defect
+2026-11-09,Line 3,Gear Housing,B,800,709,672,37,44.2,90,Handling damage
+2026-11-09,Line 3,Shaft,C,900,748,709,39,45.7,90,Material defect
+2026-11-10,Line 1,Valve Body,A,800,738,715,23,44.8,0,Material defect
+2026-11-10,Line 1,Bracket,B,900,824,806,18,43.6,45,Machine fault
+2026-11-10,Line 1,Bracket,C,1000,853,833,20,40.7,60,Tool wear
+2026-11-10,Line 2,Shaft,A,800,802,773,29,44.1,0,Handling damage
+2026-11-10,Line 2,Valve Body,B,1000,1060,1051,9,38.7,60,Setup error
+2026-11-10,Line 2,Bracket,C,1000,912,897,15,44.0,60,Tool wear
+2026-11-10,Line 3,Shaft,A,900,715,677,38,47.3,0,Tool wear
+2026-11-10,Line 3,Bracket,B,1000,944,893,51,51.0,45,Tool wear
+2026-11-10,Line 3,Gear Housing,C,800,669,632,37,43.0,60,Machine fault
+2026-11-11,Line 1,Shaft,A,900,939,917,22,50.3,0,Setup error
+2026-11-11,Line 1,Bracket,B,800,780,773,7,51.3,90,Handling damage
+2026-11-11,Line 1,Valve Body,C,900,931,911,20,47.1,0,Tool wear
+2026-11-11,Line 2,Shaft,A,1100,1016,994,22,39.2,90,Handling damage
+2026-11-11,Line 2,Valve Body,B,1000,984,956,28,39.5,0,Handling damage
+2026-11-11,Line 2,Bracket,C,800,748,737,11,43.2,15,Handling damage
+2026-11-11,Line 3,Valve Body,A,1000,736,694,42,47.6,0,Material defect
+2026-11-11,Line 3,Valve Body,B,1100,949,903,46,46.3,45,Machine fault
+2026-11-11,Line 3,Bracket,C,1100,990,939,51,43.0,90,Tool wear
+2026-11-12,Line 1,Gear Housing,A,800,722,707,15,40.5,15,Handling damage
+2026-11-12,Line 1,Shaft,B,1100,1088,1081,7,49.8,90,Machine fault
+2026-11-12,Line 1,Bracket,C,900,896,888,8,39.9,45,Handling damage
+2026-11-12,Line 2,Bracket,A,800,742,725,17,43.3,0,Machine fault
+2026-11-12,Line 2,Valve Body,B,800,682,666,16,38.7,30,Material defect
+2026-11-12,Line 2,Shaft,C,1000,826,792,34,45.1,45,Material defect
+2026-11-12,Line 3,Gear Housing,A,1100,910,876,34,50.0,0,Tool wear
+2026-11-12,Line 3,Bracket,B,900,734,698,36,44.3,0,Material defect
+2026-11-12,Line 3,Bracket,C,1100,1071,1030,41,41.7,45,Material defect
+2026-11-13,Line 1,Gear Housing,A,800,754,746,8,44.2,90,Machine fault
+2026-11-13,Line 1,Gear Housing,B,1100,1045,1019,26,39.2,0,Machine fault
+2026-11-13,Line 1,Bracket,C,800,848,810,38,42.8,0,Handling damage
+2026-11-13,Line 2,Shaft,A,900,828,810,18,48.6,0,Handling damage
+2026-11-13,Line 2,Valve Body,B,900,849,825,24,39.9,60,Setup error
+2026-11-13,Line 2,Gear Housing,C,800,755,736,19,41.6,0,Handling damage
+2026-11-13,Line 3,Bracket,A,900,803,758,45,43.9,0,Setup error
+2026-11-13,Line 3,Shaft,B,1100,897,847,50,39.8,0,Tool wear
+2026-11-13,Line 3,Gear Housing,C,1100,869,815,54,39.7,0,Tool wear
+2026-11-14,Line 1,Shaft,A,800,755,743,12,44.5,45,Machine fault
+2026-11-14,Line 1,Shaft,B,800,809,782,27,39.3,45,Tool wear
+2026-11-14,Line 1,Gear Housing,C,1100,1060,1046,14,51.0,90,Machine fault
+2026-11-14,Line 2,Gear Housing,A,800,731,720,11,46.6,90,Tool wear
+2026-11-14,Line 2,Bracket,B,1100,977,937,40,42.8,45,Material defect
+2026-11-14,Line 2,Valve Body,C,1100,1008,960,48,39.8,0,Material defect
+2026-11-14,Line 3,Bracket,A,1100,944,899,45,42.3,45,Material defect
+2026-11-14,Line 3,Bracket,B,900,772,730,42,50.7,90,Tool wear
+2026-11-14,Line 3,Gear Housing,C,900,749,708,41,40.8,30,Handling damage
+2026-11-16,Line 1,Shaft,A,800,732,717,15,39.7,45,Tool wear
+2026-11-16,Line 1,Shaft,B,1000,887,869,18,50.2,15,Tool wear
+2026-11-16,Line 1,Valve Body,C,900,839,819,20,51.5,30,Tool wear
+2026-11-16,Line 2,Gear Housing,A,1100,1071,1046,25,42.5,45,Material defect
+2026-11-16,Line 2,Gear Housing,B,1000,898,883,15,43.8,90,Machine fault
+2026-11-16,Line 2,Valve Body,C,1100,1084,1050,34,39.4,15,Material defect
+2026-11-16,Line 3,Bracket,A,800,646,619,27,44.5,15,Handling damage
+2026-11-16,Line 3,Shaft,B,1000,931,881,50,49.6,30,Material defect
+2026-11-16,Line 3,Valve Body,C,900,692,653,39,43.4,15,Material defect
+2026-11-17,Line 1,Valve Body,A,900,933,919,14,48.1,45,Tool wear
+2026-11-17,Line 1,Valve Body,B,1100,1126,1115,11,45.1,30,Handling damage
+2026-11-17,Line 1,Bracket,C,800,790,778,12,39.7,0,Tool wear
+2026-11-17,Line 2,Bracket,A,800,774,755,19,39.9,30,Material defect
+2026-11-17,Line 2,Shaft,B,900,820,802,18,43.4,90,Tool wear
+2026-11-17,Line 2,Bracket,C,800,765,750,15,50.2,0,Tool wear
+2026-11-17,Line 3,Valve Body,A,1000,856,815,41,41.8,0,Machine fault
+2026-11-17,Line 3,Gear Housing,B,1100,936,885,51,38.0,0,Setup error
+2026-11-17,Line 3,Gear Housing,C,1000,819,770,49,49.6,15,Machine fault
+2026-11-18,Line 1,Bracket,A,1000,942,932,10,49.2,0,Handling damage
+2026-11-18,Line 1,Gear Housing,B,1000,1036,1011,25,45.8,30,Material defect
+2026-11-18,Line 1,Valve Body,C,900,778,766,12,45.1,15,Material defect
+2026-11-18,Line 2,Shaft,A,1000,955,921,34,38.7,0,Machine fault
+2026-11-18,Line 2,Valve Body,B,1100,984,947,37,39.9,0,Tool wear
+2026-11-18,Line 2,Shaft,C,800,722,698,24,43.6,90,Machine fault
+2026-11-18,Line 3,Valve Body,A,1000,885,844,41,42.9,0,Tool wear
+2026-11-18,Line 3,Valve Body,B,1100,920,867,53,47.6,0,Material defect
+2026-11-18,Line 3,Gear Housing,C,1000,893,853,40,49.2,45,Tool wear
+2026-11-19,Line 1,Bracket,A,800,734,725,9,42.0,0,Setup error
+2026-11-19,Line 1,Gear Housing,B,800,874,852,22,41.2,45,Tool wear
+2026-11-19,Line 1,Shaft,C,800,835,817,18,47.4,15,Tool wear
+2026-11-19,Line 2,Bracket,A,1100,1052,1025,27,38.9,0,Tool wear
+2026-11-19,Line 2,Gear Housing,B,1000,925,895,30,46.1,15,Material defect
+2026-11-19,Line 2,Shaft,C,800,689,678,11,39.1,15,Tool wear
+2026-11-19,Line 3,Shaft,A,1100,946,892,54,42.2,45,Tool wear
+2026-11-19,Line 3,Gear Housing,B,1100,978,929,49,49.8,0,Material defect
+2026-11-19,Line 3,Shaft,C,900,798,744,54,38.8,90,Machine fault
+2026-11-20,Line 1,Valve Body,A,800,779,767,12,43.8,0,Tool wear
+2026-11-20,Line 1,Gear Housing,B,1000,1058,1041,17,44.6,0,Material defect
+2026-11-20,Line 1,Valve Body,C,1100,1081,1080,1,47.8,60,Tool wear
+2026-11-20,Line 2,Valve Body,A,1000,905,889,16,39.4,45,Handling damage
+2026-11-20,Line 2,Valve Body,B,900,730,707,23,50.2,45,Machine fault
+2026-11-20,Line 2,Shaft,C,800,788,770,18,49.9,90,Material defect
+2026-11-20,Line 3,Bracket,A,900,828,783,45,42.2,45,Handling damage
+2026-11-20,Line 3,Gear Housing,B,1000,853,806,47,38.9,60,Material defect
+2026-11-20,Line 3,Bracket,C,1000,810,768,42,41.3,30,Tool wear
+2026-11-21,Line 1,Valve Body,A,1100,1084,1066,18,39.9,0,Tool wear
+2026-11-21,Line 1,Bracket,B,1000,1009,988,21,41.7,0,Material defect
+2026-11-21,Line 1,Shaft,C,800,819,807,12,38.9,15,Material defect
+2026-11-21,Line 2,Bracket,A,1000,974,949,25,51.6,15,Tool wear
+2026-11-21,Line 2,Shaft,B,1000,988,974,14,39.7,60,Tool wear
+2026-11-21,Line 2,Valve Body,C,1100,1021,985,36,42.1,45,Handling damage
+2026-11-21,Line 3,Valve Body,A,900,750,705,45,42.5,0,Tool wear
+2026-11-21,Line 3,Gear Housing,B,1000,901,847,54,42.4,0,Setup error
+2026-11-21,Line 3,Gear Housing,C,1000,889,834,55,44.6,45,Tool wear
+2026-11-23,Line 1,Shaft,A,1000,1000,989,11,46.9,90,Tool wear
+2026-11-23,Line 1,Valve Body,B,900,886,873,13,40.1,0,Machine fault
+2026-11-23,Line 1,Valve Body,C,1000,985,969,16,50.8,15,Material defect
+2026-11-23,Line 2,Gear Housing,A,900,798,764,34,42.4,90,Machine fault
+2026-11-23,Line 2,Shaft,B,800,758,731,27,46.7,30,Machine fault
+2026-11-23,Line 2,Gear Housing,C,1100,956,919,37,46.3,45,Setup error
+2026-11-23,Line 3,Gear Housing,A,1000,835,796,39,47.5,90,Machine fault
+2026-11-23,Line 3,Bracket,B,900,728,686,42,51.4,45,Material defect
+2026-11-23,Line 3,Shaft,C,900,755,706,49,46.1,60,Material defect
+2026-11-24,Line 1,Bracket,A,1000,944,922,22,49.1,60,Setup error
+2026-11-24,Line 1,Bracket,B,1000,947,924,23,44.3,0,Material defect
+2026-11-24,Line 1,Gear Housing,C,800,825,814,11,49.5,0,Machine fault
+2026-11-24,Line 2,Valve Body,A,1000,929,893,36,48.3,0,Material defect
+2026-11-24,Line 2,Valve Body,B,1100,985,956,29,44.0,15,Tool wear
+2026-11-24,Line 2,Shaft,C,1100,1027,993,34,46.8,0,Machine fault
+2026-11-24,Line 3,Valve Body,A,1100,981,931,50,41.5,0,Material defect
+2026-11-24,Line 3,Gear Housing,B,800,701,673,28,50.4,30,Tool wear
+2026-11-24,Line 3,Gear Housing,C,900,764,728,36,44.3,0,Tool wear
+2026-11-25,Line 1,Shaft,A,1100,1080,1065,15,39.6,0,Handling damage
+2026-11-25,Line 1,Bracket,B,800,813,803,10,48.8,30,Material defect
+2026-11-25,Line 1,Bracket,C,800,746,744,2,45.7,60,Tool wear
+2026-11-25,Line 2,Bracket,A,1100,1106,1078,28,44.4,0,Setup error
+2026-11-25,Line 2,Bracket,B,800,695,686,9,50.6,90,Tool wear
+2026-11-25,Line 2,Valve Body,C,1000,885,862,23,51.5,45,Machine fault
+2026-11-25,Line 3,Valve Body,A,1100,1034,993,41,46.8,60,Material defect
+2026-11-25,Line 3,Bracket,B,900,879,834,45,42.5,15,Material defect
+2026-11-25,Line 3,Valve Body,C,800,703,672,31,40.3,0,Tool wear
+2026-11-26,Line 1,Bracket,A,1100,1068,1040,28,47.2,0,Handling damage
+2026-11-26,Line 1,Gear Housing,B,900,814,794,20,42.5,15,Material defect
+2026-11-26,Line 1,Bracket,C,800,798,792,6,47.9,15,Tool wear
+2026-11-26,Line 2,Shaft,A,900,855,844,11,48.0,0,Setup error
+2026-11-26,Line 2,Valve Body,B,1100,900,873,27,41.9,90,Material defect
+2026-11-26,Line 2,Gear Housing,C,900,843,821,22,43.2,30,Material defect
+2026-11-26,Line 3,Bracket,A,1000,842,799,43,44.6,15,Material defect
+2026-11-26,Line 3,Shaft,B,900,828,796,32,38.1,0,Material defect
+2026-11-26,Line 3,Valve Body,C,1100,913,873,40,44.0,90,Machine fault
+2026-11-27,Line 1,Bracket,A,800,810,792,18,44.4,30,Material defect
+2026-11-27,Line 1,Bracket,B,1000,986,968,18,50.6,90,Tool wear
+2026-11-27,Line 1,Shaft,C,1000,983,959,24,38.7,0,Material defect
+2026-11-27,Line 2,Bracket,A,800,723,702,21,46.0,0,Setup error
+2026-11-27,Line 2,Shaft,B,900,842,825,17,49.3,45,Tool wear
+2026-11-27,Line 2,Valve Body,C,1000,851,830,21,50.8,0,Machine fault
+2026-11-27,Line 3,Shaft,A,1000,835,784,51,42.7,30,Material defect
+2026-11-27,Line 3,Valve Body,B,800,732,708,24,45.5,45,Material defect
+2026-11-27,Line 3,Valve Body,C,900,821,777,44,44.1,0,Material defect
+2026-11-28,Line 1,Shaft,A,1100,1151,1130,21,45.5,0,Handling damage
+2026-11-28,Line 1,Gear Housing,B,1000,929,915,14,43.5,90,Tool wear
+2026-11-28,Line 1,Valve Body,C,1100,1025,1008,17,48.7,60,Tool wear
+2026-11-28,Line 2,Shaft,A,1100,1016,992,24,48.6,30,Material defect
+2026-11-28,Line 2,Shaft,B,900,816,798,18,42.9,0,Tool wear
+2026-11-28,Line 2,Valve Body,C,1100,959,931,28,50.1,60,Tool wear
+2026-11-28,Line 3,Gear Housing,A,1100,980,942,38,50.8,60,Tool wear
+2026-11-28,Line 3,Valve Body,B,800,682,648,34,49.6,0,Tool wear
+2026-11-28,Line 3,Shaft,C,900,703,663,40,49.7,45,Machine fault
+2026-11-30,Line 1,Bracket,A,900,816,802,14,49.6,60,Material defect
+2026-11-30,Line 1,Bracket,B,800,794,779,15,44.6,30,Tool wear
+2026-11-30,Line 1,Gear Housing,C,900,846,827,19,51.8,90,Material defect
+2026-11-30,Line 2,Shaft,A,900,855,831,24,38.4,0,Setup error
+2026-11-30,Line 2,Shaft,B,800,740,714,26,47.8,0,Material defect
+2026-11-30,Line 2,Valve Body,C,800,675,660,15,41.0,45,Setup error
+2026-11-30,Line 3,Shaft,A,900,785,741,44,44.1,30,Machine fault
+2026-11-30,Line 3,Gear Housing,B,900,771,743,28,42.2,60,Tool wear
+2026-11-30,Line 3,Valve Body,C,1100,906,869,37,40.1,0,Tool wear
+2026-12-01,Line 1,Gear Housing,A,1000,954,944,10,41.0,0,Material defect
+2026-12-01,Line 1,Gear Housing,B,1000,973,959,14,49.1,15,Tool wear
+2026-12-01,Line 1,Valve Body,C,1000,965,955,10,47.0,0,Material defect
+2026-12-01,Line 2,Gear Housing,A,900,886,849,37,41.5,30,Setup error
+2026-12-01,Line 2,Shaft,B,1100,1016,1005,11,46.1,60,Machine fault
+2026-12-01,Line 2,Shaft,C,900,828,812,16,44.1,0,Tool wear
+2026-12-01,Line 3,Bracket,A,1100,952,906,46,44.7,90,Material defect
+2026-12-01,Line 3,Gear Housing,B,1100,969,928,41,44.8,30,Material defect
+2026-12-01,Line 3,Shaft,C,1000,852,807,45,48.3,30,Tool wear
+2026-12-02,Line 1,Shaft,A,900,855,838,17,49.3,60,Setup error
+2026-12-02,Line 1,Valve Body,B,1000,954,934,20,48.6,30,Setup error
+2026-12-02,Line 1,Shaft,C,800,790,785,5,38.4,45,Tool wear
+2026-12-02,Line 2,Shaft,A,900,854,834,20,48.1,45,Tool wear
+2026-12-02,Line 2,Bracket,B,800,802,774,28,41.3,30,Tool wear
+2026-12-02,Line 2,Valve Body,C,900,846,822,24,43.3,60,Material defect
+2026-12-02,Line 3,Gear Housing,A,1100,813,773,40,51.6,0,Tool wear
+2026-12-02,Line 3,Shaft,B,1000,893,844,49,39.3,0,Material defect
+2026-12-02,Line 3,Bracket,C,900,770,733,37,49.9,15,Setup error
+2026-12-03,Line 1,Gear Housing,A,800,762,751,11,46.3,30,Handling damage
+2026-12-03,Line 1,Gear Housing,B,1000,1005,987,18,46.1,15,Material defect
+2026-12-03,Line 1,Gear Housing,C,900,905,888,17,51.0,60,Material defect
+2026-12-03,Line 2,Gear Housing,A,1100,1035,1020,15,40.4,0,Handling damage
+2026-12-03,Line 2,Bracket,B,800,637,621,16,48.5,30,Tool wear
+2026-12-03,Line 2,Bracket,C,900,826,805,21,51.3,60,Tool wear
+2026-12-03,Line 3,Bracket,A,900,700,664,36,38.9,0,Machine fault
+2026-12-03,Line 3,Shaft,B,900,719,686,33,49.1,45,Setup error
+2026-12-03,Line 3,Gear Housing,C,1000,856,804,52,48.5,15,Material defect
+2026-12-04,Line 1,Valve Body,A,800,759,753,6,45.2,45,Material defect
+2026-12-04,Line 1,Valve Body,B,800,759,741,18,39.6,45,Handling damage
+2026-12-04,Line 1,Valve Body,C,1000,1011,1003,8,49.9,0,Material defect
+2026-12-04,Line 2,Bracket,A,1100,1052,1021,31,47.3,0,Material defect
+2026-12-04,Line 2,Valve Body,B,800,757,733,24,47.2,0,Setup error
+2026-12-04,Line 2,Shaft,C,1100,940,925,15,51.9,15,Material defect
+2026-12-04,Line 3,Valve Body,A,900,810,760,50,40.3,15,Tool wear
+2026-12-04,Line 3,Bracket,B,1100,975,922,53,40.0,15,Tool wear
+2026-12-04,Line 3,Valve Body,C,800,692,654,38,46.6,0,Handling damage
+2026-12-05,Line 1,Shaft,A,800,774,754,20,42.6,30,Material defect
+2026-12-05,Line 1,Gear Housing,B,800,867,852,15,43.5,30,Material defect
+2026-12-05,Line 1,Valve Body,C,1100,970,955,15,40.3,0,Tool wear
+2026-12-05,Line 2,Gear Housing,A,1100,978,958,20,46.4,90,Tool wear
+2026-12-05,Line 2,Shaft,B,1000,957,924,33,42.7,45,Tool wear
+2026-12-05,Line 2,Bracket,C,800,767,743,24,39.9,15,Tool wear
+2026-12-05,Line 3,Valve Body,A,1000,895,837,58,39.4,45,Material defect
+2026-12-05,Line 3,Shaft,B,1000,934,893,41,43.2,90,Tool wear
+2026-12-05,Line 3,Shaft,C,800,707,664,43,44.9,30,Handling damage
+2026-12-07,Line 1,Shaft,A,1000,871,856,15,44.9,60,Material defect
+2026-12-07,Line 1,Gear Housing,B,800,854,842,12,47.6,0,Material defect
+2026-12-07,Line 1,Bracket,C,900,829,811,18,51.8,60,Material defect
+2026-12-07,Line 2,Shaft,A,1100,1116,1087,29,47.4,0,Machine fault
+2026-12-07,Line 2,Bracket,B,1000,902,879,23,42.3,0,Machine fault
+2026-12-07,Line 2,Shaft,C,1100,1000,971,29,46.7,0,Material defect
+2026-12-07,Line 3,Bracket,A,1100,1049,982,67,39.1,0,Setup error
+2026-12-07,Line 3,Valve Body,B,900,778,744,34,45.8,90,Tool wear
+2026-12-07,Line 3,Gear Housing,C,800,644,620,24,50.3,90,Material defect
+2026-12-08,Line 1,Bracket,A,800,772,758,14,42.6,0,Tool wear
+2026-12-08,Line 1,Gear Housing,B,1000,999,991,8,40.1,0,Material defect
+2026-12-08,Line 1,Shaft,C,1100,1028,1014,14,39.4,90,Material defect
+2026-12-08,Line 2,Bracket,A,1000,939,909,30,42.0,15,Setup error
+2026-12-08,Line 2,Shaft,B,1000,1000,966,34,50.3,15,Setup error
+2026-12-08,Line 2,Valve Body,C,900,786,769,17,42.8,0,Setup error
+2026-12-08,Line 3,Gear Housing,A,1100,979,917,62,41.8,45,Tool wear
+2026-12-08,Line 3,Shaft,B,900,818,772,46,48.7,15,Material defect
+2026-12-08,Line 3,Gear Housing,C,1000,944,896,48,38.7,90,Tool wear
+2026-12-09,Line 1,Bracket,A,900,858,840,18,45.3,0,Machine fault
+2026-12-09,Line 1,Bracket,B,1000,931,910,21,44.3,60,Setup error
+2026-12-09,Line 1,Valve Body,C,800,832,815,17,41.1,15,Material defect
+2026-12-09,Line 2,Bracket,A,900,893,863,30,39.8,15,Material defect
+2026-12-09,Line 2,Shaft,B,800,771,752,19,38.3,30,Tool wear
+2026-12-09,Line 2,Bracket,C,800,719,691,28,39.1,90,Handling damage
+2026-12-09,Line 3,Shaft,A,900,851,813,38,46.4,30,Handling damage
+2026-12-09,Line 3,Gear Housing,B,1100,911,879,32,38.5,60,Machine fault
+2026-12-09,Line 3,Bracket,C,900,807,769,38,41.0,0,Machine fault
+2026-12-10,Line 1,Valve Body,A,1100,1019,1000,19,43.8,15,Material defect
+2026-12-10,Line 1,Bracket,B,1000,921,905,16,46.4,30,Machine fault
+2026-12-10,Line 1,Bracket,C,1100,1031,1021,10,44.2,60,Setup error
+2026-12-10,Line 2,Bracket,A,1100,1059,1028,31,39.0,15,Machine fault
+2026-12-10,Line 2,Gear Housing,B,1100,1100,1047,53,48.7,0,Tool wear
+2026-12-10,Line 2,Valve Body,C,1000,954,935,19,45.0,45,Tool wear
+2026-12-10,Line 3,Valve Body,A,1100,986,932,54,44.6,30,Tool wear
+2026-12-10,Line 3,Gear Housing,B,900,797,752,45,48.7,60,Material defect
+2026-12-10,Line 3,Gear Housing,C,1000,800,762,38,42.8,30,Handling damage
+2026-12-11,Line 1,Valve Body,A,800,717,708,9,43.3,60,Machine fault
+2026-12-11,Line 1,Bracket,B,800,801,792,9,44.5,30,Tool wear
+2026-12-11,Line 1,Shaft,C,800,734,727,7,41.2,90,Handling damage
+2026-12-11,Line 2,Gear Housing,A,800,683,665,18,40.2,45,Tool wear
+2026-12-11,Line 2,Shaft,B,900,835,814,21,49.9,15,Handling damage
+2026-12-11,Line 2,Shaft,C,900,753,738,15,44.9,45,Tool wear
+2026-12-11,Line 3,Valve Body,A,900,794,758,36,49.6,0,Machine fault
+2026-12-11,Line 3,Shaft,B,1100,973,929,44,51.2,45,Setup error
+2026-12-11,Line 3,Gear Housing,C,1100,898,845,53,50.4,45,Tool wear
+2026-12-12,Line 1,Gear Housing,A,1000,974,955,19,44.8,15,Machine fault
+2026-12-12,Line 1,Bracket,B,1100,945,934,11,46.6,45,Machine fault
+2026-12-12,Line 1,Bracket,C,1000,953,949,4,49.9,0,Material defect
+2026-12-12,Line 2,Shaft,A,1000,922,892,30,39.9,0,Handling damage
+2026-12-12,Line 2,Bracket,B,1000,886,865,21,42.9,15,Material defect
+2026-12-12,Line 2,Gear Housing,C,800,703,679,24,47.4,60,Tool wear
+2026-12-12,Line 3,Shaft,A,1000,858,825,33,38.5,60,Machine fault
+2026-12-12,Line 3,Valve Body,B,900,880,827,53,49.2,45,Tool wear
+2026-12-12,Line 3,Valve Body,C,900,741,706,35,38.9,60,Machine fault
+2026-12-14,Line 1,Bracket,A,1100,964,937,27,47.4,45,Material defect
+2026-12-14,Line 1,Shaft,B,900,844,837,7,49.1,15,Tool wear
+2026-12-14,Line 1,Gear Housing,C,900,906,889,17,43.4,15,Setup error
+2026-12-14,Line 2,Valve Body,A,1100,1106,1076,30,48.5,0,Tool wear
+2026-12-14,Line 2,Shaft,B,1000,966,934,32,39.8,30,Tool wear
+2026-12-14,Line 2,Bracket,C,900,794,775,19,51.0,0,Material defect
+2026-12-14,Line 3,Valve Body,A,800,641,609,32,45.2,0,Tool wear
+2026-12-14,Line 3,Gear Housing,B,1000,814,781,33,48.3,0,Setup error
+2026-12-14,Line 3,Valve Body,C,1100,913,872,41,38.7,45,Tool wear
+2026-12-15,Line 1,Shaft,A,800,796,781,15,45.8,0,Tool wear
+2026-12-15,Line 1,Valve Body,B,1000,1013,998,15,41.7,90,Machine fault
+2026-12-15,Line 1,Valve Body,C,1100,1102,1086,16,43.1,0,Material defect
+2026-12-15,Line 2,Bracket,A,1000,924,886,38,41.2,45,Setup error
+2026-12-15,Line 2,Gear Housing,B,1000,981,957,24,42.5,0,Material defect
+2026-12-15,Line 2,Bracket,C,800,804,783,21,40.7,15,Machine fault
+2026-12-15,Line 3,Bracket,A,1100,1005,957,48,46.4,45,Tool wear
+2026-12-15,Line 3,Gear Housing,B,1000,907,859,48,38.3,45,Setup error
+2026-12-15,Line 3,Bracket,C,1100,939,907,32,40.1,45,Tool wear
+2026-12-16,Line 1,Valve Body,A,1100,954,938,16,41.5,45,Setup error
+2026-12-16,Line 1,Shaft,B,1000,917,904,13,46.7,0,Machine fault
+2026-12-16,Line 1,Bracket,C,800,797,781,16,41.6,15,Material defect
+2026-12-16,Line 2,Gear Housing,A,800,824,809,15,45.9,90,Machine fault
+2026-12-16,Line 2,Valve Body,B,800,701,679,22,46.1,0,Tool wear
+2026-12-16,Line 2,Valve Body,C,1100,1073,1042,31,38.5,60,Tool wear
+2026-12-16,Line 3,Shaft,A,1000,910,867,43,48.3,15,Machine fault
+2026-12-16,Line 3,Valve Body,B,900,857,815,42,43.1,30,Tool wear
+2026-12-16,Line 3,Bracket,C,1100,905,855,50,51.6,0,Tool wear
+2026-12-17,Line 1,Gear Housing,A,1100,934,926,8,40.6,60,Material defect
+2026-12-17,Line 1,Shaft,B,900,893,887,6,48.3,0,Machine fault
+2026-12-17,Line 1,Bracket,C,900,923,923,0,45.7,45,None
+2026-12-17,Line 2,Shaft,A,1100,968,945,23,47.6,60,Tool wear
+2026-12-17,Line 2,Valve Body,B,900,792,775,17,48.2,30,Setup error
+2026-12-17,Line 2,Valve Body,C,1000,970,948,22,38.9,0,Tool wear
+2026-12-17,Line 3,Gear Housing,A,1100,902,854,48,47.6,15,Setup error
+2026-12-17,Line 3,Gear Housing,B,800,664,631,33,48.8,15,Tool wear
+2026-12-17,Line 3,Gear Housing,C,900,773,721,52,48.7,90,Tool wear
+2026-12-18,Line 1,Gear Housing,A,1100,1002,973,29,47.4,15,Setup error
+2026-12-18,Line 1,Bracket,B,800,750,727,23,43.9,30,Machine fault
+2026-12-18,Line 1,Bracket,C,800,744,731,13,40.2,0,Material defect
+2026-12-18,Line 2,Bracket,A,900,819,802,17,38.3,45,Tool wear
+2026-12-18,Line 2,Gear Housing,B,1100,1045,1027,18,48.8,45,Setup error
+2026-12-18,Line 2,Shaft,C,800,742,730,12,45.3,15,Tool wear
+2026-12-18,Line 3,Shaft,A,1000,874,828,46,48.8,0,Tool wear
+2026-12-18,Line 3,Valve Body,B,1000,786,745,41,49.2,15,Tool wear
+2026-12-18,Line 3,Gear Housing,C,900,838,787,51,50.3,45,Machine fault
+2026-12-19,Line 1,Valve Body,A,800,827,813,14,39.9,60,Setup error
+2026-12-19,Line 1,Gear Housing,B,800,746,735,11,47.1,0,Setup error
+2026-12-19,Line 1,Valve Body,C,1100,964,944,20,46.3,90,Material defect
+2026-12-19,Line 2,Gear Housing,A,1100,1008,999,9,47.5,30,Handling damage
+2026-12-19,Line 2,Valve Body,B,800,736,713,23,39.1,0,Setup error
+2026-12-19,Line 2,Shaft,C,800,675,656,19,40.5,0,Tool wear
+2026-12-19,Line 3,Bracket,A,900,732,697,35,45.0,30,Material defect
+2026-12-19,Line 3,Shaft,B,800,714,677,37,46.9,0,Material defect
+2026-12-19,Line 3,Valve Body,C,800,655,619,36,51.9,90,Machine fault
+2026-12-21,Line 1,Bracket,A,900,804,797,7,46.6,15,Material defect
+2026-12-21,Line 1,Gear Housing,B,800,732,716,16,46.3,0,Tool wear
+2026-12-21,Line 1,Gear Housing,C,1000,1004,984,20,48.2,90,Setup error
+2026-12-21,Line 2,Gear Housing,A,800,727,709,18,47.4,0,Tool wear
+2026-12-21,Line 2,Gear Housing,B,1100,1030,1002,28,46.8,60,Tool wear
+2026-12-21,Line 2,Valve Body,C,1000,952,929,23,45.8,0,Material defect
+2026-12-21,Line 3,Bracket,A,1000,864,798,66,41.3,90,Machine fault
+2026-12-21,Line 3,Bracket,B,800,623,588,35,40.5,0,Material defect
+2026-12-21,Line 3,Gear Housing,C,1000,831,780,51,46.3,0,Tool wear
+2026-12-22,Line 1,Gear Housing,A,1000,993,989,4,48.0,0,Tool wear
+2026-12-22,Line 1,Valve Body,B,1000,925,909,16,49.3,90,Setup error
+2026-12-22,Line 1,Gear Housing,C,900,789,772,17,45.4,30,Handling damage
+2026-12-22,Line 2,Bracket,A,800,676,652,24,38.2,45,Material defect
+2026-12-22,Line 2,Bracket,B,800,748,737,11,50.0,0,Setup error
+2026-12-22,Line 2,Gear Housing,C,900,804,778,26,39.2,0,Tool wear
+2026-12-22,Line 3,Gear Housing,A,800,720,684,36,38.5,45,Machine fault
+2026-12-22,Line 3,Valve Body,B,1100,924,875,49,42.0,15,Machine fault
+2026-12-22,Line 3,Bracket,C,1000,879,830,49,45.1,45,Material defect
+2026-12-23,Line 1,Gear Housing,A,1100,1130,1104,26,50.2,15,Machine fault
+2026-12-23,Line 1,Valve Body,B,1100,1134,1121,13,41.0,15,Tool wear
+2026-12-23,Line 1,Shaft,C,900,846,830,16,43.4,90,Handling damage
+2026-12-23,Line 2,Valve Body,A,1100,981,950,31,47.8,45,Tool wear
+2026-12-23,Line 2,Valve Body,B,900,905,891,14,41.7,0,Handling damage
+2026-12-23,Line 2,Gear Housing,C,1000,928,908,20,44.7,30,Material defect
+2026-12-23,Line 3,Gear Housing,A,900,767,732,35,47.1,0,Material defect
+2026-12-23,Line 3,Valve Body,B,900,748,717,31,41.0,0,Machine fault
+2026-12-23,Line 3,Valve Body,C,1100,902,868,34,51.8,15,Tool wear
+2026-12-24,Line 1,Bracket,A,800,715,703,12,38.8,90,Tool wear
+2026-12-24,Line 1,Shaft,B,900,854,829,25,41.5,0,Tool wear
+2026-12-24,Line 1,Shaft,C,900,939,925,14,44.6,30,Material defect
+2026-12-24,Line 2,Shaft,A,900,871,861,10,45.3,60,Machine fault
+2026-12-24,Line 2,Valve Body,B,1100,1050,1013,37,43.4,90,Material defect
+2026-12-24,Line 2,Valve Body,C,900,818,793,25,44.0,60,Machine fault
+2026-12-24,Line 3,Valve Body,A,1100,967,910,57,44.1,0,Setup error
+2026-12-24,Line 3,Valve Body,B,800,632,608,24,50.2,45,Handling damage
+2026-12-24,Line 3,Valve Body,C,1000,838,804,34,47.1,15,Setup error
+2026-12-25,Line 1,Gear Housing,A,1000,885,875,10,48.2,30,Handling damage
+2026-12-25,Line 1,Shaft,B,1000,911,902,9,46.1,0,Handling damage
+2026-12-25,Line 1,Shaft,C,1000,1007,984,23,51.1,0,Tool wear
+2026-12-25,Line 2,Gear Housing,A,900,886,862,24,41.7,45,Handling damage
+2026-12-25,Line 2,Bracket,B,1100,1026,1001,25,39.6,90,Material defect
+2026-12-25,Line 2,Valve Body,C,1100,1130,1092,38,39.4,0,Tool wear
+2026-12-25,Line 3,Bracket,A,800,639,602,37,44.2,45,Material defect
+2026-12-25,Line 3,Bracket,B,900,790,747,43,44.5,30,Setup error
+2026-12-25,Line 3,Gear Housing,C,1100,865,818,47,38.7,0,Material defect
+2026-12-26,Line 1,Bracket,A,1100,1040,1011,29,41.2,0,Tool wear
+2026-12-26,Line 1,Bracket,B,1100,1102,1078,24,39.8,30,Tool wear
+2026-12-26,Line 1,Gear Housing,C,800,765,753,12,47.3,45,Tool wear
+2026-12-26,Line 2,Valve Body,A,900,842,814,28,47.8,0,Tool wear
+2026-12-26,Line 2,Valve Body,B,900,768,744,24,39.1,90,Setup error
+2026-12-26,Line 2,Gear Housing,C,1100,1093,1078,15,48.8,45,Setup error
+2026-12-26,Line 3,Gear Housing,A,1100,1014,966,48,47.2,30,Material defect
+2026-12-26,Line 3,Valve Body,B,1000,885,836,49,43.8,0,Setup error
+2026-12-26,Line 3,Bracket,C,1000,861,809,52,40.3,15,Tool wear
+2026-12-28,Line 1,Bracket,A,1100,996,990,6,42.0,15,Machine fault
+2026-12-28,Line 1,Gear Housing,B,1100,1119,1111,8,49.8,45,Material defect
+2026-12-28,Line 1,Shaft,C,1100,1083,1071,12,39.7,15,Material defect
+2026-12-28,Line 2,Shaft,A,900,826,797,29,50.4,0,Tool wear
+2026-12-28,Line 2,Bracket,B,1000,975,943,32,49.6,0,Tool wear
+2026-12-28,Line 2,Bracket,C,1000,855,839,16,43.6,30,Tool wear
+2026-12-28,Line 3,Bracket,A,1000,752,705,47,51.4,15,Material defect
+2026-12-28,Line 3,Valve Body,B,1000,928,873,55,45.4,60,Setup error
+2026-12-28,Line 3,Valve Body,C,900,799,756,43,50.5,45,Tool wear
+2026-12-29,Line 1,Valve Body,A,900,869,851,18,43.6,90,Tool wear
+2026-12-29,Line 1,Bracket,B,800,772,757,15,41.8,0,Tool wear
+2026-12-29,Line 1,Shaft,C,900,823,798,25,43.7,60,Tool wear
+2026-12-29,Line 2,Valve Body,A,900,770,752,18,41.0,90,Tool wear
+2026-12-29,Line 2,Valve Body,B,800,737,724,13,39.2,15,Tool wear
+2026-12-29,Line 2,Valve Body,C,1100,957,934,23,48.7,45,Handling damage
+2026-12-29,Line 3,Shaft,A,800,669,645,24,46.7,0,Material defect
+2026-12-29,Line 3,Gear Housing,B,1100,802,762,40,51.5,15,Tool wear
+2026-12-29,Line 3,Gear Housing,C,800,728,692,36,50.6,30,Tool wear
+2026-12-30,Line 1,Valve Body,A,1100,1021,1011,10,46.3,0,Machine fault
+2026-12-30,Line 1,Shaft,B,900,925,906,19,40.9,90,Tool wear
+2026-12-30,Line 1,Gear Housing,C,900,901,899,2,40.3,90,Machine fault
+2026-12-30,Line 2,Shaft,A,1100,1062,1025,37,47.2,15,Material defect
+2026-12-30,Line 2,Bracket,B,1100,1002,970,32,39.3,30,Tool wear
+2026-12-30,Line 2,Valve Body,C,1100,1011,984,27,38.1,60,Tool wear
+2026-12-30,Line 3,Shaft,A,800,735,701,34,41.9,90,Machine fault
+2026-12-30,Line 3,Gear Housing,B,900,742,702,40,44.6,45,Material defect
+2026-12-30,Line 3,Bracket,C,800,593,550,43,46.6,0,Machine fault
+2026-12-31,Line 1,Bracket,A,800,753,729,24,43.9,0,Handling damage
+2026-12-31,Line 1,Shaft,B,1100,1082,1078,4,51.6,0,Setup error
+2026-12-31,Line 1,Bracket,C,800,803,786,17,42.0,15,Handling damage
+2026-12-31,Line 2,Bracket,A,1100,1100,1075,25,41.4,0,Machine fault
+2026-12-31,Line 2,Valve Body,B,1000,961,941,20,39.9,90,Material defect
+2026-12-31,Line 2,Gear Housing,C,1100,997,973,24,43.0,60,Material defect
+2026-12-31,Line 3,Shaft,A,1000,940,888,52,49.1,0,Tool wear
+2026-12-31,Line 3,Valve Body,B,900,731,695,36,42.2,0,Handling damage
+2026-12-31,Line 3,Gear Housing,C,1000,801,758,43,51.9,15,Material defect
