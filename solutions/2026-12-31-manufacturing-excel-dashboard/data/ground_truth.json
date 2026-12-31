@@ -1,0 +1,39 @@
+{
+  "messy_rows": 747,
+  "clean_rows": 711,
+  "reject_rows": 36,
+  "duplicate_rejects": 18,
+  "planned": 678400,
+  "produced": 621632,
+  "good": 602262,
+  "scrap": 19370,
+  "scrap_pct": 3.12,
+  "attainment_pct": 91.63,
+  "labour_hours": 31882.2,
+  "good_per_labour_hour": 18.89,
+  "downtime_hours": 382.8,
+  "by_line": {
+    "Line 1": {
+      "produced": 214777,
+      "scrap": 3653,
+      "scrap_pct": 1.7
+    },
+    "Line 2": {
+      "produced": 210536,
+      "scrap": 5600,
+      "scrap_pct": 2.66
+    },
+    "Line 3": {
+      "produced": 196319,
+      "scrap": 10117,
+      "scrap_pct": 5.15
+    }
+  },
+  "scrap_pareto": {
+    "Tool wear": 6622,
+    "Material defect": 5088,
+    "Machine fault": 2998,
+    "Setup error": 2854,
+    "Handling damage": 1808
+  }
+}
