@@ -1,0 +1,55 @@
+{
+  "messy_rows": 776,
+  "clean_rows": 741,
+  "reject_rows": 35,
+  "reject_reasons": {
+    "non-positive amount": 4,
+    "invalid payment date": 4,
+    "duplicate row": 18,
+    "missing amount": 6,
+    "missing/unknown client": 3
+  },
+  "total_collected_inr": 14281222.34,
+  "payment_count": 741,
+  "average_payment_inr": 19272.9,
+  "largest_payment_inr": 117608.25,
+  "top_client": "Meera Retail",
+  "top_client_inr": 1960707.11,
+  "best_month": "2026-11",
+  "best_month_inr": 1527585.62,
+  "by_month_inr": {
+    "2026-01": 991994.65,
+    "2026-02": 1145559.25,
+    "2026-03": 1231872.59,
+    "2026-04": 1071095.69,
+    "2026-05": 1245695.76,
+    "2026-06": 854485.04,
+    "2026-07": 961654.6,
+    "2026-08": 1365160.52,
+    "2026-09": 1465829.39,
+    "2026-10": 895943.61,
+    "2026-11": 1527585.62,
+    "2026-12": 1524345.62
+  },
+  "by_client_inr": {
+    "Aarav Traders": 1570340.92,
+    "Anita Jewels": 1177397.51,
+    "Dev Constructions": 728009.48,
+    "Farah Garments": 658871.09,
+    "Isha Electronics": 732116.23,
+    "Kiran Logistics": 1553697.77,
+    "Meera Retail": 1960707.11,
+    "Nikhil Agro": 778238.41,
+    "Priya Pharma": 981808.91,
+    "Rohan Textiles": 1521223.96,
+    "Sana Foods": 1423851.37,
+    "Vikram Motors": 1194959.58
+  },
+  "by_method_inr": {
+    "Card": 1410906.73,
+    "Cash": 836489.56,
+    "Cheque": 1496175.71,
+    "NEFT": 3991883.52,
+    "UPI": 6545766.82
+  }
+}
