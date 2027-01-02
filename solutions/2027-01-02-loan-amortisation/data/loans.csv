@@ -1,0 +1,61 @@
+loan_id,branch,product,principal_inr,annual_rate_pct,tenure_months,start_date
+LN-1001,Patna,Micro Enterprise,502000,13.66,24,2026-11-05
+LN-1002,Gaya,Vehicle,1781000,11.13,48,2026-05-05
+LN-1003,Muzaffarpur,Home Improvement,1290000,12.05,60,2026-08-05
+LN-1004,Bhagalpur,Education,353000,11.24,36,2026-03-05
+LN-1005,Darbhanga,Personal,156000,14.71,36,2026-12-05
+LN-1006,Patna,Micro Enterprise,1481000,16.48,24,2026-10-05
+LN-1007,Gaya,Vehicle,1648000,10.67,60,2026-10-05
+LN-1008,Muzaffarpur,Home Improvement,1671000,11.87,84,2026-07-05
+LN-1009,Bhagalpur,Education,574000,11.55,60,2026-10-05
+LN-1010,Darbhanga,Personal,392000,16.48,12,2026-02-05
+LN-1011,Patna,Micro Enterprise,999000,13.7,48,2026-07-05
+LN-1012,Gaya,Vehicle,1571000,12.19,48,2026-09-05
+LN-1013,Muzaffarpur,Home Improvement,1786000,12.31,84,2026-04-05
+LN-1014,Bhagalpur,Education,167000,12.93,36,2026-05-05
+LN-1015,Darbhanga,Personal,273000,16.12,12,2026-03-05
+LN-1016,Patna,Micro Enterprise,806000,14.5,48,2026-04-05
+LN-1017,Gaya,Vehicle,942000,10.67,48,2026-09-05
+LN-1018,Muzaffarpur,Home Improvement,2230000,10.25,36,2026-10-05
+LN-1019,Bhagalpur,Education,454000,12.86,36,2026-08-05
+LN-1020,Darbhanga,Personal,397000,15.23,36,2026-08-05
+LN-1021,Patna,Micro Enterprise,400000,13.63,24,2026-01-05
+LN-1022,Gaya,Vehicle,1004000,12.15,48,2026-11-05
+LN-1023,Muzaffarpur,Home Improvement,1455000,11.34,36,2026-09-05
+LN-1024,Bhagalpur,Education,473000,12.04,60,2026-08-05
+LN-1025,Darbhanga,Personal,511000,17.36,12,2026-03-05
+LN-1026,Patna,Micro Enterprise,1038000,15.52,48,2026-04-05
+LN-1027,Gaya,Vehicle,352000,9.89,36,2026-06-05
+LN-1028,Muzaffarpur,Home Improvement,1624000,11.78,60,2026-03-05
+LN-1029,Bhagalpur,Education,749000,12.25,60,2026-12-05
+LN-1030,Darbhanga,Personal,77000,14.37,36,2026-10-05
+LN-1031,Patna,Micro Enterprise,864000,16.35,48,2026-01-05
+LN-1032,Gaya,Vehicle,1701000,12.03,36,2026-04-05
+LN-1033,Muzaffarpur,Home Improvement,2451000,10.46,84,2026-10-05
+LN-1034,Bhagalpur,Education,189000,12.6,60,2026-12-05
+LN-1035,Darbhanga,Personal,239000,15.04,24,2026-12-05
+LN-1036,Patna,Micro Enterprise,773000,15.39,24,2026-07-05
+LN-1037,Gaya,Vehicle,526000,9.9,36,2026-02-05
+LN-1038,Muzaffarpur,Home Improvement,2828000,10.97,84,2026-02-05
+LN-1039,Bhagalpur,Education,470000,11.52,36,2026-03-05
+LN-1040,Darbhanga,Personal,165000,17.15,24,2026-08-05
+LN-1041,Patna,Micro Enterprise,1021000,15.27,48,2026-07-05
+LN-1042,Gaya,Vehicle,698000,11.31,60,2026-05-05
+LN-1043,Muzaffarpur,Home Improvement,865000,11.66,36,2026-06-05
+LN-1044,Bhagalpur,Education,635000,13.87,24,2026-01-05
+LN-1045,Darbhanga,Personal,211000,14.39,36,2026-09-05
+LN-1046,Patna,Micro Enterprise,1239000,14.96,36,2026-05-05
+LN-1047,Gaya,Vehicle,1637000,11.48,60,2026-10-05
+LN-1048,Muzaffarpur,Home Improvement,990000,10.65,84,2026-04-05
+LN-1049,Bhagalpur,Education,914000,13.68,60,2026-11-05
+LN-1050,Darbhanga,Personal,596000,16.44,12,2026-05-05
+LN-1051,Patna,Micro Enterprise,560000,13.87,36,2026-11-05
+LN-1052,Gaya,Vehicle,1380000,11.19,60,2026-05-05
+LN-1053,Muzaffarpur,Home Improvement,2516000,11.56,84,2026-09-05
+LN-1054,Bhagalpur,Education,729000,12.67,60,2026-12-05
+LN-1055,Darbhanga,Personal,452000,17.06,12,2026-06-05
+LN-1056,Patna,Micro Enterprise,579000,14.48,36,2026-10-05
+LN-1057,Gaya,Vehicle,1835000,11.5,36,2026-11-05
+LN-1058,Muzaffarpur,Home Improvement,2279000,12.02,84,2026-02-05
+LN-1059,Bhagalpur,Education,933000,11.65,60,2026-06-05
+LN-1060,Darbhanga,Personal,508000,17.59,24,2026-07-05
